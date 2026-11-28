@@ -2924,5 +2924,27 @@
       "commandUnits": "202",
       "dedupeKey": "INCIDENT-66785"
     }
+  },
+  {
+    "runNumber": "66784",
+    "rawCode": "MED",
+    "timestamp": "2026-11-28T16:24:31.405096-05:00",
+    "address": "400 Block Southridge Drive",
+    "extra": {
+      "incidentNumber": "66784",
+      "run_id": "66784",
+      "address": "400 Block Southridge Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC6",
+      "units": "EC6",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-66784"
+    }
   }
 ]
