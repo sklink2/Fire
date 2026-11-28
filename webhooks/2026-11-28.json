@@ -2682,5 +2682,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-66773"
     }
+  },
+  {
+    "runNumber": "66774",
+    "rawCode": "FNGL",
+    "timestamp": "2026-11-28T15:01:00.649638-05:00",
+    "address": "1 Street Joseph Drive",
+    "extra": {
+      "incidentNumber": "66774",
+      "run_id": "66774",
+      "address": "1 Street Joseph Drive",
+      "rawType": "FNGL",
+      "typeCode": "FNGL",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E06,E11,L04,EC12,204,220",
+      "units": "E06,E11,L04,EC12,204,220",
+      "unitCount": "6",
+      "primaryTopic": "FNGL",
+      "commandUnits": "220,204",
+      "dedupeKey": "INCIDENT-66774"
+    }
   }
 ]
