@@ -2462,5 +2462,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-66764"
     }
+  },
+  {
+    "runNumber": "66765",
+    "rawCode": "MED",
+    "timestamp": "2026-11-28T13:57:27.637334-05:00",
+    "address": "500 Block Booker Street",
+    "extra": {
+      "incidentNumber": "66765",
+      "run_id": "66765",
+      "address": "500 Block Booker Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E04,EC1,CRT1",
+      "units": "E04,EC1,CRT1",
+      "unitCount": "3",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-66765"
+    }
   }
 ]
