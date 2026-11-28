@@ -3232,5 +3232,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-66798"
     }
+  },
+  {
+    "runNumber": "66800",
+    "rawCode": "MED",
+    "timestamp": "2026-11-28T17:24:39.840197-05:00",
+    "address": "2500 Block Alumni Drive",
+    "extra": {
+      "incidentNumber": "66800",
+      "run_id": "66800",
+      "address": "2500 Block Alumni Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC2",
+      "units": "EC2",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-66800"
+    }
   }
 ]
