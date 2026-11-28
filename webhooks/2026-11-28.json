@@ -3078,5 +3078,27 @@
       "commandUnits": "203",
       "dedupeKey": "INCIDENT-66793"
     }
+  },
+  {
+    "runNumber": "66792",
+    "rawCode": "MED",
+    "timestamp": "2026-11-28T16:41:13.193781-05:00",
+    "address": "1600 Block Hill Rise Drive",
+    "extra": {
+      "incidentNumber": "66792",
+      "run_id": "66792",
+      "address": "1600 Block Hill Rise Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC5",
+      "units": "EC5",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-66792"
+    }
   }
 ]
