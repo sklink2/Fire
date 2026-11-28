@@ -1868,5 +1868,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-66737"
     }
+  },
+  {
+    "runNumber": "66736",
+    "rawCode": "MED",
+    "timestamp": "2026-11-28T11:27:08.616261-05:00",
+    "address": "1000 Block Liberty Road",
+    "extra": {
+      "incidentNumber": "66736",
+      "run_id": "66736",
+      "address": "1000 Block Liberty Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E02,EC8",
+      "units": "E02,EC8",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-66736"
+    }
   }
 ]
