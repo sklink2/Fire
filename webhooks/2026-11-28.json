@@ -3056,5 +3056,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-66790"
     }
+  },
+  {
+    "runNumber": "66793",
+    "rawCode": "FPRT",
+    "timestamp": "2026-11-28T16:41:12.522850-05:00",
+    "address": "824 Bull Lea Run",
+    "extra": {
+      "incidentNumber": "66793",
+      "run_id": "66793",
+      "address": "824 Bull Lea Run",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E08,E10,L03,203",
+      "units": "E08,E10,L03,203",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "203",
+      "dedupeKey": "INCIDENT-66793"
+    }
   }
 ]
