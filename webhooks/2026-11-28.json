@@ -1824,5 +1824,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-66735"
     }
+  },
+  {
+    "runNumber": "66734",
+    "rawCode": "FPRT",
+    "timestamp": "2026-11-28T11:23:47.458457-05:00",
+    "address": "239 N Broadway",
+    "extra": {
+      "incidentNumber": "66734",
+      "run_id": "66734",
+      "address": "239 N Broadway",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E01,202",
+      "units": "E01,202",
+      "unitCount": "2",
+      "primaryTopic": "FPRT",
+      "commandUnits": "202",
+      "dedupeKey": "INCIDENT-66734"
+    }
   }
 ]
