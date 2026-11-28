@@ -1956,5 +1956,27 @@
       "commandUnits": "202",
       "dedupeKey": "INCIDENT-66740"
     }
+  },
+  {
+    "runNumber": "66741",
+    "rawCode": "MED",
+    "timestamp": "2026-11-28T12:00:31.156001-05:00",
+    "address": "300 Block Avocado Street",
+    "extra": {
+      "incidentNumber": "66741",
+      "run_id": "66741",
+      "address": "300 Block Avocado Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC10",
+      "units": "EC10",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-66741"
+    }
   }
 ]
