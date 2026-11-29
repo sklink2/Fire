@@ -2330,5 +2330,27 @@
       "commandUnits": "241",
       "dedupeKey": "INCIDENT-66963"
     }
+  },
+  {
+    "runNumber": "66966",
+    "rawCode": "MED",
+    "timestamp": "2026-11-29T14:47:50.162792-05:00",
+    "address": "100 Block Prall Street",
+    "extra": {
+      "incidentNumber": "66966",
+      "run_id": "66966",
+      "address": "100 Block Prall Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E06,EC7,204,241",
+      "units": "E06,EC7,204,241",
+      "unitCount": "4",
+      "primaryTopic": "LARGE_RESPONSE",
+      "commandUnits": "241,204",
+      "dedupeKey": "INCIDENT-66966"
+    }
   }
 ]
