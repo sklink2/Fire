@@ -2638,5 +2638,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-66979"
     }
+  },
+  {
+    "runNumber": "66978",
+    "rawCode": "FINV",
+    "timestamp": "2026-11-29T16:14:42.827489-05:00",
+    "address": "1952 Stockton Way",
+    "extra": {
+      "incidentNumber": "66978",
+      "run_id": "66978",
+      "address": "1952 Stockton Way",
+      "rawType": "FINV",
+      "typeCode": "FINV",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E10,L03",
+      "units": "E10,L03",
+      "unitCount": "2",
+      "primaryTopic": "FINV",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-66978"
+    }
   }
 ]
