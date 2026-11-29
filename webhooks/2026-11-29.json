@@ -1164,5 +1164,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-66912"
     }
+  },
+  {
+    "runNumber": "66913",
+    "rawCode": "FPRT",
+    "timestamp": "2026-11-29T08:23:34.071517-05:00",
+    "address": "2990 Clays Mill Road",
+    "extra": {
+      "incidentNumber": "66913",
+      "run_id": "66913",
+      "address": "2990 Clays Mill Road",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E15,E20,L04,204",
+      "units": "E15,E20,L04,204",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-66913"
+    }
   }
 ]
