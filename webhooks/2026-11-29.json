@@ -2308,5 +2308,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-66964"
     }
+  },
+  {
+    "runNumber": "66963",
+    "rawCode": "MED",
+    "timestamp": "2026-11-29T14:37:49.882286-05:00",
+    "address": "400 Block Patchen Drive",
+    "extra": {
+      "incidentNumber": "66963",
+      "run_id": "66963",
+      "address": "400 Block Patchen Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E09,EC1,241",
+      "units": "E09,EC1,241",
+      "unitCount": "3",
+      "primaryTopic": "MED",
+      "commandUnits": "241",
+      "dedupeKey": "INCIDENT-66963"
+    }
   }
 ]
