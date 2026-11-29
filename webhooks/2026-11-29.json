@@ -2242,5 +2242,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-66961"
     }
+  },
+  {
+    "runNumber": "66960",
+    "rawCode": "MED",
+    "timestamp": "2026-11-29T14:24:26.944982-05:00",
+    "address": "3400 Block Redcoach Trail",
+    "extra": {
+      "incidentNumber": "66960",
+      "run_id": "66960",
+      "address": "3400 Block Redcoach Trail",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E07,EC2,202",
+      "units": "E07,EC2,202",
+      "unitCount": "3",
+      "primaryTopic": "MED",
+      "commandUnits": "202",
+      "dedupeKey": "INCIDENT-66960"
+    }
   }
 ]
