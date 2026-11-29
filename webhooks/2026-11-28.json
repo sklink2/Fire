@@ -3782,5 +3782,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-66825"
     }
+  },
+  {
+    "runNumber": "66824",
+    "rawCode": "MED",
+    "timestamp": "2026-11-28T19:38:19.680688-05:00",
+    "address": "S Limestone & Waller Avenue",
+    "extra": {
+      "incidentNumber": "66824",
+      "run_id": "66824",
+      "address": "S Limestone & Waller Avenue",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E06,EC8,EC9,241",
+      "units": "E06,EC8,EC9,241",
+      "unitCount": "4",
+      "primaryTopic": "LARGE_RESPONSE",
+      "commandUnits": "241",
+      "dedupeKey": "INCIDENT-66824"
+    }
   }
 ]
