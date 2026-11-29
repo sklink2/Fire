@@ -1340,5 +1340,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-66920"
     }
+  },
+  {
+    "runNumber": "66921",
+    "rawCode": "MED",
+    "timestamp": "2026-11-29T09:53:46.833844-05:00",
+    "address": "100 Block E High Street",
+    "extra": {
+      "incidentNumber": "66921",
+      "run_id": "66921",
+      "address": "100 Block E High Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC7",
+      "units": "EC7",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-66921"
+    }
   }
 ]
