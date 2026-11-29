@@ -108,5 +108,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-66864"
     }
+  },
+  {
+    "runNumber": "66866",
+    "rawCode": "FNGL",
+    "timestamp": "2026-11-29T00:22:22.663999-05:00",
+    "address": "1710 Hill View Place",
+    "extra": {
+      "incidentNumber": "66866",
+      "run_id": "66866",
+      "address": "1710 Hill View Place",
+      "rawType": "FNGL",
+      "typeCode": "FNGL",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E06,E14,L01,EC5,203,220",
+      "units": "E06,E14,L01,EC5,203,220",
+      "unitCount": "6",
+      "primaryTopic": "FNGL",
+      "commandUnits": "220,203",
+      "dedupeKey": "INCIDENT-66866"
+    }
   }
 ]
