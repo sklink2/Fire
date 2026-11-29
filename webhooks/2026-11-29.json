@@ -966,5 +966,27 @@
       "commandUnits": "205",
       "dedupeKey": "INCIDENT-66903"
     }
+  },
+  {
+    "runNumber": "66904",
+    "rawCode": "MED",
+    "timestamp": "2026-11-29T06:59:59.194314-05:00",
+    "address": "3500 Block Creekwood Drive",
+    "extra": {
+      "incidentNumber": "66904",
+      "run_id": "66904",
+      "address": "3500 Block Creekwood Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC4",
+      "units": "EC4",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-66904"
+    }
   }
 ]
