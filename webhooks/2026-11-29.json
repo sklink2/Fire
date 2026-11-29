@@ -900,5 +900,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-66900"
     }
+  },
+  {
+    "runNumber": "66901",
+    "rawCode": "MED",
+    "timestamp": "2026-11-29T06:19:53.210479-05:00",
+    "address": "1300 Block Bordeaux Drive",
+    "extra": {
+      "incidentNumber": "66901",
+      "run_id": "66901",
+      "address": "1300 Block Bordeaux Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC12",
+      "units": "EC12",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-66901"
+    }
   }
 ]
