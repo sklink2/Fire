@@ -460,5 +460,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-66880"
     }
+  },
+  {
+    "runNumber": "66881",
+    "rawCode": "MED",
+    "timestamp": "2026-11-29T02:49:24.249839-05:00",
+    "address": "3700 Block Trent Circle",
+    "extra": {
+      "incidentNumber": "66881",
+      "run_id": "66881",
+      "address": "3700 Block Trent Circle",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E16,EC13,241",
+      "units": "E16,EC13,241",
+      "unitCount": "3",
+      "primaryTopic": "MED",
+      "commandUnits": "241",
+      "dedupeKey": "INCIDENT-66881"
+    }
   }
 ]
