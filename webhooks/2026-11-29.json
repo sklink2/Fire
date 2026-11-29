@@ -1186,5 +1186,27 @@
       "commandUnits": "204",
       "dedupeKey": "INCIDENT-66913"
     }
+  },
+  {
+    "runNumber": "66915",
+    "rawCode": "MED",
+    "timestamp": "2026-11-29T08:36:56.229048-05:00",
+    "address": "1300 Block Versailles Road",
+    "extra": {
+      "incidentNumber": "66915",
+      "run_id": "66915",
+      "address": "1300 Block Versailles Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC10,RS1",
+      "units": "EC10,RS1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-66915"
+    }
   }
 ]
