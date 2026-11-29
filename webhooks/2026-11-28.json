@@ -4442,5 +4442,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-66854"
     }
+  },
+  {
+    "runNumber": "66855",
+    "rawCode": "MED",
+    "timestamp": "2026-11-28T23:28:52.727072-05:00",
+    "address": "100 Block S Upper Street",
+    "extra": {
+      "incidentNumber": "66855",
+      "run_id": "66855",
+      "address": "100 Block S Upper Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E01,EC1",
+      "units": "E01,EC1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-66855"
+    }
   }
 ]
