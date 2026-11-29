@@ -1824,5 +1824,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-66941"
     }
+  },
+  {
+    "runNumber": "66942",
+    "rawCode": "MED",
+    "timestamp": "2026-11-29T12:44:11.904292-05:00",
+    "address": "1000 Block Greendale Road",
+    "extra": {
+      "incidentNumber": "66942",
+      "run_id": "66942",
+      "address": "1000 Block Greendale Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E24,EC6",
+      "units": "E24,EC6",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-66942"
+    }
   }
 ]
