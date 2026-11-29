@@ -2484,5 +2484,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-66971"
     }
+  },
+  {
+    "runNumber": "66972",
+    "rawCode": "FPRT",
+    "timestamp": "2026-11-29T15:54:40.448738-05:00",
+    "address": "361 Lincoln Avenue",
+    "extra": {
+      "incidentNumber": "66972",
+      "run_id": "66972",
+      "address": "361 Lincoln Avenue",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E05,E09,L02,205",
+      "units": "E05,E09,L02,205",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-66972"
+    }
   }
 ]
