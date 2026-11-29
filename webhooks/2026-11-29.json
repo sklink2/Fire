@@ -2660,5 +2660,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-66978"
     }
+  },
+  {
+    "runNumber": "66980",
+    "rawCode": "FINV",
+    "timestamp": "2026-11-29T16:18:03.786135-05:00",
+    "address": "209 Ruccio Way",
+    "extra": {
+      "incidentNumber": "66980",
+      "run_id": "66980",
+      "address": "209 Ruccio Way",
+      "rawType": "FINV",
+      "typeCode": "FINV",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E15",
+      "units": "E15",
+      "unitCount": "1",
+      "primaryTopic": "FINV",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-66980"
+    }
   }
 ]
