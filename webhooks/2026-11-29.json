@@ -2792,5 +2792,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-66985"
     }
+  },
+  {
+    "runNumber": "66988",
+    "rawCode": "FVAJ",
+    "timestamp": "2026-11-29T17:48:17.591722-05:00",
+    "address": "Old Rosebud Road & Sir Barton Wa",
+    "extra": {
+      "incidentNumber": "66988",
+      "run_id": "66988",
+      "address": "Old Rosebud Road & Sir Barton Wa",
+      "rawType": "FVAJ",
+      "typeCode": "FVAJ",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E17,L06,EC11,201,241,RS1",
+      "units": "E17,L06,EC11,201,241,RS1",
+      "unitCount": "6",
+      "primaryTopic": "FVAJ",
+      "commandUnits": "241,201",
+      "dedupeKey": "INCIDENT-66988"
+    }
   }
 ]
