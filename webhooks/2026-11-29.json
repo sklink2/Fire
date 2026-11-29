@@ -2528,5 +2528,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-66973"
     }
+  },
+  {
+    "runNumber": "66976",
+    "rawCode": "MED",
+    "timestamp": "2026-11-29T16:01:21.328542-05:00",
+    "address": "3000 Block Blake James Drive",
+    "extra": {
+      "incidentNumber": "66976",
+      "run_id": "66976",
+      "address": "3000 Block Blake James Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E21,EC11",
+      "units": "E21,EC11",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-66976"
+    }
   }
 ]
