@@ -4288,5 +4288,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-66848"
     }
+  },
+  {
+    "runNumber": "66847",
+    "rawCode": "FPRT",
+    "timestamp": "2026-11-28T22:15:23.231474-05:00",
+    "address": "410 E New Circle Road",
+    "extra": {
+      "incidentNumber": "66847",
+      "run_id": "66847",
+      "address": "410 E New Circle Road",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E02,E08,L05,201",
+      "units": "E02,E08,L05,201",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "201",
+      "dedupeKey": "INCIDENT-66847"
+    }
   }
 ]
