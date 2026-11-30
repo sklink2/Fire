@@ -1494,5 +1494,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67106"
     }
+  },
+  {
+    "runNumber": "67105",
+    "rawCode": "FNGL",
+    "timestamp": "2026-11-30T10:37:30.779984-05:00",
+    "address": "130 Towne Center Drive",
+    "extra": {
+      "incidentNumber": "67105",
+      "run_id": "67105",
+      "address": "130 Towne Center Drive",
+      "rawType": "FNGL",
+      "typeCode": "FNGL",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E10,E24,L03,EC6,205",
+      "units": "E10,E24,L03,EC6,205",
+      "unitCount": "5",
+      "primaryTopic": "FNGL",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-67105"
+    }
   }
 ]
