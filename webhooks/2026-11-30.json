@@ -1340,5 +1340,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67099"
     }
+  },
+  {
+    "runNumber": "67098",
+    "rawCode": "FNGL",
+    "timestamp": "2026-11-30T10:04:05.688303-05:00",
+    "address": "2129 Oleander Drive",
+    "extra": {
+      "incidentNumber": "67098",
+      "run_id": "67098",
+      "address": "2129 Oleander Drive",
+      "rawType": "FNGL",
+      "typeCode": "FNGL",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E14,E20,L01,EC5,203",
+      "units": "E14,E20,L01,EC5,203",
+      "unitCount": "5",
+      "primaryTopic": "FNGL",
+      "commandUnits": "203",
+      "dedupeKey": "INCIDENT-67098"
+    }
   }
 ]
