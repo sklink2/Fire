@@ -3606,5 +3606,27 @@
       "commandUnits": "241",
       "dedupeKey": "INCIDENT-67201"
     }
+  },
+  {
+    "runNumber": "67203",
+    "rawCode": "MED",
+    "timestamp": "2026-11-30T18:28:37.474012-05:00",
+    "address": "Elm Tree Lane & Corral Street",
+    "extra": {
+      "incidentNumber": "67203",
+      "run_id": "67203",
+      "address": "Elm Tree Lane & Corral Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E01,EC1",
+      "units": "E01,EC1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67203"
+    }
   }
 ]
