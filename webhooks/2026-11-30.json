@@ -2352,5 +2352,27 @@
       "commandUnits": "201",
       "dedupeKey": "INCIDENT-67143"
     }
+  },
+  {
+    "runNumber": "67146",
+    "rawCode": "MED",
+    "timestamp": "2026-11-30T13:51:18.497383-05:00",
+    "address": "1200 Block Eastland Drive",
+    "extra": {
+      "incidentNumber": "67146",
+      "run_id": "67146",
+      "address": "1200 Block Eastland Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E08,EC7,205,241",
+      "units": "E08,EC7,205,241",
+      "unitCount": "4",
+      "primaryTopic": "LARGE_RESPONSE",
+      "commandUnits": "241,205",
+      "dedupeKey": "INCIDENT-67146"
+    }
   }
 ]
