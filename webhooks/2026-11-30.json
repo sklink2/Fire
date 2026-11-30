@@ -2132,5 +2132,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67133"
     }
+  },
+  {
+    "runNumber": "67135",
+    "rawCode": "FPRT",
+    "timestamp": "2026-11-30T13:04:33.212345-05:00",
+    "address": "1657 Margate Drive",
+    "extra": {
+      "incidentNumber": "67135",
+      "run_id": "67135",
+      "address": "1657 Margate Drive",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E08,E21,L05,205",
+      "units": "E08,E21,L05,205",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-67135"
+    }
   }
 ]
