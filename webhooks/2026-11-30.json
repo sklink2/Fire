@@ -460,5 +460,27 @@
       "commandUnits": "205",
       "dedupeKey": "INCIDENT-67057"
     }
+  },
+  {
+    "runNumber": "67056",
+    "rawCode": "MED",
+    "timestamp": "2026-11-30T03:03:02.082819-05:00",
+    "address": "100 Block Hidden Woods Court",
+    "extra": {
+      "incidentNumber": "67056",
+      "run_id": "67056",
+      "address": "100 Block Hidden Woods Court",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E15,EC9",
+      "units": "E15,EC9",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67056"
+    }
   }
 ]
