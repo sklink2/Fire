@@ -3474,5 +3474,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67195"
     }
+  },
+  {
+    "runNumber": "67196",
+    "rawCode": "FSIA",
+    "timestamp": "2026-11-30T17:31:50.183935-05:00",
+    "address": "3553 Hunters Green Way",
+    "extra": {
+      "incidentNumber": "67196",
+      "run_id": "67196",
+      "address": "3553 Hunters Green Way",
+      "rawType": "FSIA",
+      "typeCode": "FSIA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E09,E21,202",
+      "units": "E09,E21,202",
+      "unitCount": "3",
+      "primaryTopic": "FSIA",
+      "commandUnits": "202",
+      "dedupeKey": "INCIDENT-67196"
+    }
   }
 ]
