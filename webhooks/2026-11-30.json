@@ -1472,5 +1472,27 @@
       "commandUnits": "204",
       "dedupeKey": "INCIDENT-67104"
     }
+  },
+  {
+    "runNumber": "67106",
+    "rawCode": "MED",
+    "timestamp": "2026-11-30T10:37:30.498508-05:00",
+    "address": "3100 Block Mapleleaf Sq",
+    "extra": {
+      "incidentNumber": "67106",
+      "run_id": "67106",
+      "address": "3100 Block Mapleleaf Sq",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC8",
+      "units": "EC8",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67106"
+    }
   }
 ]
