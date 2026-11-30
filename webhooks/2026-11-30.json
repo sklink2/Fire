@@ -1978,5 +1978,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67127"
     }
+  },
+  {
+    "runNumber": "67128",
+    "rawCode": "MED",
+    "timestamp": "2026-11-30T12:41:06.989366-05:00",
+    "address": "200 Block Jefferson Street",
+    "extra": {
+      "incidentNumber": "67128",
+      "run_id": "67128",
+      "address": "200 Block Jefferson Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E04,EC10",
+      "units": "E04,EC10",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67128"
+    }
   }
 ]
