@@ -1802,5 +1802,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67119"
     }
+  },
+  {
+    "runNumber": "67121",
+    "rawCode": "MED",
+    "timestamp": "2026-11-30T12:07:42.759090-05:00",
+    "address": "3900 Block Pinecrest Way",
+    "extra": {
+      "incidentNumber": "67121",
+      "run_id": "67121",
+      "address": "3900 Block Pinecrest Way",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "L04,EC1",
+      "units": "L04,EC1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67121"
+    }
   }
 ]
