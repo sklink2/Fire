@@ -1032,5 +1032,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67083"
     }
+  },
+  {
+    "runNumber": "67085",
+    "rawCode": "MED",
+    "timestamp": "2026-11-30T08:30:31.337952-05:00",
+    "address": "1300 Block S Broadway",
+    "extra": {
+      "incidentNumber": "67085",
+      "run_id": "67085",
+      "address": "1300 Block S Broadway",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E06,EC12",
+      "units": "E06,EC12",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67085"
+    }
   }
 ]
