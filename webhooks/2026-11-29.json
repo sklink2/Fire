@@ -3056,5 +3056,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-66997"
     }
+  },
+  {
+    "runNumber": "66998",
+    "rawCode": "FCMS",
+    "timestamp": "2026-11-29T19:35:15.077164-05:00",
+    "address": "221 State Street",
+    "extra": {
+      "incidentNumber": "66998",
+      "run_id": "66998",
+      "address": "221 State Street",
+      "rawType": "FCMS",
+      "typeCode": "FCMS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E11,L02,EC12,204,220,241",
+      "units": "E11,L02,EC12,204,220,241",
+      "unitCount": "6",
+      "primaryTopic": "FCMS",
+      "commandUnits": "241,220,204",
+      "dedupeKey": "INCIDENT-66998"
+    }
   }
 ]
