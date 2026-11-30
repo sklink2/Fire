@@ -3144,5 +3144,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67000"
     }
+  },
+  {
+    "runNumber": "67002",
+    "rawCode": "MED",
+    "timestamp": "2026-11-29T19:55:15.950021-05:00",
+    "address": "4500 Block Graves Drive",
+    "extra": {
+      "incidentNumber": "67002",
+      "run_id": "67002",
+      "address": "4500 Block Graves Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC4",
+      "units": "EC4",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67002"
+    }
   }
 ]
