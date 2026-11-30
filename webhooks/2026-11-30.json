@@ -108,5 +108,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67038"
     }
+  },
+  {
+    "runNumber": "67041",
+    "rawCode": "MED",
+    "timestamp": "2026-11-30T00:15:54.846353-05:00",
+    "address": "500 Block Ohio Street",
+    "extra": {
+      "incidentNumber": "67041",
+      "run_id": "67041",
+      "address": "500 Block Ohio Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC1",
+      "units": "EC1",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67041"
+    }
   }
 ]
