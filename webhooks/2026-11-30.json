@@ -680,5 +680,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67066"
     }
+  },
+  {
+    "runNumber": "67067",
+    "rawCode": "FVAJ",
+    "timestamp": "2026-11-30T06:43:36.113390-05:00",
+    "address": "Virginia Avenue & S Broadway",
+    "extra": {
+      "incidentNumber": "67067",
+      "run_id": "67067",
+      "address": "Virginia Avenue & S Broadway",
+      "rawType": "FVAJ",
+      "typeCode": "FVAJ",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E11,L02,EC12,204,241,RS1",
+      "units": "E11,L02,EC12,204,241,RS1",
+      "unitCount": "6",
+      "primaryTopic": "FVAJ",
+      "commandUnits": "241,204",
+      "dedupeKey": "INCIDENT-67067"
+    }
   }
 ]
