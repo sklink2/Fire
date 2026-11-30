@@ -2462,5 +2462,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67150"
     }
+  },
+  {
+    "runNumber": "67152",
+    "rawCode": "MED",
+    "timestamp": "2026-11-30T14:08:04.010762-05:00",
+    "address": "1000 Block Valley Avenue",
+    "extra": {
+      "incidentNumber": "67152",
+      "run_id": "67152",
+      "address": "1000 Block Valley Avenue",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC6,CRT1",
+      "units": "EC6,CRT1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67152"
+    }
   }
 ]
