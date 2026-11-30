@@ -1054,5 +1054,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67085"
     }
+  },
+  {
+    "runNumber": "67087",
+    "rawCode": "MED",
+    "timestamp": "2026-11-30T08:47:13.983700-05:00",
+    "address": "100 Block W Reynolds Road",
+    "extra": {
+      "incidentNumber": "67087",
+      "run_id": "67087",
+      "address": "100 Block W Reynolds Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC2",
+      "units": "EC2",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67087"
+    }
   }
 ]
