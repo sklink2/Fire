@@ -3628,5 +3628,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67203"
     }
+  },
+  {
+    "runNumber": "67204",
+    "rawCode": "MED",
+    "timestamp": "2026-11-30T18:31:58.322810-05:00",
+    "address": "2900 Block Mt Mckinley Way",
+    "extra": {
+      "incidentNumber": "67204",
+      "run_id": "67204",
+      "address": "2900 Block Mt Mckinley Way",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E16,EC2",
+      "units": "E16,EC2",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67204"
+    }
   }
 ]
