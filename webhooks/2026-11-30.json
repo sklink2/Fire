@@ -1648,5 +1648,27 @@
       "commandUnits": "202",
       "dedupeKey": "INCIDENT-67112"
     }
+  },
+  {
+    "runNumber": "67113",
+    "rawCode": "FLIFT",
+    "timestamp": "2026-11-30T11:27:37.523179-05:00",
+    "address": "3389 Boston Road",
+    "extra": {
+      "incidentNumber": "67113",
+      "run_id": "67113",
+      "address": "3389 Boston Road",
+      "rawType": "FLIFT",
+      "typeCode": "FLIFT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E15",
+      "units": "E15",
+      "unitCount": "1",
+      "primaryTopic": "FLIFT",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67113"
+    }
   }
 ]
