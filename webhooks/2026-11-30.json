@@ -3540,5 +3540,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67199"
     }
+  },
+  {
+    "runNumber": "67200",
+    "rawCode": "FPRT",
+    "timestamp": "2026-11-30T18:11:57.713346-05:00",
+    "address": "736 W Main Street",
+    "extra": {
+      "incidentNumber": "67200",
+      "run_id": "67200",
+      "address": "736 W Main Street",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E01,E04,L01,205",
+      "units": "E01,E04,L01,205",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-67200"
+    }
   }
 ]
