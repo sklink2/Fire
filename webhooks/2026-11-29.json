@@ -3078,5 +3078,27 @@
       "commandUnits": "241,220,204",
       "dedupeKey": "INCIDENT-66998"
     }
+  },
+  {
+    "runNumber": "66999",
+    "rawCode": "MED",
+    "timestamp": "2026-11-29T19:38:34.142328-05:00",
+    "address": "1400 Block Village Drive",
+    "extra": {
+      "incidentNumber": "66999",
+      "run_id": "66999",
+      "address": "1400 Block Village Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC5",
+      "units": "EC5",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-66999"
+    }
   }
 ]
