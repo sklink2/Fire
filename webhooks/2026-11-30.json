@@ -702,5 +702,27 @@
       "commandUnits": "241,204",
       "dedupeKey": "INCIDENT-67067"
     }
+  },
+  {
+    "runNumber": "67068",
+    "rawCode": "MED",
+    "timestamp": "2026-11-30T06:46:56.164623-05:00",
+    "address": "3300 Block Mathern Trail",
+    "extra": {
+      "incidentNumber": "67068",
+      "run_id": "67068",
+      "address": "3300 Block Mathern Trail",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E17,EC11",
+      "units": "E17,EC11",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67068"
+    }
   }
 ]
