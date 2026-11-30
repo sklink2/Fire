@@ -3760,5 +3760,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67206"
     }
+  },
+  {
+    "runNumber": "67209",
+    "rawCode": "FPRT",
+    "timestamp": "2026-11-30T18:58:43.723621-05:00",
+    "address": "685 Sports Center Drive",
+    "extra": {
+      "incidentNumber": "67209",
+      "run_id": "67209",
+      "address": "685 Sports Center Drive",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E01,E05,E06,L02,205",
+      "units": "E01,E05,E06,L02,205",
+      "unitCount": "5",
+      "primaryTopic": "FPRT",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-67209"
+    }
   }
 ]
