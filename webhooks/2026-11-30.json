@@ -2308,5 +2308,27 @@
       "commandUnits": "204",
       "dedupeKey": "INCIDENT-67145"
     }
+  },
+  {
+    "runNumber": "67144",
+    "rawCode": "MED",
+    "timestamp": "2026-11-30T13:47:58.380681-05:00",
+    "address": "400 Block Harbison Road",
+    "extra": {
+      "incidentNumber": "67144",
+      "run_id": "67144",
+      "address": "400 Block Harbison Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E10,EC3",
+      "units": "E10,EC3",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67144"
+    }
   }
 ]
