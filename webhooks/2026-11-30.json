@@ -20,5 +20,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67036"
     }
+  },
+  {
+    "runNumber": "67037",
+    "rawCode": "FELS",
+    "timestamp": "2026-11-30T00:09:14.994420-05:00",
+    "address": "690 Mason Headley Road",
+    "extra": {
+      "incidentNumber": "67037",
+      "run_id": "67037",
+      "address": "690 Mason Headley Road",
+      "rawType": "FELS",
+      "typeCode": "FELS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E12,L04,204",
+      "units": "E12,L04,204",
+      "unitCount": "3",
+      "primaryTopic": "FELS",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-67037"
+    }
   }
 ]
