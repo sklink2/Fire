@@ -988,5 +988,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67081"
     }
+  },
+  {
+    "runNumber": "67084",
+    "rawCode": "MED",
+    "timestamp": "2026-11-30T08:27:10.806350-05:00",
+    "address": "1600 Block Jennifer Road",
+    "extra": {
+      "incidentNumber": "67084",
+      "run_id": "67084",
+      "address": "1600 Block Jennifer Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E02,EC8",
+      "units": "E02,EC8",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67084"
+    }
   }
 ]
