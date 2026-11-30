@@ -3584,5 +3584,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67202"
     }
+  },
+  {
+    "runNumber": "67201",
+    "rawCode": "MED",
+    "timestamp": "2026-11-30T18:21:59.173436-05:00",
+    "address": "1800 Block Gerald Drive",
+    "extra": {
+      "incidentNumber": "67201",
+      "run_id": "67201",
+      "address": "1800 Block Gerald Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E08,EC3,241",
+      "units": "E08,EC3,241",
+      "unitCount": "3",
+      "primaryTopic": "MED",
+      "commandUnits": "241",
+      "dedupeKey": "INCIDENT-67201"
+    }
   }
 ]
