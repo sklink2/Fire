@@ -3298,5 +3298,27 @@
       "commandUnits": "204",
       "dedupeKey": "INCIDENT-67008"
     }
+  },
+  {
+    "runNumber": "67009",
+    "rawCode": "MED",
+    "timestamp": "2026-11-29T21:05:27.420492-05:00",
+    "address": "1900 Block Cambridge Drive",
+    "extra": {
+      "incidentNumber": "67009",
+      "run_id": "67009",
+      "address": "1900 Block Cambridge Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC5",
+      "units": "EC5",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67009"
+    }
   }
 ]
