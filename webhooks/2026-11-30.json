@@ -2792,5 +2792,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67164"
     }
+  },
+  {
+    "runNumber": "67165",
+    "rawCode": "MED",
+    "timestamp": "2026-11-30T15:28:14.806670-05:00",
+    "address": "300 Block Ballpark Drive",
+    "extra": {
+      "incidentNumber": "67165",
+      "run_id": "67165",
+      "address": "300 Block Ballpark Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E04,EC3",
+      "units": "E04,EC3",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67165"
+    }
   }
 ]
