@@ -3276,5 +3276,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67185"
     }
+  },
+  {
+    "runNumber": "67187",
+    "rawCode": "MED",
+    "timestamp": "2026-11-30T16:48:23.761693-05:00",
+    "address": "2100 Block Executive Drive",
+    "extra": {
+      "incidentNumber": "67187",
+      "run_id": "67187",
+      "address": "2100 Block Executive Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E02,EC9,CRT1",
+      "units": "E02,EC9,CRT1",
+      "unitCount": "3",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67187"
+    }
   }
 ]
