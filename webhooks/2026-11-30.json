@@ -548,5 +548,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67060"
     }
+  },
+  {
+    "runNumber": "67061",
+    "rawCode": "MED",
+    "timestamp": "2026-11-30T04:53:18.535484-05:00",
+    "address": "700 Block Jackson Street",
+    "extra": {
+      "incidentNumber": "67061",
+      "run_id": "67061",
+      "address": "700 Block Jackson Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E01,EC1",
+      "units": "E01,EC1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67061"
+    }
   }
 ]
