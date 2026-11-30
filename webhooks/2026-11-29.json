@@ -3276,5 +3276,27 @@
       "commandUnits": "202",
       "dedupeKey": "INCIDENT-67007"
     }
+  },
+  {
+    "runNumber": "67008",
+    "rawCode": "FPRT",
+    "timestamp": "2026-11-29T20:52:06.323322-05:00",
+    "address": "3628 Creel Court",
+    "extra": {
+      "incidentNumber": "67008",
+      "run_id": "67008",
+      "address": "3628 Creel Court",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E15,E16,L04,204",
+      "units": "E15,E16,L04,204",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-67008"
+    }
   }
 ]
