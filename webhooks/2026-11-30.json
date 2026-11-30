@@ -1428,5 +1428,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67102"
     }
+  },
+  {
+    "runNumber": "67103",
+    "rawCode": "FPRT",
+    "timestamp": "2026-11-30T10:20:48.245587-05:00",
+    "address": "114 Conn Terrace",
+    "extra": {
+      "incidentNumber": "67103",
+      "run_id": "67103",
+      "address": "114 Conn Terrace",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E04,E05,L02,205",
+      "units": "E04,E05,L02,205",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-67103"
+    }
   }
 ]
