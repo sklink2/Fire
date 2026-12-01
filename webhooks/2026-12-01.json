@@ -724,5 +724,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67274"
     }
+  },
+  {
+    "runNumber": "67275",
+    "rawCode": "FSMO",
+    "timestamp": "2026-12-01T06:10:26.151978-05:00",
+    "address": "3540 Laredo Drive",
+    "extra": {
+      "incidentNumber": "67275",
+      "run_id": "67275",
+      "address": "3540 Laredo Drive",
+      "rawType": "FSMO",
+      "typeCode": "FSMO",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E15,E16,L07,202",
+      "units": "E15,E16,L07,202",
+      "unitCount": "4",
+      "primaryTopic": "FSMO",
+      "commandUnits": "202",
+      "dedupeKey": "INCIDENT-67275"
+    }
   }
 ]
