@@ -2770,5 +2770,27 @@
       "commandUnits": "204",
       "dedupeKey": "INCIDENT-67369"
     }
+  },
+  {
+    "runNumber": "67368",
+    "rawCode": "FBAS",
+    "timestamp": "2026-12-01T15:08:26.359431-05:00",
+    "address": "3689 Squires Woods Way",
+    "extra": {
+      "incidentNumber": "67368",
+      "run_id": "67368",
+      "address": "3689 Squires Woods Way",
+      "rawType": "FBAS",
+      "typeCode": "FBAS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E09,EC8,202",
+      "units": "E09,EC8,202",
+      "unitCount": "3",
+      "primaryTopic": "FBAS",
+      "commandUnits": "202",
+      "dedupeKey": "INCIDENT-67368"
+    }
   }
 ]
