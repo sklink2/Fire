@@ -4178,5 +4178,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67227"
     }
+  },
+  {
+    "runNumber": "67229",
+    "rawCode": "FMIS",
+    "timestamp": "2026-11-30T21:35:46.482197-05:00",
+    "address": "Woodlawn Way & Deerfield Lane",
+    "extra": {
+      "incidentNumber": "67229",
+      "run_id": "67229",
+      "address": "Woodlawn Way & Deerfield Lane",
+      "rawType": "FMIS",
+      "typeCode": "FMIS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E24,205",
+      "units": "E24,205",
+      "unitCount": "2",
+      "primaryTopic": "FMIS",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-67229"
+    }
   }
 ]
