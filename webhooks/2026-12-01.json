@@ -174,5 +174,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67247"
     }
+  },
+  {
+    "runNumber": "67250",
+    "rawCode": "MED",
+    "timestamp": "2026-12-01T00:49:34.207398-05:00",
+    "address": "2000 Block Cambridge Drive",
+    "extra": {
+      "incidentNumber": "67250",
+      "run_id": "67250",
+      "address": "2000 Block Cambridge Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC5",
+      "units": "EC5",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67250"
+    }
   }
 ]
