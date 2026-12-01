@@ -2330,5 +2330,27 @@
       "commandUnits": "202",
       "dedupeKey": "INCIDENT-67350"
     }
+  },
+  {
+    "runNumber": "67349",
+    "rawCode": "MED",
+    "timestamp": "2026-12-01T13:24:51.289024-05:00",
+    "address": "2200 Block Leestown Road",
+    "extra": {
+      "incidentNumber": "67349",
+      "run_id": "67349",
+      "address": "2200 Block Leestown Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "T1,EC8",
+      "units": "T1,EC8",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67349"
+    }
   }
 ]
