@@ -3144,5 +3144,27 @@
       "commandUnits": "201",
       "dedupeKey": "INCIDENT-67383"
     }
+  },
+  {
+    "runNumber": "67385",
+    "rawCode": "MED",
+    "timestamp": "2026-12-01T16:42:01.213981-05:00",
+    "address": "2100 Block Larkspur Drive",
+    "extra": {
+      "incidentNumber": "67385",
+      "run_id": "67385",
+      "address": "2100 Block Larkspur Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E11,EC12",
+      "units": "E11,EC12",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67385"
+    }
   }
 ]
