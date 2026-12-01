@@ -3584,5 +3584,27 @@
       "commandUnits": "201",
       "dedupeKey": "INCIDENT-67402"
     }
+  },
+  {
+    "runNumber": "67406",
+    "rawCode": "FGAO",
+    "timestamp": "2026-12-01T18:32:17.023473-05:00",
+    "address": "1628 Norwood Circle",
+    "extra": {
+      "incidentNumber": "67406",
+      "run_id": "67406",
+      "address": "1628 Norwood Circle",
+      "rawType": "FGAO",
+      "typeCode": "FGAO",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E16,E22",
+      "units": "E16,E22",
+      "unitCount": "2",
+      "primaryTopic": "FGAO",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67406"
+    }
   }
 ]
