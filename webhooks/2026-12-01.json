@@ -504,5 +504,27 @@
       "commandUnits": "203",
       "dedupeKey": "INCIDENT-67264"
     }
+  },
+  {
+    "runNumber": "67265",
+    "rawCode": "MED",
+    "timestamp": "2026-12-01T04:20:08.425580-05:00",
+    "address": "1600 Block Glover Avenue",
+    "extra": {
+      "incidentNumber": "67265",
+      "run_id": "67265",
+      "address": "1600 Block Glover Avenue",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E14,EC5",
+      "units": "E14,EC5",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67265"
+    }
   }
 ]
