@@ -4002,5 +4002,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67219"
     }
+  },
+  {
+    "runNumber": "67220",
+    "rawCode": "MED",
+    "timestamp": "2026-11-30T20:05:33.888025-05:00",
+    "address": "400 Block W Main Street",
+    "extra": {
+      "incidentNumber": "67220",
+      "run_id": "67220",
+      "address": "400 Block W Main Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC1,RS1",
+      "units": "EC1,RS1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67220"
+    }
   }
 ]
