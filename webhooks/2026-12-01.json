@@ -2968,5 +2968,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67376"
     }
+  },
+  {
+    "runNumber": "67377",
+    "rawCode": "MED",
+    "timestamp": "2026-12-01T15:58:36.674206-05:00",
+    "address": "1900 Block Garden Springs Drive",
+    "extra": {
+      "incidentNumber": "67377",
+      "run_id": "67377",
+      "address": "1900 Block Garden Springs Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E11,EC12,CRT1",
+      "units": "E11,EC12,CRT1",
+      "unitCount": "3",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67377"
+    }
   }
 ]
