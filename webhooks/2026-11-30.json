@@ -4090,5 +4090,27 @@
       "commandUnits": "205",
       "dedupeKey": "INCIDENT-67223"
     }
+  },
+  {
+    "runNumber": "67224",
+    "rawCode": "FPRT",
+    "timestamp": "2026-11-30T20:35:39.774380-05:00",
+    "address": "1920 Plaudit Place",
+    "extra": {
+      "incidentNumber": "67224",
+      "run_id": "67224",
+      "address": "1920 Plaudit Place",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E17,E21,L06,201",
+      "units": "E17,E21,L06,201",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "201",
+      "dedupeKey": "INCIDENT-67224"
+    }
   }
 ]
