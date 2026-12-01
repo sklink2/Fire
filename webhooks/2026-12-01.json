@@ -3254,5 +3254,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67389"
     }
+  },
+  {
+    "runNumber": "67390",
+    "rawCode": "FNGL",
+    "timestamp": "2026-12-01T16:58:44.252333-05:00",
+    "address": "1848 Alysheba Way",
+    "extra": {
+      "incidentNumber": "67390",
+      "run_id": "67390",
+      "address": "1848 Alysheba Way",
+      "rawType": "FNGL",
+      "typeCode": "FNGL",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E02,E21,L06,EC11,205,220",
+      "units": "E02,E21,L06,EC11,205,220",
+      "unitCount": "6",
+      "primaryTopic": "FNGL",
+      "commandUnits": "220,205",
+      "dedupeKey": "INCIDENT-67390"
+    }
   }
 ]
