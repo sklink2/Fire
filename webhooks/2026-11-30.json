@@ -4354,5 +4354,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67235"
     }
+  },
+  {
+    "runNumber": "67237",
+    "rawCode": "MED",
+    "timestamp": "2026-11-30T22:55:58.289850-05:00",
+    "address": "100 Block E Main Street",
+    "extra": {
+      "incidentNumber": "67237",
+      "run_id": "67237",
+      "address": "100 Block E Main Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC1",
+      "units": "EC1",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67237"
+    }
   }
 ]
