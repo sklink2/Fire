@@ -4112,5 +4112,27 @@
       "commandUnits": "201",
       "dedupeKey": "INCIDENT-67224"
     }
+  },
+  {
+    "runNumber": "67225",
+    "rawCode": "MED",
+    "timestamp": "2026-11-30T20:45:39.964990-05:00",
+    "address": "200 Block Manitoba Lane",
+    "extra": {
+      "incidentNumber": "67225",
+      "run_id": "67225",
+      "address": "200 Block Manitoba Lane",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E15,EC9",
+      "units": "E15,EC9",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67225"
+    }
   }
 ]
