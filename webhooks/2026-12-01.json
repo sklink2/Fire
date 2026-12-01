@@ -2110,5 +2110,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67338"
     }
+  },
+  {
+    "runNumber": "67337",
+    "rawCode": "MED",
+    "timestamp": "2026-12-01T12:34:45.595050-05:00",
+    "address": "300 Block S Mill Street",
+    "extra": {
+      "incidentNumber": "67337",
+      "run_id": "67337",
+      "address": "300 Block S Mill Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC10",
+      "units": "EC10",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67337"
+    }
   }
 ]
