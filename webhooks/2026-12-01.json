@@ -1802,5 +1802,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67323"
     }
+  },
+  {
+    "runNumber": "67325",
+    "rawCode": "FVEA",
+    "timestamp": "2026-12-01T11:31:15.961274-05:00",
+    "address": "Elm Tree Lane & E Second Street",
+    "extra": {
+      "incidentNumber": "67325",
+      "run_id": "67325",
+      "address": "Elm Tree Lane & E Second Street",
+      "rawType": "FVEA",
+      "typeCode": "FVEA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E01,EC1",
+      "units": "E01,EC1",
+      "unitCount": "2",
+      "primaryTopic": "FVEA",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67325"
+    }
   }
 ]
