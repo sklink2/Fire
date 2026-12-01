@@ -1230,5 +1230,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67295"
     }
+  },
+  {
+    "runNumber": "67298",
+    "rawCode": "MED",
+    "timestamp": "2026-12-01T08:57:29.699541-05:00",
+    "address": "100 Block Rose Street",
+    "extra": {
+      "incidentNumber": "67298",
+      "run_id": "67298",
+      "address": "100 Block Rose Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "L01,EC12",
+      "units": "L01,EC12",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67298"
+    }
   }
 ]
