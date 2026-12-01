@@ -3298,5 +3298,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67392"
     }
+  },
+  {
+    "runNumber": "67391",
+    "rawCode": "MED",
+    "timestamp": "2026-12-01T17:18:46.431711-05:00",
+    "address": "3300 Block Squire Creek Way",
+    "extra": {
+      "incidentNumber": "67391",
+      "run_id": "67391",
+      "address": "3300 Block Squire Creek Way",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E16,EC11,241",
+      "units": "E16,EC11,241",
+      "unitCount": "3",
+      "primaryTopic": "MED",
+      "commandUnits": "241",
+      "dedupeKey": "INCIDENT-67391"
+    }
   }
 ]
