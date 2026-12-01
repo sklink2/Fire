@@ -1824,5 +1824,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67325"
     }
+  },
+  {
+    "runNumber": "67324",
+    "rawCode": "FMEA",
+    "timestamp": "2026-12-01T11:31:16.295782-05:00",
+    "address": "3600 Palomar Centre Drive",
+    "extra": {
+      "incidentNumber": "67324",
+      "run_id": "67324",
+      "address": "3600 Palomar Centre Drive",
+      "rawType": "FMEA",
+      "typeCode": "FMEA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E11",
+      "units": "E11",
+      "unitCount": "1",
+      "primaryTopic": "FMEA",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67324"
+    }
   }
 ]
