@@ -240,5 +240,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67252"
     }
+  },
+  {
+    "runNumber": "67253",
+    "rawCode": "MED",
+    "timestamp": "2026-12-01T01:43:04.806538-05:00",
+    "address": "2700 Block Mable Lane",
+    "extra": {
+      "incidentNumber": "67253",
+      "run_id": "67253",
+      "address": "2700 Block Mable Lane",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E24,EC6",
+      "units": "E24,EC6",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67253"
+    }
   }
 ]
