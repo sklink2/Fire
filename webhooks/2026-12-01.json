@@ -2748,5 +2748,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67366"
     }
+  },
+  {
+    "runNumber": "67369",
+    "rawCode": "FFIA",
+    "timestamp": "2026-12-01T15:08:25.972065-05:00",
+    "address": "2009 Cambridge Drive",
+    "extra": {
+      "incidentNumber": "67369",
+      "run_id": "67369",
+      "address": "2009 Cambridge Drive",
+      "rawType": "FFIA",
+      "typeCode": "FFIA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E11,E14,L04,204",
+      "units": "E11,E14,L04,204",
+      "unitCount": "4",
+      "primaryTopic": "FFIA",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-67369"
+    }
   }
 ]
