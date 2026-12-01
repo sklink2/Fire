@@ -856,5 +856,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67280"
     }
+  },
+  {
+    "runNumber": "67281",
+    "rawCode": "MED",
+    "timestamp": "2026-12-01T07:13:55.640407-05:00",
+    "address": "300 Block Newtown Pike",
+    "extra": {
+      "incidentNumber": "67281",
+      "run_id": "67281",
+      "address": "300 Block Newtown Pike",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E04,EC6",
+      "units": "E04,EC6",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67281"
+    }
   }
 ]
