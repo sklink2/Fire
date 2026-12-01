@@ -350,5 +350,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67256"
     }
+  },
+  {
+    "runNumber": "67258",
+    "rawCode": "MED",
+    "timestamp": "2026-12-01T02:39:52.285312-05:00",
+    "address": "1500 Block University Drive",
+    "extra": {
+      "incidentNumber": "67258",
+      "run_id": "67258",
+      "address": "1500 Block University Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC7",
+      "units": "EC7",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67258"
+    }
   }
 ]
