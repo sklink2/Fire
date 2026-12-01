@@ -1978,5 +1978,27 @@
       "commandUnits": "241,204",
       "dedupeKey": "INCIDENT-67330"
     }
+  },
+  {
+    "runNumber": "67332",
+    "rawCode": "MED",
+    "timestamp": "2026-12-01T11:47:58.094308-05:00",
+    "address": "1800 Block Timber Creek Drive",
+    "extra": {
+      "incidentNumber": "67332",
+      "run_id": "67332",
+      "address": "1800 Block Timber Creek Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E08,EC11",
+      "units": "E08,EC11",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67332"
+    }
   }
 ]
