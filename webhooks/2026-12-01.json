@@ -2418,5 +2418,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67351"
     }
+  },
+  {
+    "runNumber": "67352",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-01T13:48:16.441098-05:00",
+    "address": "1601 Mercer Road",
+    "extra": {
+      "incidentNumber": "67352",
+      "run_id": "67352",
+      "address": "1601 Mercer Road",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E10,E24,L03,203",
+      "units": "E10,E24,L03,203",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "203",
+      "dedupeKey": "INCIDENT-67352"
+    }
   }
 ]
