@@ -3606,5 +3606,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67406"
     }
+  },
+  {
+    "runNumber": "67405",
+    "rawCode": "FMIS",
+    "timestamp": "2026-12-01T18:32:17.781793-05:00",
+    "address": "1921 Chris Drive",
+    "extra": {
+      "incidentNumber": "67405",
+      "run_id": "67405",
+      "address": "1921 Chris Drive",
+      "rawType": "FMIS",
+      "typeCode": "FMIS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E19,205",
+      "units": "E19,205",
+      "unitCount": "2",
+      "primaryTopic": "FMIS",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-67405"
+    }
   }
 ]
