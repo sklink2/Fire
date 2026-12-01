@@ -1318,5 +1318,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67300"
     }
+  },
+  {
+    "runNumber": "67302",
+    "rawCode": "MED",
+    "timestamp": "2026-12-01T09:14:15.160947-05:00",
+    "address": "1000 Block Monarch Street",
+    "extra": {
+      "incidentNumber": "67302",
+      "run_id": "67302",
+      "address": "1000 Block Monarch Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E20,EC2",
+      "units": "E20,EC2",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67302"
+    }
   }
 ]
