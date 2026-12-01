@@ -3782,5 +3782,27 @@
       "commandUnits": "205",
       "dedupeKey": "INCIDENT-67209"
     }
+  },
+  {
+    "runNumber": "67210",
+    "rawCode": "FSIA",
+    "timestamp": "2026-11-30T19:08:44.322714-05:00",
+    "address": "Blackburn Avenue & W Fourth Street",
+    "extra": {
+      "incidentNumber": "67210",
+      "run_id": "67210",
+      "address": "Blackburn Avenue & W Fourth Street",
+      "rawType": "FSIA",
+      "typeCode": "FSIA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E04,E10,204",
+      "units": "E04,E10,204",
+      "unitCount": "3",
+      "primaryTopic": "FSIA",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-67210"
+    }
   }
 ]
