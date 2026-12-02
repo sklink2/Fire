@@ -482,5 +482,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67466"
     }
+  },
+  {
+    "runNumber": "67469",
+    "rawCode": "MED",
+    "timestamp": "2026-12-02T05:10:31.193679-05:00",
+    "address": "1500 Block Lindy Lane",
+    "extra": {
+      "incidentNumber": "67469",
+      "run_id": "67469",
+      "address": "1500 Block Lindy Lane",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E02,EC8",
+      "units": "E02,EC8",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67469"
+    }
   }
 ]
