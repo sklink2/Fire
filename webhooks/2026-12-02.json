@@ -1120,5 +1120,27 @@
       "commandUnits": "205",
       "dedupeKey": "INCIDENT-67495"
     }
+  },
+  {
+    "runNumber": "67497",
+    "rawCode": "MED",
+    "timestamp": "2026-12-02T09:11:06.313453-05:00",
+    "address": "500 Block Lamont Drive",
+    "extra": {
+      "incidentNumber": "67497",
+      "run_id": "67497",
+      "address": "500 Block Lamont Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC12",
+      "units": "EC12",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67497"
+    }
   }
 ]
