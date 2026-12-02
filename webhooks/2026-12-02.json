@@ -3430,5 +3430,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67599"
     }
+  },
+  {
+    "runNumber": "67597",
+    "rawCode": "FSMO",
+    "timestamp": "2026-12-02T17:42:25.474815-05:00",
+    "address": "1976 Justice Drive",
+    "extra": {
+      "incidentNumber": "67597",
+      "run_id": "67597",
+      "address": "1976 Justice Drive",
+      "rawType": "FSMO",
+      "typeCode": "FSMO",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E02,E17,E23,L05,201",
+      "units": "E02,E17,E23,L05,201",
+      "unitCount": "5",
+      "primaryTopic": "FSMO",
+      "commandUnits": "201",
+      "dedupeKey": "INCIDENT-67597"
+    }
   }
 ]
