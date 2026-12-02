@@ -4178,5 +4178,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67431"
     }
+  },
+  {
+    "runNumber": "67432",
+    "rawCode": "FELS",
+    "timestamp": "2026-12-01T20:59:19.906947-05:00",
+    "address": "441 W Second Street",
+    "extra": {
+      "incidentNumber": "67432",
+      "run_id": "67432",
+      "address": "441 W Second Street",
+      "rawType": "FELS",
+      "typeCode": "FELS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "L01,204,RS1",
+      "units": "L01,204,RS1",
+      "unitCount": "3",
+      "primaryTopic": "FELS",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-67432"
+    }
   }
 ]
