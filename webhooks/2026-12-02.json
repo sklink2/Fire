@@ -2220,5 +2220,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67546"
     }
+  },
+  {
+    "runNumber": "67545",
+    "rawCode": "MED",
+    "timestamp": "2026-12-02T13:41:49.435955-05:00",
+    "address": "500 Block Breckenridge Street",
+    "extra": {
+      "incidentNumber": "67545",
+      "run_id": "67545",
+      "address": "500 Block Breckenridge Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E01,EC3",
+      "units": "E01,EC3",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67545"
+    }
   }
 ]
