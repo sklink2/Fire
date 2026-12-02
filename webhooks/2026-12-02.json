@@ -284,5 +284,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67458"
     }
+  },
+  {
+    "runNumber": "67459",
+    "rawCode": "MED",
+    "timestamp": "2026-12-02T02:10:05.472849-05:00",
+    "address": "200 Block Chippendale Circle",
+    "extra": {
+      "incidentNumber": "67459",
+      "run_id": "67459",
+      "address": "200 Block Chippendale Circle",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E09,EC2",
+      "units": "E09,EC2",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67459"
+    }
   }
 ]
