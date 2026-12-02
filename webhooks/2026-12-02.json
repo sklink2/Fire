@@ -2396,5 +2396,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67553"
     }
+  },
+  {
+    "runNumber": "67552",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-02T14:11:54.930583-05:00",
+    "address": "3060 Fieldstone Way",
+    "extra": {
+      "incidentNumber": "67552",
+      "run_id": "67552",
+      "address": "3060 Fieldstone Way",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E11,E12,E20,L01,204",
+      "units": "E11,E12,E20,L01,204",
+      "unitCount": "5",
+      "primaryTopic": "FPRT",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-67552"
+    }
   }
 ]
