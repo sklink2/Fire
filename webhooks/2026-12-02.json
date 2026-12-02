@@ -2770,5 +2770,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67569"
     }
+  },
+  {
+    "runNumber": "67570",
+    "rawCode": "FVIS",
+    "timestamp": "2026-12-02T15:32:05.799477-05:00",
+    "address": "2136 Alexandria Drive",
+    "extra": {
+      "incidentNumber": "67570",
+      "run_id": "67570",
+      "address": "2136 Alexandria Drive",
+      "rawType": "FVIS",
+      "typeCode": "FVIS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E12,E20,L04,EC12,203,RS1",
+      "units": "E12,E20,L04,EC12,203,RS1",
+      "unitCount": "6",
+      "primaryTopic": "FVIS",
+      "commandUnits": "203",
+      "dedupeKey": "INCIDENT-67570"
+    }
   }
 ]
