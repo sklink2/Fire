@@ -4464,5 +4464,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67443"
     }
+  },
+  {
+    "runNumber": "67445",
+    "rawCode": "MED",
+    "timestamp": "2026-12-01T23:19:38.030529-05:00",
+    "address": "700 Block Shelby Avenue",
+    "extra": {
+      "incidentNumber": "67445",
+      "run_id": "67445",
+      "address": "700 Block Shelby Avenue",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E02,EC1",
+      "units": "E02,EC1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67445"
+    }
   }
 ]
