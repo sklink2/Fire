@@ -4134,5 +4134,27 @@
       "commandUnits": "204",
       "dedupeKey": "INCIDENT-67429"
     }
+  },
+  {
+    "runNumber": "67430",
+    "rawCode": "MED",
+    "timestamp": "2026-12-01T20:45:58.080054-05:00",
+    "address": "4200 Block Saron Drive",
+    "extra": {
+      "incidentNumber": "67430",
+      "run_id": "67430",
+      "address": "4200 Block Saron Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC4",
+      "units": "EC4",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67430"
+    }
   }
 ]
