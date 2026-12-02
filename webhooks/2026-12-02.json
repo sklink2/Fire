@@ -3474,5 +3474,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67600"
     }
+  },
+  {
+    "runNumber": "67602",
+    "rawCode": "MED",
+    "timestamp": "2026-12-02T18:05:48.468559-05:00",
+    "address": "500 Block Bayberry Bend",
+    "extra": {
+      "incidentNumber": "67602",
+      "run_id": "67602",
+      "address": "500 Block Bayberry Bend",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "L07,EC9",
+      "units": "L07,EC9",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67602"
+    }
   }
 ]
