@@ -240,5 +240,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67456"
     }
+  },
+  {
+    "runNumber": "67457",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-02T01:50:02.269454-05:00",
+    "address": "2305 Palumbo Drive",
+    "extra": {
+      "incidentNumber": "67457",
+      "run_id": "67457",
+      "address": "2305 Palumbo Drive",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E02,E09,L05,201",
+      "units": "E02,E09,L05,201",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "201",
+      "dedupeKey": "INCIDENT-67457"
+    }
   }
 ]
