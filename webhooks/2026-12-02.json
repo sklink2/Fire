@@ -1010,5 +1010,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67491"
     }
+  },
+  {
+    "runNumber": "67492",
+    "rawCode": "FGAO",
+    "timestamp": "2026-12-02T08:24:20.180831-05:00",
+    "address": "4500 Alverstone Place",
+    "extra": {
+      "incidentNumber": "67492",
+      "run_id": "67492",
+      "address": "4500 Alverstone Place",
+      "rawType": "FGAO",
+      "typeCode": "FGAO",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E16,E22",
+      "units": "E16,E22",
+      "unitCount": "2",
+      "primaryTopic": "FGAO",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67492"
+    }
   }
 ]
