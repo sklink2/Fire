@@ -3144,5 +3144,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67587"
     }
+  },
+  {
+    "runNumber": "67586",
+    "rawCode": "MED",
+    "timestamp": "2026-12-02T16:32:16.118879-05:00",
+    "address": "500 Block Dabney Drive",
+    "extra": {
+      "incidentNumber": "67586",
+      "run_id": "67586",
+      "address": "500 Block Dabney Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "L06,EC11",
+      "units": "L06,EC11",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67586"
+    }
   }
 ]
