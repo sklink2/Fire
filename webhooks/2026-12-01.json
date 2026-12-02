@@ -4112,5 +4112,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67428"
     }
+  },
+  {
+    "runNumber": "67429",
+    "rawCode": "FSIA",
+    "timestamp": "2026-12-01T20:25:55.399781-05:00",
+    "address": "825 Lane Allen Road",
+    "extra": {
+      "incidentNumber": "67429",
+      "run_id": "67429",
+      "address": "825 Lane Allen Road",
+      "rawType": "FSIA",
+      "typeCode": "FSIA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E12,E14,204",
+      "units": "E12,E14,204",
+      "unitCount": "3",
+      "primaryTopic": "FSIA",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-67429"
+    }
   }
 ]
