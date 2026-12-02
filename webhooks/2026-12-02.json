@@ -1076,5 +1076,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67494"
     }
+  },
+  {
+    "runNumber": "67496",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-02T09:04:25.347573-05:00",
+    "address": "236 Bolivar Street",
+    "extra": {
+      "incidentNumber": "67496",
+      "run_id": "67496",
+      "address": "236 Bolivar Street",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E15,L02,204",
+      "units": "E15,L02,204",
+      "unitCount": "3",
+      "primaryTopic": "FPRT",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-67496"
+    }
   }
 ]
