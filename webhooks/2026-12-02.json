@@ -2946,5 +2946,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67574"
     }
+  },
+  {
+    "runNumber": "67578",
+    "rawCode": "MED",
+    "timestamp": "2026-12-02T16:02:10.346239-05:00",
+    "address": "400 Block Waller Avenue",
+    "extra": {
+      "incidentNumber": "67578",
+      "run_id": "67578",
+      "address": "400 Block Waller Avenue",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC1",
+      "units": "EC1",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67578"
+    }
   }
 ]
