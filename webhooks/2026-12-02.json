@@ -2330,5 +2330,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67550"
     }
+  },
+  {
+    "runNumber": "67551",
+    "rawCode": "MED",
+    "timestamp": "2026-12-02T14:05:11.905568-05:00",
+    "address": "1000 Block Lemon Rue Way",
+    "extra": {
+      "incidentNumber": "67551",
+      "run_id": "67551",
+      "address": "1000 Block Lemon Rue Way",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E22,EC13",
+      "units": "E22,EC13",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67551"
+    }
   }
 ]
