@@ -3386,5 +3386,27 @@
       "commandUnits": "201",
       "dedupeKey": "INCIDENT-67597"
     }
+  },
+  {
+    "runNumber": "67598",
+    "rawCode": "MED",
+    "timestamp": "2026-12-02T17:39:04.243923-05:00",
+    "address": "1700 Block Old Paris Road",
+    "extra": {
+      "incidentNumber": "67598",
+      "run_id": "67598",
+      "address": "1700 Block Old Paris Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC3",
+      "units": "EC3",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67598"
+    }
   }
 ]
