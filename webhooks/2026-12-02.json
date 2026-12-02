@@ -878,5 +878,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67485"
     }
+  },
+  {
+    "runNumber": "67486",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-02T07:34:15.688772-05:00",
+    "address": "2400 Greatstone Pt",
+    "extra": {
+      "incidentNumber": "67486",
+      "run_id": "67486",
+      "address": "2400 Greatstone Pt",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E11,E20,L04,204",
+      "units": "E11,E20,L04,204",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-67486"
+    }
   }
 ]
