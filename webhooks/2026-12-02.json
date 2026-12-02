@@ -900,5 +900,27 @@
       "commandUnits": "204",
       "dedupeKey": "INCIDENT-67486"
     }
+  },
+  {
+    "runNumber": "67487",
+    "rawCode": "MED",
+    "timestamp": "2026-12-02T07:37:34.448691-05:00",
+    "address": "100 Block Venice Park",
+    "extra": {
+      "incidentNumber": "67487",
+      "run_id": "67487",
+      "address": "100 Block Venice Park",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC12",
+      "units": "EC12",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67487"
+    }
   }
 ]
