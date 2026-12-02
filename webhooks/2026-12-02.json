@@ -1186,5 +1186,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67499"
     }
+  },
+  {
+    "runNumber": "67500",
+    "rawCode": "FNGL",
+    "timestamp": "2026-12-02T09:31:09.923872-05:00",
+    "address": "501 Library Drive",
+    "extra": {
+      "incidentNumber": "67500",
+      "run_id": "67500",
+      "address": "501 Library Drive",
+      "rawType": "FNGL",
+      "typeCode": "FNGL",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E06,E11,L04,EC10,204,220",
+      "units": "E06,E11,L04,EC10,204,220",
+      "unitCount": "6",
+      "primaryTopic": "FNGL",
+      "commandUnits": "220,204",
+      "dedupeKey": "INCIDENT-67500"
+    }
   }
 ]
