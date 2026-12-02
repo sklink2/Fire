@@ -1230,5 +1230,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67501"
     }
+  },
+  {
+    "runNumber": "67502",
+    "rawCode": "MED",
+    "timestamp": "2026-12-02T09:47:52.567341-05:00",
+    "address": "1500 Block Summa Meadow Drive",
+    "extra": {
+      "incidentNumber": "67502",
+      "run_id": "67502",
+      "address": "1500 Block Summa Meadow Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "L07,EC13",
+      "units": "L07,EC13",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67502"
+    }
   }
 ]
