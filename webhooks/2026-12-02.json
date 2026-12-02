@@ -1758,5 +1758,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67526"
     }
+  },
+  {
+    "runNumber": "67525",
+    "rawCode": "MED",
+    "timestamp": "2026-12-02T12:01:31.759903-05:00",
+    "address": "600 Block Cardinal Lane",
+    "extra": {
+      "incidentNumber": "67525",
+      "run_id": "67525",
+      "address": "600 Block Cardinal Lane",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC3",
+      "units": "EC3",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67525"
+    }
   }
 ]
