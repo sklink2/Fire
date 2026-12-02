@@ -3980,5 +3980,27 @@
       "commandUnits": "220,202",
       "dedupeKey": "INCIDENT-67422"
     }
+  },
+  {
+    "runNumber": "67424",
+    "rawCode": "MED",
+    "timestamp": "2026-12-01T20:05:52.605214-05:00",
+    "address": "400 Block Meadow Valley Road",
+    "extra": {
+      "incidentNumber": "67424",
+      "run_id": "67424",
+      "address": "400 Block Meadow Valley Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E24,EC10",
+      "units": "E24,EC10",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67424"
+    }
   }
 ]
