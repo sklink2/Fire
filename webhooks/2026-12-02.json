@@ -2154,5 +2154,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67542"
     }
+  },
+  {
+    "runNumber": "67544",
+    "rawCode": "MED",
+    "timestamp": "2026-12-02T13:28:25.509582-05:00",
+    "address": "300 Block Foreman Avenue",
+    "extra": {
+      "incidentNumber": "67544",
+      "run_id": "67544",
+      "address": "300 Block Foreman Avenue",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC7,RS1",
+      "units": "EC7,RS1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67544"
+    }
   }
 ]
