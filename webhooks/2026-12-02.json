@@ -130,5 +130,27 @@
       "commandUnits": "202",
       "dedupeKey": "INCIDENT-67451"
     }
+  },
+  {
+    "runNumber": "67452",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-02T01:13:15.984660-05:00",
+    "address": "524 Southridge Drive",
+    "extra": {
+      "incidentNumber": "67452",
+      "run_id": "67452",
+      "address": "524 Southridge Drive",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E08,E10,L03,201",
+      "units": "E08,E10,L03,201",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "201",
+      "dedupeKey": "INCIDENT-67452"
+    }
   }
 ]
