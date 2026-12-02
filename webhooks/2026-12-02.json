@@ -724,5 +724,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67477"
     }
+  },
+  {
+    "runNumber": "67479",
+    "rawCode": "MED",
+    "timestamp": "2026-12-02T06:34:04.144308-05:00",
+    "address": "1000 Block Cross Keys Road",
+    "extra": {
+      "incidentNumber": "67479",
+      "run_id": "67479",
+      "address": "1000 Block Cross Keys Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E14,EC12",
+      "units": "E14,EC12",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67479"
+    }
   }
 ]
