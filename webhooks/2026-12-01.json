@@ -3958,5 +3958,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67421"
     }
+  },
+  {
+    "runNumber": "67422",
+    "rawCode": "FNGL",
+    "timestamp": "2026-12-01T20:02:32.884405-05:00",
+    "address": "1539 Van Buren Drive",
+    "extra": {
+      "incidentNumber": "67422",
+      "run_id": "67422",
+      "address": "1539 Van Buren Drive",
+      "rawType": "FNGL",
+      "typeCode": "FNGL",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E08,E10,L03,EC8,202,220",
+      "units": "E08,E10,L03,EC8,202,220",
+      "unitCount": "6",
+      "primaryTopic": "FNGL",
+      "commandUnits": "220,202",
+      "dedupeKey": "INCIDENT-67422"
+    }
   }
 ]
