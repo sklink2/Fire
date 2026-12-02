@@ -3584,5 +3584,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67605"
     }
+  },
+  {
+    "runNumber": "67607",
+    "rawCode": "MED",
+    "timestamp": "2026-12-02T18:29:14.134843-05:00",
+    "address": "1800 Block Richmond Road",
+    "extra": {
+      "incidentNumber": "67607",
+      "run_id": "67607",
+      "address": "1800 Block Richmond Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E09,EC2",
+      "units": "E09,EC2",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67607"
+    }
   }
 ]
