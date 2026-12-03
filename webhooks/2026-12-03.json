@@ -4244,5 +4244,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67845"
     }
+  },
+  {
+    "runNumber": "67848",
+    "rawCode": "FNGL",
+    "timestamp": "2026-12-03T18:49:35.992394-05:00",
+    "address": "1401 Maybank Park",
+    "extra": {
+      "incidentNumber": "67848",
+      "run_id": "67848",
+      "address": "1401 Maybank Park",
+      "rawType": "FNGL",
+      "typeCode": "FNGL",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E02,E08,L05,EC8,201,220",
+      "units": "E02,E08,L05,EC8,201,220",
+      "unitCount": "6",
+      "primaryTopic": "FNGL",
+      "commandUnits": "220,201",
+      "dedupeKey": "INCIDENT-67848"
+    }
   }
 ]
