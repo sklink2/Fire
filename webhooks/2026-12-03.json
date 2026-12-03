@@ -1274,5 +1274,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67708"
     }
+  },
+  {
+    "runNumber": "67707",
+    "rawCode": "MED",
+    "timestamp": "2026-12-03T08:48:01.601235-05:00",
+    "address": "3800 Block Pine Ridge Way",
+    "extra": {
+      "incidentNumber": "67707",
+      "run_id": "67707",
+      "address": "3800 Block Pine Ridge Way",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E20,EC10",
+      "units": "E20,EC10",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67707"
+    }
   }
 ]
