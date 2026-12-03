@@ -2858,5 +2858,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67783"
     }
+  },
+  {
+    "runNumber": "67785",
+    "rawCode": "MED",
+    "timestamp": "2026-12-03T14:25:35.842647-05:00",
+    "address": "75 Sb / 120.0 Mm (Iron Works",
+    "extra": {
+      "incidentNumber": "67785",
+      "run_id": "67785",
+      "address": "75 Sb / 120.0 Mm (Iron Works",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E04,E19",
+      "units": "E04,E19",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67785"
+    }
   }
 ]
