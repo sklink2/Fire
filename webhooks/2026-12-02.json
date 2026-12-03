@@ -4530,5 +4530,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67648"
     }
+  },
+  {
+    "runNumber": "67649",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-02T23:39:58.046744-05:00",
+    "address": "1976 Justice Drive",
+    "extra": {
+      "incidentNumber": "67649",
+      "run_id": "67649",
+      "address": "1976 Justice Drive",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E02,E17,E21,L06,201",
+      "units": "E02,E17,E21,L06,201",
+      "unitCount": "5",
+      "primaryTopic": "FPRT",
+      "commandUnits": "201",
+      "dedupeKey": "INCIDENT-67649"
+    }
   }
 ]
