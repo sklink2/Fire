@@ -4200,5 +4200,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67633"
     }
+  },
+  {
+    "runNumber": "67634",
+    "rawCode": "FSIA",
+    "timestamp": "2026-12-02T21:02:55.196817-05:00",
+    "address": "3912 English Oak Circle",
+    "extra": {
+      "incidentNumber": "67634",
+      "run_id": "67634",
+      "address": "3912 English Oak Circle",
+      "rawType": "FSIA",
+      "typeCode": "FSIA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E15,E20,202",
+      "units": "E15,E20,202",
+      "unitCount": "3",
+      "primaryTopic": "FSIA",
+      "commandUnits": "202",
+      "dedupeKey": "INCIDENT-67634"
+    }
   }
 ]
