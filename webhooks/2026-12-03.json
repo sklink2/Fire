@@ -2220,5 +2220,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67754"
     }
+  },
+  {
+    "runNumber": "67757",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-03T12:41:58.835762-05:00",
+    "address": "641 Maxwelton Court",
+    "extra": {
+      "incidentNumber": "67757",
+      "run_id": "67757",
+      "address": "641 Maxwelton Court",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E05,E06,L02,204",
+      "units": "E05,E06,L02,204",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-67757"
+    }
   }
 ]
