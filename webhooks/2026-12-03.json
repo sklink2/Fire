@@ -130,5 +130,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67657"
     }
+  },
+  {
+    "runNumber": "67658",
+    "rawCode": "MED",
+    "timestamp": "2026-12-03T01:30:16.459858-05:00",
+    "address": "2000 Block Bridgeport Drive",
+    "extra": {
+      "incidentNumber": "67658",
+      "run_id": "67658",
+      "address": "2000 Block Bridgeport Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC2",
+      "units": "EC2",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67658"
+    }
   }
 ]
