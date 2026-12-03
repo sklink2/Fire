@@ -3276,5 +3276,27 @@
       "commandUnits": "204",
       "dedupeKey": "INCIDENT-67804"
     }
+  },
+  {
+    "runNumber": "67805",
+    "rawCode": "MED",
+    "timestamp": "2026-12-03T15:42:28.233801-05:00",
+    "address": "1000 Block Tanbark Road",
+    "extra": {
+      "incidentNumber": "67805",
+      "run_id": "67805",
+      "address": "1000 Block Tanbark Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E16,EC2",
+      "units": "E16,EC2",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67805"
+    }
   }
 ]
