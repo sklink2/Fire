@@ -3210,5 +3210,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67801"
     }
+  },
+  {
+    "runNumber": "67803",
+    "rawCode": "MED",
+    "timestamp": "2026-12-03T15:25:44.192171-05:00",
+    "address": "300 Block Hannah Todd Place",
+    "extra": {
+      "incidentNumber": "67803",
+      "run_id": "67803",
+      "address": "300 Block Hannah Todd Place",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E09,L06,EC2",
+      "units": "E09,L06,EC2",
+      "unitCount": "3",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67803"
+    }
   }
 ]
