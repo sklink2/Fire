@@ -2308,5 +2308,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67759"
     }
+  },
+  {
+    "runNumber": "67760",
+    "rawCode": "FOTS",
+    "timestamp": "2026-12-03T12:55:21.328955-05:00",
+    "address": "219 E Third Street",
+    "extra": {
+      "incidentNumber": "67760",
+      "run_id": "67760",
+      "address": "219 E Third Street",
+      "rawType": "FOTS",
+      "typeCode": "FOTS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "L01",
+      "units": "L01",
+      "unitCount": "1",
+      "primaryTopic": "FOTS",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67760"
+    }
   }
 ]
