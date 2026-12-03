@@ -4222,5 +4222,27 @@
       "commandUnits": "202",
       "dedupeKey": "INCIDENT-67634"
     }
+  },
+  {
+    "runNumber": "67636",
+    "rawCode": "MED",
+    "timestamp": "2026-12-02T21:12:56.345169-05:00",
+    "address": "2600 Block Woodlawn Way",
+    "extra": {
+      "incidentNumber": "67636",
+      "run_id": "67636",
+      "address": "2600 Block Woodlawn Way",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E24,EC6",
+      "units": "E24,EC6",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67636"
+    }
   }
 ]
