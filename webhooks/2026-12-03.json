@@ -2550,5 +2550,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67772"
     }
+  },
+  {
+    "runNumber": "67771",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-03T13:45:30.533470-05:00",
+    "address": "424 Lewis Hargett Circle",
+    "extra": {
+      "incidentNumber": "67771",
+      "run_id": "67771",
+      "address": "424 Lewis Hargett Circle",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E15,E20,L04,204",
+      "units": "E15,E20,L04,204",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-67771"
+    }
   }
 ]
