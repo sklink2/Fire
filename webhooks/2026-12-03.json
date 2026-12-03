@@ -3958,5 +3958,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67833"
     }
+  },
+  {
+    "runNumber": "67836",
+    "rawCode": "FSIA",
+    "timestamp": "2026-12-03T17:52:46.817545-05:00",
+    "address": "3508 Crawley Lane",
+    "extra": {
+      "incidentNumber": "67836",
+      "run_id": "67836",
+      "address": "3508 Crawley Lane",
+      "rawType": "FSIA",
+      "typeCode": "FSIA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E18,E22,202",
+      "units": "E18,E22,202",
+      "unitCount": "3",
+      "primaryTopic": "FSIA",
+      "commandUnits": "202",
+      "dedupeKey": "INCIDENT-67836"
+    }
   }
 ]
