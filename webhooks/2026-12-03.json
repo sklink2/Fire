@@ -3584,5 +3584,27 @@
       "commandUnits": "202",
       "dedupeKey": "INCIDENT-67818"
     }
+  },
+  {
+    "runNumber": "67817",
+    "rawCode": "FDET",
+    "timestamp": "2026-12-03T16:49:18.392332-05:00",
+    "address": "435 W High Street",
+    "extra": {
+      "incidentNumber": "67817",
+      "run_id": "67817",
+      "address": "435 W High Street",
+      "rawType": "FDET",
+      "typeCode": "FDET",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC35",
+      "units": "EC35",
+      "unitCount": "1",
+      "primaryTopic": "FDET",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67817"
+    }
   }
 ]
