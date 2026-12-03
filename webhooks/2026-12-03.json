@@ -64,5 +64,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67654"
     }
+  },
+  {
+    "runNumber": "67655",
+    "rawCode": "FNGL",
+    "timestamp": "2026-12-03T01:00:12.112605-05:00",
+    "address": "419 W Sixth Street",
+    "extra": {
+      "incidentNumber": "67655",
+      "run_id": "67655",
+      "address": "419 W Sixth Street",
+      "rawType": "FNGL",
+      "typeCode": "FNGL",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E04,E06,L01,EC1,205,220",
+      "units": "E04,E06,L01,EC1,205,220",
+      "unitCount": "6",
+      "primaryTopic": "FNGL",
+      "commandUnits": "220,205",
+      "dedupeKey": "INCIDENT-67655"
+    }
   }
 ]
