@@ -4068,5 +4068,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67627"
     }
+  },
+  {
+    "runNumber": "67629",
+    "rawCode": "FSIA",
+    "timestamp": "2026-12-02T20:46:14.145559-05:00",
+    "address": "805 Muir Station Road",
+    "extra": {
+      "incidentNumber": "67629",
+      "run_id": "67629",
+      "address": "805 Muir Station Road",
+      "rawType": "FSIA",
+      "typeCode": "FSIA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E19,E23,201",
+      "units": "E19,E23,201",
+      "unitCount": "3",
+      "primaryTopic": "FSIA",
+      "commandUnits": "201",
+      "dedupeKey": "INCIDENT-67629"
+    }
   }
 ]
