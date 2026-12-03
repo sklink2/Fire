@@ -1626,5 +1626,27 @@
       "commandUnits": "205",
       "dedupeKey": "INCIDENT-67725"
     }
+  },
+  {
+    "runNumber": "67724",
+    "rawCode": "MED",
+    "timestamp": "2026-12-03T10:21:38.417735-05:00",
+    "address": "2100 Block Naples Lane",
+    "extra": {
+      "incidentNumber": "67724",
+      "run_id": "67724",
+      "address": "2100 Block Naples Lane",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "L04,EC7",
+      "units": "L04,EC7",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67724"
+    }
   }
 ]
