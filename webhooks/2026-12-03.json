@@ -2968,5 +2968,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67788"
     }
+  },
+  {
+    "runNumber": "67790",
+    "rawCode": "MED",
+    "timestamp": "2026-12-03T14:48:58.719046-05:00",
+    "address": "1100 Block Horsemans Lane",
+    "extra": {
+      "incidentNumber": "67790",
+      "run_id": "67790",
+      "address": "1100 Block Horsemans Lane",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E11,EC2",
+      "units": "E11,EC2",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67790"
+    }
   }
 ]
