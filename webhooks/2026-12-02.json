@@ -4090,5 +4090,27 @@
       "commandUnits": "201",
       "dedupeKey": "INCIDENT-67629"
     }
+  },
+  {
+    "runNumber": "67628",
+    "rawCode": "MED",
+    "timestamp": "2026-12-02T20:46:14.520596-05:00",
+    "address": "300 Block S Limestone",
+    "extra": {
+      "incidentNumber": "67628",
+      "run_id": "67628",
+      "address": "300 Block S Limestone",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E06,EC7",
+      "units": "E06,EC7",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67628"
+    }
   }
 ]
