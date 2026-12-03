@@ -1736,5 +1736,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67730"
     }
+  },
+  {
+    "runNumber": "67732",
+    "rawCode": "FINV",
+    "timestamp": "2026-12-03T10:48:21.474793-05:00",
+    "address": "195 N Ashland Avenue",
+    "extra": {
+      "incidentNumber": "67732",
+      "run_id": "67732",
+      "address": "195 N Ashland Avenue",
+      "rawType": "FINV",
+      "typeCode": "FINV",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E01",
+      "units": "E01",
+      "unitCount": "1",
+      "primaryTopic": "FINV",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67732"
+    }
   }
 ]
