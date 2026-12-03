@@ -3870,5 +3870,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67618"
     }
+  },
+  {
+    "runNumber": "67619",
+    "rawCode": "MED",
+    "timestamp": "2026-12-02T19:42:44.449463-05:00",
+    "address": "2200 Block Jimtown Lane",
+    "extra": {
+      "incidentNumber": "67619",
+      "run_id": "67619",
+      "address": "2200 Block Jimtown Lane",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E19,EC3",
+      "units": "E19,EC3",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67619"
+    }
   }
 ]
