@@ -724,5 +724,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67683"
     }
+  },
+  {
+    "runNumber": "67685",
+    "rawCode": "FCAR",
+    "timestamp": "2026-12-03T07:07:44.484131-05:00",
+    "address": "2601 Sandersville Road",
+    "extra": {
+      "incidentNumber": "67685",
+      "run_id": "67685",
+      "address": "2601 Sandersville Road",
+      "rawType": "FCAR",
+      "typeCode": "FCAR",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "L03",
+      "units": "L03",
+      "unitCount": "1",
+      "primaryTopic": "FCAR",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67685"
+    }
   }
 ]
