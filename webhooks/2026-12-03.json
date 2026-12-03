@@ -3078,5 +3078,27 @@
       "commandUnits": "205",
       "dedupeKey": "INCIDENT-67793"
     }
+  },
+  {
+    "runNumber": "67792",
+    "rawCode": "MED",
+    "timestamp": "2026-12-03T15:05:42.637617-05:00",
+    "address": "300 Block Squires Circle",
+    "extra": {
+      "incidentNumber": "67792",
+      "run_id": "67792",
+      "address": "300 Block Squires Circle",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC13",
+      "units": "EC13",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67792"
+    }
   }
 ]
