@@ -1142,5 +1142,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67703"
     }
+  },
+  {
+    "runNumber": "67704",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-03T08:31:20.487990-05:00",
+    "address": "1750 Pleasant Ridge Drive",
+    "extra": {
+      "incidentNumber": "67704",
+      "run_id": "67704",
+      "address": "1750 Pleasant Ridge Drive",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E17,E21,L06,202",
+      "units": "E17,E21,L06,202",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "202",
+      "dedupeKey": "INCIDENT-67704"
+    }
   }
 ]
