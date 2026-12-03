@@ -680,5 +680,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67682"
     }
+  },
+  {
+    "runNumber": "67684",
+    "rawCode": "MED",
+    "timestamp": "2026-12-03T06:54:23.431648-05:00",
+    "address": "3500 Block Laredo Drive",
+    "extra": {
+      "incidentNumber": "67684",
+      "run_id": "67684",
+      "address": "3500 Block Laredo Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E07,EC4",
+      "units": "E07,EC4",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67684"
+    }
   }
 ]
