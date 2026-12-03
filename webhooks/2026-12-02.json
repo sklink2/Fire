@@ -4046,5 +4046,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67626"
     }
+  },
+  {
+    "runNumber": "67627",
+    "rawCode": "FINV",
+    "timestamp": "2026-12-02T20:36:10.585260-05:00",
+    "address": "2070 Garden Springs Drive",
+    "extra": {
+      "incidentNumber": "67627",
+      "run_id": "67627",
+      "address": "2070 Garden Springs Drive",
+      "rawType": "FINV",
+      "typeCode": "FINV",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E11,L04",
+      "units": "E11,L04",
+      "unitCount": "2",
+      "primaryTopic": "FINV",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67627"
+    }
   }
 ]
