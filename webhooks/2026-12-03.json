@@ -2088,5 +2088,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67749"
     }
+  },
+  {
+    "runNumber": "67750",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-03T12:25:15.831588-05:00",
+    "address": "608 W Main Street",
+    "extra": {
+      "incidentNumber": "67750",
+      "run_id": "67750",
+      "address": "608 W Main Street",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E04,E13,L02,205",
+      "units": "E04,E13,L02,205",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-67750"
+    }
   }
 ]
