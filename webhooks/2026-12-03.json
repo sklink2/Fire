@@ -3056,5 +3056,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67794"
     }
+  },
+  {
+    "runNumber": "67793",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-03T15:05:42.322716-05:00",
+    "address": "327 Chinoe Road",
+    "extra": {
+      "incidentNumber": "67793",
+      "run_id": "67793",
+      "address": "327 Chinoe Road",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E05,E09,L02,205",
+      "units": "E05,E09,L02,205",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-67793"
+    }
   }
 ]
