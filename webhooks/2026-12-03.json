@@ -482,5 +482,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67673"
     }
+  },
+  {
+    "runNumber": "67674",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-03T05:44:13.330102-05:00",
+    "address": "1349 Centre Parkway",
+    "extra": {
+      "incidentNumber": "67674",
+      "run_id": "67674",
+      "address": "1349 Centre Parkway",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E07,E16,L07,202",
+      "units": "E07,E16,L07,202",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "202",
+      "dedupeKey": "INCIDENT-67674"
+    }
   }
 ]
