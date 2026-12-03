@@ -1164,5 +1164,27 @@
       "commandUnits": "202",
       "dedupeKey": "INCIDENT-67704"
     }
+  },
+  {
+    "runNumber": "67705",
+    "rawCode": "MED",
+    "timestamp": "2026-12-03T08:41:19.477418-05:00",
+    "address": "300 Block W Loudon Avenue",
+    "extra": {
+      "incidentNumber": "67705",
+      "run_id": "67705",
+      "address": "300 Block W Loudon Avenue",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E10,EC10",
+      "units": "E10,EC10",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67705"
+    }
   }
 ]
