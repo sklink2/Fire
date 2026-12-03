@@ -262,5 +262,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67664"
     }
+  },
+  {
+    "runNumber": "67663",
+    "rawCode": "MED",
+    "timestamp": "2026-12-03T02:50:26.058592-05:00",
+    "address": "2100 Block Ft Harrods Drive",
+    "extra": {
+      "incidentNumber": "67663",
+      "run_id": "67663",
+      "address": "2100 Block Ft Harrods Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E20,EC12",
+      "units": "E20,EC12",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67663"
+    }
   }
 ]
