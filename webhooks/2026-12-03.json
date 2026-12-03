@@ -3232,5 +3232,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67803"
     }
+  },
+  {
+    "runNumber": "67802",
+    "rawCode": "MED",
+    "timestamp": "2026-12-03T15:25:44.791018-05:00",
+    "address": "2500 Block Larkin Road",
+    "extra": {
+      "incidentNumber": "67802",
+      "run_id": "67802",
+      "address": "2500 Block Larkin Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E12,EC21",
+      "units": "E12,EC21",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67802"
+    }
   }
 ]
