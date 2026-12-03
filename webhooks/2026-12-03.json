@@ -4222,5 +4222,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67846"
     }
+  },
+  {
+    "runNumber": "67845",
+    "rawCode": "MED",
+    "timestamp": "2026-12-03T18:36:15.872910-05:00",
+    "address": "100 Block Cisco Road",
+    "extra": {
+      "incidentNumber": "67845",
+      "run_id": "67845",
+      "address": "100 Block Cisco Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "RS1",
+      "units": "RS1",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67845"
+    }
   }
 ]
