@@ -2198,5 +2198,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67755"
     }
+  },
+  {
+    "runNumber": "67754",
+    "rawCode": "MED",
+    "timestamp": "2026-12-03T12:35:19.303965-05:00",
+    "address": "1300 Block Winchester Road",
+    "extra": {
+      "incidentNumber": "67754",
+      "run_id": "67754",
+      "address": "1300 Block Winchester Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E02,EC2",
+      "units": "E02,EC2",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67754"
+    }
   }
 ]
