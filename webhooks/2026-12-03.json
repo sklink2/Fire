@@ -592,5 +592,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67678"
     }
+  },
+  {
+    "runNumber": "67679",
+    "rawCode": "FVIS",
+    "timestamp": "2026-12-03T06:27:38.850966-05:00",
+    "address": "926 Winchester Road",
+    "extra": {
+      "incidentNumber": "67679",
+      "run_id": "67679",
+      "address": "926 Winchester Road",
+      "rawType": "FVIS",
+      "typeCode": "FVIS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E02,E09,L05,EC8,201,RS1",
+      "units": "E02,E09,L05,EC8,201,RS1",
+      "unitCount": "6",
+      "primaryTopic": "FVIS",
+      "commandUnits": "201",
+      "dedupeKey": "INCIDENT-67679"
+    }
   }
 ]
