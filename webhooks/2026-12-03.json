@@ -3936,5 +3936,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67834"
     }
+  },
+  {
+    "runNumber": "67833",
+    "rawCode": "FINV",
+    "timestamp": "2026-12-03T17:49:26.892265-05:00",
+    "address": "432 Rogers Road",
+    "extra": {
+      "incidentNumber": "67833",
+      "run_id": "67833",
+      "address": "432 Rogers Road",
+      "rawType": "FINV",
+      "typeCode": "FINV",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E08,L03",
+      "units": "E08,L03",
+      "unitCount": "2",
+      "primaryTopic": "FINV",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67833"
+    }
   }
 ]
