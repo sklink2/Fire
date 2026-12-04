@@ -2528,5 +2528,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68004"
     }
+  },
+  {
+    "runNumber": "68006",
+    "rawCode": "FINV",
+    "timestamp": "2026-12-04T13:19:02.967557-05:00",
+    "address": "543 Laketower Drive",
+    "extra": {
+      "incidentNumber": "68006",
+      "run_id": "68006",
+      "address": "543 Laketower Drive",
+      "rawType": "FINV",
+      "typeCode": "FINV",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E09",
+      "units": "E09",
+      "unitCount": "1",
+      "primaryTopic": "FINV",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68006"
+    }
   }
 ]
