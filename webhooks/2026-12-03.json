@@ -4552,5 +4552,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67859"
     }
+  },
+  {
+    "runNumber": "67861",
+    "rawCode": "MED",
+    "timestamp": "2026-12-03T19:36:22.350354-05:00",
+    "address": "500 Block W Third Street",
+    "extra": {
+      "incidentNumber": "67861",
+      "run_id": "67861",
+      "address": "500 Block W Third Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E04,EC10",
+      "units": "E04,EC10",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67861"
+    }
   }
 ]
