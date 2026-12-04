@@ -3694,5 +3694,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68057"
     }
+  },
+  {
+    "runNumber": "68056",
+    "rawCode": "FVEA",
+    "timestamp": "2026-12-04T15:56:08.699564-05:00",
+    "address": "64 Wb / 72.0 Mm",
+    "extra": {
+      "incidentNumber": "68056",
+      "run_id": "68056",
+      "address": "64 Wb / 72.0 Mm",
+      "rawType": "FVEA",
+      "typeCode": "FVEA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E08,L03,EC3",
+      "units": "E08,L03,EC3",
+      "unitCount": "3",
+      "primaryTopic": "FVEA",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68056"
+    }
   }
 ]
