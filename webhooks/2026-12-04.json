@@ -526,5 +526,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67915"
     }
+  },
+  {
+    "runNumber": "67917",
+    "rawCode": "MED",
+    "timestamp": "2026-12-04T04:37:42.223731-05:00",
+    "address": "100 Block Old Park Avenue",
+    "extra": {
+      "incidentNumber": "67917",
+      "run_id": "67917",
+      "address": "100 Block Old Park Avenue",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E05,EC1",
+      "units": "E05,EC1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67917"
+    }
   }
 ]
