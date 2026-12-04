@@ -4970,5 +4970,27 @@
       "commandUnits": "220,202",
       "dedupeKey": "INCIDENT-67879"
     }
+  },
+  {
+    "runNumber": "67880",
+    "rawCode": "MED",
+    "timestamp": "2026-12-03T21:36:43.001139-05:00",
+    "address": "3700 Block Camelot Drive",
+    "extra": {
+      "incidentNumber": "67880",
+      "run_id": "67880",
+      "address": "3700 Block Camelot Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E15,EC9",
+      "units": "E15,EC9",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67880"
+    }
   }
 ]
