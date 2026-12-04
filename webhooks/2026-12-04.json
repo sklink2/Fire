@@ -4222,5 +4222,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68077"
     }
+  },
+  {
+    "runNumber": "68081",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-04T17:23:02.947011-05:00",
+    "address": "1249 Litchfield Lane",
+    "extra": {
+      "incidentNumber": "68081",
+      "run_id": "68081",
+      "address": "1249 Litchfield Lane",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "L04,204",
+      "units": "L04,204",
+      "unitCount": "2",
+      "primaryTopic": "FPRT",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-68081"
+    }
   }
 ]
