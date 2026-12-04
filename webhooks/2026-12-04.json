@@ -2242,5 +2242,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67991"
     }
+  },
+  {
+    "runNumber": "67993",
+    "rawCode": "FELS",
+    "timestamp": "2026-12-04T12:18:54.942396-05:00",
+    "address": "362 N Martin Luther King Boulevard",
+    "extra": {
+      "incidentNumber": "67993",
+      "run_id": "67993",
+      "address": "362 N Martin Luther King Boulevard",
+      "rawType": "FELS",
+      "typeCode": "FELS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E09,L02,205",
+      "units": "E09,L02,205",
+      "unitCount": "3",
+      "primaryTopic": "FELS",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-67993"
+    }
   }
 ]
