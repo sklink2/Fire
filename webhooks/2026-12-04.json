@@ -482,5 +482,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67914"
     }
+  },
+  {
+    "runNumber": "67916",
+    "rawCode": "MED",
+    "timestamp": "2026-12-04T04:14:19.569300-05:00",
+    "address": "1800 Block Barksdale Drive",
+    "extra": {
+      "incidentNumber": "67916",
+      "run_id": "67916",
+      "address": "1800 Block Barksdale Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E08,EC3",
+      "units": "E08,EC3",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67916"
+    }
   }
 ]
