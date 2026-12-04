@@ -944,5 +944,27 @@
       "commandUnits": "204",
       "dedupeKey": "INCIDENT-67933"
     }
+  },
+  {
+    "runNumber": "67935",
+    "rawCode": "MED",
+    "timestamp": "2026-12-04T08:04:53.163251-05:00",
+    "address": "1100 Block Centre Parkway",
+    "extra": {
+      "incidentNumber": "67935",
+      "run_id": "67935",
+      "address": "1100 Block Centre Parkway",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E16,EC13",
+      "units": "E16,EC13",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67935"
+    }
   }
 ]
