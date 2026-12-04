@@ -3716,5 +3716,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68056"
     }
+  },
+  {
+    "runNumber": "68060",
+    "rawCode": "MED",
+    "timestamp": "2026-12-04T16:02:48.237583-05:00",
+    "address": "3300 Block Tates Creek Road",
+    "extra": {
+      "incidentNumber": "68060",
+      "run_id": "68060",
+      "address": "3300 Block Tates Creek Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC2",
+      "units": "EC2",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68060"
+    }
   }
 ]
