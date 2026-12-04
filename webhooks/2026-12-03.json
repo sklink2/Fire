@@ -5212,5 +5212,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67891"
     }
+  },
+  {
+    "runNumber": "67890",
+    "rawCode": "MED",
+    "timestamp": "2026-12-03T23:03:34.320472-05:00",
+    "address": "200 Block W Loudon Avenue",
+    "extra": {
+      "incidentNumber": "67890",
+      "run_id": "67890",
+      "address": "200 Block W Loudon Avenue",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC3",
+      "units": "EC3",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67890"
+    }
   }
 ]
