@@ -680,5 +680,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67923"
     }
+  },
+  {
+    "runNumber": "67922",
+    "rawCode": "FVLA",
+    "timestamp": "2026-12-04T05:57:53.399379-05:00",
+    "address": "1601 Mercer Road",
+    "extra": {
+      "incidentNumber": "67922",
+      "run_id": "67922",
+      "address": "1601 Mercer Road",
+      "rawType": "FVLA",
+      "typeCode": "FVLA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E10,E24,L03,203",
+      "units": "E10,E24,L03,203",
+      "unitCount": "4",
+      "primaryTopic": "FVLA",
+      "commandUnits": "203",
+      "dedupeKey": "INCIDENT-67922"
+    }
   }
 ]
