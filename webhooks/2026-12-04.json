@@ -3034,5 +3034,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68028"
     }
+  },
+  {
+    "runNumber": "68027",
+    "rawCode": "MED",
+    "timestamp": "2026-12-04T14:35:56.917249-05:00",
+    "address": "200 Block Fountain Court",
+    "extra": {
+      "incidentNumber": "68027",
+      "run_id": "68027",
+      "address": "200 Block Fountain Court",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "L06,EC13,CRT1",
+      "units": "L06,EC13,CRT1",
+      "unitCount": "3",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68027"
+    }
   }
 ]
