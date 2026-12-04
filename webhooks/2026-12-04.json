@@ -1538,5 +1538,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67960"
     }
+  },
+  {
+    "runNumber": "67961",
+    "rawCode": "FINV",
+    "timestamp": "2026-12-04T10:05:12.618035-05:00",
+    "address": "3508 Windgate Way",
+    "extra": {
+      "incidentNumber": "67961",
+      "run_id": "67961",
+      "address": "3508 Windgate Way",
+      "rawType": "FINV",
+      "typeCode": "FINV",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "432,433",
+      "units": "432,433",
+      "unitCount": "2",
+      "primaryTopic": "FINV",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67961"
+    }
   }
 ]
