@@ -2308,5 +2308,27 @@
       "commandUnits": "202",
       "dedupeKey": "INCIDENT-67995"
     }
+  },
+  {
+    "runNumber": "67994",
+    "rawCode": "FCAR",
+    "timestamp": "2026-12-04T12:22:15.851545-05:00",
+    "address": "3550 Rabbits Foot Trail",
+    "extra": {
+      "incidentNumber": "67994",
+      "run_id": "67994",
+      "address": "3550 Rabbits Foot Trail",
+      "rawType": "FCAR",
+      "typeCode": "FCAR",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "L04",
+      "units": "L04",
+      "unitCount": "1",
+      "primaryTopic": "FCAR",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67994"
+    }
   }
 ]
