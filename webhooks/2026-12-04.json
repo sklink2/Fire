@@ -988,5 +988,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67936"
     }
+  },
+  {
+    "runNumber": "67937",
+    "rawCode": "MED",
+    "timestamp": "2026-12-04T08:11:36.449608-05:00",
+    "address": "2200 Block Mangrove Drive",
+    "extra": {
+      "incidentNumber": "67937",
+      "run_id": "67937",
+      "address": "2200 Block Mangrove Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E20,EC12,EC9,241",
+      "units": "E20,EC12,EC9,241",
+      "unitCount": "4",
+      "primaryTopic": "LARGE_RESPONSE",
+      "commandUnits": "241",
+      "dedupeKey": "INCIDENT-67937"
+    }
   }
 ]
