@@ -2550,5 +2550,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68006"
     }
+  },
+  {
+    "runNumber": "68005",
+    "rawCode": "MED",
+    "timestamp": "2026-12-04T13:19:03.294721-05:00",
+    "address": "800 Block Chevy Chase Place",
+    "extra": {
+      "incidentNumber": "68005",
+      "run_id": "68005",
+      "address": "800 Block Chevy Chase Place",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC12",
+      "units": "EC12",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68005"
+    }
   }
 ]
