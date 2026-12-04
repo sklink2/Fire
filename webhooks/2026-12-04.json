@@ -1494,5 +1494,27 @@
       "commandUnits": "201",
       "dedupeKey": "INCIDENT-67959"
     }
+  },
+  {
+    "runNumber": "67961",
+    "rawCode": "MED",
+    "timestamp": "2026-12-04T10:01:52.016872-05:00",
+    "address": "3500 Block Windgate Way",
+    "extra": {
+      "incidentNumber": "67961",
+      "run_id": "67961",
+      "address": "3500 Block Windgate Way",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "432,433",
+      "units": "432,433",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67961"
+    }
   }
 ]
