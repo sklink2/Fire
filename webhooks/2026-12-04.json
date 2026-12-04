@@ -240,5 +240,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67903"
     }
+  },
+  {
+    "runNumber": "67904",
+    "rawCode": "MED",
+    "timestamp": "2026-12-04T01:03:52.166147-05:00",
+    "address": "400 Block Rookwood Parkway",
+    "extra": {
+      "incidentNumber": "67904",
+      "run_id": "67904",
+      "address": "400 Block Rookwood Parkway",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E02,EC3",
+      "units": "E02,EC3",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67904"
+    }
   }
 ]
