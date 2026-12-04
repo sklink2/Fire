@@ -2286,5 +2286,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67992"
     }
+  },
+  {
+    "runNumber": "67995",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-04T12:22:15.185936-05:00",
+    "address": "3116 Richmond Road",
+    "extra": {
+      "incidentNumber": "67995",
+      "run_id": "67995",
+      "address": "3116 Richmond Road",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E02,E16,L06,202",
+      "units": "E02,E16,L06,202",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "202",
+      "dedupeKey": "INCIDENT-67995"
+    }
   }
 ]
