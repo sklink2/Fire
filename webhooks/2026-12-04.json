@@ -2418,5 +2418,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67999"
     }
+  },
+  {
+    "runNumber": "68000",
+    "rawCode": "FINV",
+    "timestamp": "2026-12-04T12:49:00.105385-05:00",
+    "address": "800 S Limestone",
+    "extra": {
+      "incidentNumber": "68000",
+      "run_id": "68000",
+      "address": "800 S Limestone",
+      "rawType": "FINV",
+      "typeCode": "FINV",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E06,L02",
+      "units": "E06,L02",
+      "unitCount": "2",
+      "primaryTopic": "FINV",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68000"
+    }
   }
 ]
