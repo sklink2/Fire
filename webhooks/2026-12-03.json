@@ -4948,5 +4948,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67878"
     }
+  },
+  {
+    "runNumber": "67879",
+    "rawCode": "FNGL",
+    "timestamp": "2026-12-03T21:33:23.215017-05:00",
+    "address": "3645 Appian Way",
+    "extra": {
+      "incidentNumber": "67879",
+      "run_id": "67879",
+      "address": "3645 Appian Way",
+      "rawType": "FNGL",
+      "typeCode": "FNGL",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E16,E22,L07,EC13,202,220",
+      "units": "E16,E22,L07,EC13,202,220",
+      "unitCount": "6",
+      "primaryTopic": "FNGL",
+      "commandUnits": "220,202",
+      "dedupeKey": "INCIDENT-67879"
+    }
   }
 ]
