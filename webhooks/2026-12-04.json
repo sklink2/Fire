@@ -2440,5 +2440,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68000"
     }
+  },
+  {
+    "runNumber": "68003",
+    "rawCode": "MED",
+    "timestamp": "2026-12-04T13:02:20.317236-05:00",
+    "address": "200 Block Arceme Avenue",
+    "extra": {
+      "incidentNumber": "68003",
+      "run_id": "68003",
+      "address": "200 Block Arceme Avenue",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC10",
+      "units": "EC10",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68003"
+    }
   }
 ]
