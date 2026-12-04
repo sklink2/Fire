@@ -3782,5 +3782,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68061"
     }
+  },
+  {
+    "runNumber": "68063",
+    "rawCode": "MED",
+    "timestamp": "2026-12-04T16:12:50.027196-05:00",
+    "address": "900 Block Dayton Avenue",
+    "extra": {
+      "incidentNumber": "68063",
+      "run_id": "68063",
+      "address": "900 Block Dayton Avenue",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC20",
+      "units": "EC20",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68063"
+    }
   }
 ]
