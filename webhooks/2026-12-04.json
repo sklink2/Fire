@@ -2682,5 +2682,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68012"
     }
+  },
+  {
+    "runNumber": "68011",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-04T13:35:45.358152-05:00",
+    "address": "3690 Rabbits Foot Trail",
+    "extra": {
+      "incidentNumber": "68011",
+      "run_id": "68011",
+      "address": "3690 Rabbits Foot Trail",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E11,E15,L04,204",
+      "units": "E11,E15,L04,204",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-68011"
+    }
   }
 ]
