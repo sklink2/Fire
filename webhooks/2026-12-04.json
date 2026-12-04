@@ -2462,5 +2462,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68003"
     }
+  },
+  {
+    "runNumber": "68002",
+    "rawCode": "FLIFT",
+    "timestamp": "2026-12-04T13:02:20.635710-05:00",
+    "address": "431 Westerfield Way",
+    "extra": {
+      "incidentNumber": "68002",
+      "run_id": "68002",
+      "address": "431 Westerfield Way",
+      "rawType": "FLIFT",
+      "typeCode": "FLIFT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E12",
+      "units": "E12",
+      "unitCount": "1",
+      "primaryTopic": "FLIFT",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68002"
+    }
   }
 ]
