@@ -3804,5 +3804,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68063"
     }
+  },
+  {
+    "runNumber": "68062",
+    "rawCode": "MED",
+    "timestamp": "2026-12-04T16:12:50.490657-05:00",
+    "address": "2300 Block Sir Barton Way",
+    "extra": {
+      "incidentNumber": "68062",
+      "run_id": "68062",
+      "address": "2300 Block Sir Barton Way",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E21,EC13",
+      "units": "E21,EC13",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68062"
+    }
   }
 ]
