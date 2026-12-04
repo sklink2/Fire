@@ -1890,5 +1890,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67976"
     }
+  },
+  {
+    "runNumber": "67970",
+    "rawCode": "FDET",
+    "timestamp": "2026-12-04T11:15:24.516108-05:00",
+    "address": "1540 University Drive",
+    "extra": {
+      "incidentNumber": "67970",
+      "run_id": "67970",
+      "address": "1540 University Drive",
+      "rawType": "FDET",
+      "typeCode": "FDET",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC30",
+      "units": "EC30",
+      "unitCount": "1",
+      "primaryTopic": "FDET",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67970"
+    }
   }
 ]
