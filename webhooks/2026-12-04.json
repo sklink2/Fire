@@ -2176,5 +2176,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67986"
     }
+  },
+  {
+    "runNumber": "67989",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-04T12:08:52.476197-05:00",
+    "address": "105 Barr Street",
+    "extra": {
+      "incidentNumber": "67989",
+      "run_id": "67989",
+      "address": "105 Barr Street",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E01,E06,L01,205",
+      "units": "E01,E06,L01,205",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-67989"
+    }
   }
 ]
