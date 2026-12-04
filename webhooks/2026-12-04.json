@@ -2000,5 +2000,27 @@
       "commandUnits": "204",
       "dedupeKey": "INCIDENT-67980"
     }
+  },
+  {
+    "runNumber": "67983",
+    "rawCode": "MED",
+    "timestamp": "2026-12-04T11:52:09.391320-05:00",
+    "address": "600 Block Cecil Way",
+    "extra": {
+      "incidentNumber": "67983",
+      "run_id": "67983",
+      "address": "600 Block Cecil Way",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "L04,EC4",
+      "units": "L04,EC4",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67983"
+    }
   }
 ]
