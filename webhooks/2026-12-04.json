@@ -3518,5 +3518,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68047"
     }
+  },
+  {
+    "runNumber": "68050",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-04T15:29:22.160315-05:00",
+    "address": "1365 Devonport Drive",
+    "extra": {
+      "incidentNumber": "68050",
+      "run_id": "68050",
+      "address": "1365 Devonport Drive",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E11,E14,L04,203",
+      "units": "E11,E14,L04,203",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "203",
+      "dedupeKey": "INCIDENT-68050"
+    }
   }
 ]
