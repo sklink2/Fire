@@ -42,5 +42,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67892"
     }
+  },
+  {
+    "runNumber": "67895",
+    "rawCode": "FSMO",
+    "timestamp": "2026-12-04T00:10:24.551021-05:00",
+    "address": "908 Killean Court",
+    "extra": {
+      "incidentNumber": "67895",
+      "run_id": "67895",
+      "address": "908 Killean Court",
+      "rawType": "FSMO",
+      "typeCode": "FSMO",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E10,E24,L03,203",
+      "units": "E10,E24,L03,203",
+      "unitCount": "4",
+      "primaryTopic": "FSMO",
+      "commandUnits": "203",
+      "dedupeKey": "INCIDENT-67895"
+    }
   }
 ]
