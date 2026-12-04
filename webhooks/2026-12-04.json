@@ -3540,5 +3540,27 @@
       "commandUnits": "203",
       "dedupeKey": "INCIDENT-68050"
     }
+  },
+  {
+    "runNumber": "68053",
+    "rawCode": "MED",
+    "timestamp": "2026-12-04T15:32:43.270090-05:00",
+    "address": "400 Block Whispering Hills Drive",
+    "extra": {
+      "incidentNumber": "68053",
+      "run_id": "68053",
+      "address": "400 Block Whispering Hills Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E22,EC8",
+      "units": "E22,EC8",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68053"
+    }
   }
 ]
