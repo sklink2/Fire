@@ -4816,5 +4816,27 @@
       "commandUnits": "202",
       "dedupeKey": "INCIDENT-67872"
     }
+  },
+  {
+    "runNumber": "67873",
+    "rawCode": "MED",
+    "timestamp": "2026-12-03T20:56:36.877397-05:00",
+    "address": "1600 Block Lindy Lane",
+    "extra": {
+      "incidentNumber": "67873",
+      "run_id": "67873",
+      "address": "1600 Block Lindy Lane",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E02,EC8",
+      "units": "E02,EC8",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67873"
+    }
   }
 ]
