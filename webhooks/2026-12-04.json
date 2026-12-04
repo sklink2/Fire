@@ -1560,5 +1560,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67961"
     }
+  },
+  {
+    "runNumber": "67962",
+    "rawCode": "MED",
+    "timestamp": "2026-12-04T10:11:52.105320-05:00",
+    "address": "100 Block Dennis Drive",
+    "extra": {
+      "incidentNumber": "67962",
+      "run_id": "67962",
+      "address": "100 Block Dennis Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E20,EC4",
+      "units": "E20,EC4",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-67962"
+    }
   }
 ]
