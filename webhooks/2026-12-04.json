@@ -4618,5 +4618,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68097"
     }
+  },
+  {
+    "runNumber": "68099",
+    "rawCode": "MED",
+    "timestamp": "2026-12-04T18:53:14.404392-05:00",
+    "address": "500 Block Jefferson Street",
+    "extra": {
+      "incidentNumber": "68099",
+      "run_id": "68099",
+      "address": "500 Block Jefferson Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E04,EC7",
+      "units": "E04,EC7",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68099"
+    }
   }
 ]
