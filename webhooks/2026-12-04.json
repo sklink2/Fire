@@ -4552,5 +4552,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68093"
     }
+  },
+  {
+    "runNumber": "68096",
+    "rawCode": "FVAJ",
+    "timestamp": "2026-12-04T18:43:13.931080-05:00",
+    "address": "Mapleleaf Drive & Old Todds Road",
+    "extra": {
+      "incidentNumber": "68096",
+      "run_id": "68096",
+      "address": "Mapleleaf Drive & Old Todds Road",
+      "rawType": "FVAJ",
+      "typeCode": "FVAJ",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E21,L06,EC11,201,241,RS1",
+      "units": "E21,L06,EC11,201,241,RS1",
+      "unitCount": "6",
+      "primaryTopic": "FVAJ",
+      "commandUnits": "241,201",
+      "dedupeKey": "INCIDENT-68096"
+    }
   }
 ]
