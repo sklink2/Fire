@@ -4992,5 +4992,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-67880"
     }
+  },
+  {
+    "runNumber": "67881",
+    "rawCode": "FSMO",
+    "timestamp": "2026-12-03T21:43:23.779595-05:00",
+    "address": "2795 Polo Club Boulevard",
+    "extra": {
+      "incidentNumber": "67881",
+      "run_id": "67881",
+      "address": "2795 Polo Club Boulevard",
+      "rawType": "FSMO",
+      "typeCode": "FSMO",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E17,E21,L06,201",
+      "units": "E17,E21,L06,201",
+      "unitCount": "4",
+      "primaryTopic": "FSMO",
+      "commandUnits": "201",
+      "dedupeKey": "INCIDENT-67881"
+    }
   }
 ]
