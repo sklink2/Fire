@@ -4860,5 +4860,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68107"
     }
+  },
+  {
+    "runNumber": "68110",
+    "rawCode": "MED",
+    "timestamp": "2026-12-04T19:56:44.691392-05:00",
+    "address": "1500 Block University Drive",
+    "extra": {
+      "incidentNumber": "68110",
+      "run_id": "68110",
+      "address": "1500 Block University Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC12",
+      "units": "EC12",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68110"
+    }
   }
 ]
