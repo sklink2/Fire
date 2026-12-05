@@ -2946,5 +2946,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68288"
     }
+  },
+  {
+    "runNumber": "68289",
+    "rawCode": "MED",
+    "timestamp": "2026-12-05T16:49:57.166059-05:00",
+    "address": "200 Block S Hanover Avenue",
+    "extra": {
+      "incidentNumber": "68289",
+      "run_id": "68289",
+      "address": "200 Block S Hanover Avenue",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC2",
+      "units": "EC2",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68289"
+    }
   }
 ]
