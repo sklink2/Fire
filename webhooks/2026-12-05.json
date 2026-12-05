@@ -1494,5 +1494,27 @@
       "commandUnits": "204",
       "dedupeKey": "INCIDENT-68221"
     }
+  },
+  {
+    "runNumber": "68222",
+    "rawCode": "FOTS",
+    "timestamp": "2026-12-05T09:45:31.648352-05:00",
+    "address": "435 W High Street",
+    "extra": {
+      "incidentNumber": "68222",
+      "run_id": "68222",
+      "address": "435 W High Street",
+      "rawType": "FOTS",
+      "typeCode": "FOTS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E20,220",
+      "units": "E20,220",
+      "unitCount": "2",
+      "primaryTopic": "FOTS",
+      "commandUnits": "220",
+      "dedupeKey": "INCIDENT-68222"
+    }
   }
 ]
