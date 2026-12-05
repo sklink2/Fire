@@ -2638,5 +2638,27 @@
       "commandUnits": "202",
       "dedupeKey": "INCIDENT-68274"
     }
+  },
+  {
+    "runNumber": "68275",
+    "rawCode": "FUTL",
+    "timestamp": "2026-12-05T15:06:22.648410-05:00",
+    "address": "1097 Duval Street",
+    "extra": {
+      "incidentNumber": "68275",
+      "run_id": "68275",
+      "address": "1097 Duval Street",
+      "rawType": "FUTL",
+      "typeCode": "FUTL",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E16,L07",
+      "units": "E16,L07",
+      "unitCount": "2",
+      "primaryTopic": "FUTL",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68275"
+    }
   }
 ]
