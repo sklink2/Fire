@@ -5168,5 +5168,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68121"
     }
+  },
+  {
+    "runNumber": "68122",
+    "rawCode": "FVAJ",
+    "timestamp": "2026-12-04T21:06:56.603381-05:00",
+    "address": "W Maxwell Street & S Broadway",
+    "extra": {
+      "incidentNumber": "68122",
+      "run_id": "68122",
+      "address": "W Maxwell Street & S Broadway",
+      "rawType": "FVAJ",
+      "typeCode": "FVAJ",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E06,L01,EC10,203,241,RS1",
+      "units": "E06,L01,EC10,203,241,RS1",
+      "unitCount": "6",
+      "primaryTopic": "FVAJ",
+      "commandUnits": "241,203",
+      "dedupeKey": "INCIDENT-68122"
+    }
   }
 ]
