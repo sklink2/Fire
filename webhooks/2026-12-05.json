@@ -1780,5 +1780,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68233"
     }
+  },
+  {
+    "runNumber": "68236",
+    "rawCode": "MED",
+    "timestamp": "2026-12-05T11:02:24.296750-05:00",
+    "address": "400 Block Severn Way",
+    "extra": {
+      "incidentNumber": "68236",
+      "run_id": "68236",
+      "address": "400 Block Severn Way",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC12",
+      "units": "EC12",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68236"
+    }
   }
 ]
