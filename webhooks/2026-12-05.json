@@ -1010,5 +1010,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68199"
     }
+  },
+  {
+    "runNumber": "68200",
+    "rawCode": "MED",
+    "timestamp": "2026-12-05T07:15:09.111103-05:00",
+    "address": "1000 Block Red Mile Road",
+    "extra": {
+      "incidentNumber": "68200",
+      "run_id": "68200",
+      "address": "1000 Block Red Mile Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E11,EC12",
+      "units": "E11,EC12",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68200"
+    }
   }
 ]
