@@ -1142,5 +1142,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68205"
     }
+  },
+  {
+    "runNumber": "68208",
+    "rawCode": "MED",
+    "timestamp": "2026-12-05T08:18:35.623645-05:00",
+    "address": "200 Block Habersham Court",
+    "extra": {
+      "incidentNumber": "68208",
+      "run_id": "68208",
+      "address": "200 Block Habersham Court",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E15,EC9",
+      "units": "E15,EC9",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68208"
+    }
   }
 ]
