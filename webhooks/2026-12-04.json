@@ -5344,5 +5344,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68129"
     }
+  },
+  {
+    "runNumber": "68130",
+    "rawCode": "MED",
+    "timestamp": "2026-12-04T21:47:02.548100-05:00",
+    "address": "200 Block Osage Court",
+    "extra": {
+      "incidentNumber": "68130",
+      "run_id": "68130",
+      "address": "200 Block Osage Court",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC2",
+      "units": "EC2",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68130"
+    }
   }
 ]
