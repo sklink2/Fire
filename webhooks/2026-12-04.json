@@ -5080,5 +5080,27 @@
       "commandUnits": "203",
       "dedupeKey": "INCIDENT-68118"
     }
+  },
+  {
+    "runNumber": "68119",
+    "rawCode": "FLIFT",
+    "timestamp": "2026-12-04T20:56:56.095085-05:00",
+    "address": "4617 Walnut Creek Drive",
+    "extra": {
+      "incidentNumber": "68119",
+      "run_id": "68119",
+      "address": "4617 Walnut Creek Drive",
+      "rawType": "FLIFT",
+      "typeCode": "FLIFT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E09",
+      "units": "E09",
+      "unitCount": "1",
+      "primaryTopic": "FLIFT",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68119"
+    }
   }
 ]
