@@ -5608,5 +5608,27 @@
       "commandUnits": "205",
       "dedupeKey": "INCIDENT-68141"
     }
+  },
+  {
+    "runNumber": "68142",
+    "rawCode": "MED",
+    "timestamp": "2026-12-04T22:57:12.434572-05:00",
+    "address": "1800 Block Marlboro Drive",
+    "extra": {
+      "incidentNumber": "68142",
+      "run_id": "68142",
+      "address": "1800 Block Marlboro Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC3",
+      "units": "EC3",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68142"
+    }
   }
 ]
