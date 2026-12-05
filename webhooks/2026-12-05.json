@@ -1670,5 +1670,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68229"
     }
+  },
+  {
+    "runNumber": "68230",
+    "rawCode": "MED",
+    "timestamp": "2026-12-05T10:32:19.288807-05:00",
+    "address": "100 Block Lakeshore Drive",
+    "extra": {
+      "incidentNumber": "68230",
+      "run_id": "68230",
+      "address": "100 Block Lakeshore Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC2",
+      "units": "EC2",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68230"
+    }
   }
 ]
