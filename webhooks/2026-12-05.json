@@ -3100,5 +3100,27 @@
       "commandUnits": "205",
       "dedupeKey": "INCIDENT-68295"
     }
+  },
+  {
+    "runNumber": "68296",
+    "rawCode": "MED",
+    "timestamp": "2026-12-05T17:19:59.401563-05:00",
+    "address": "1800 Block Donco Court",
+    "extra": {
+      "incidentNumber": "68296",
+      "run_id": "68296",
+      "address": "1800 Block Donco Court",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC3",
+      "units": "EC3",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68296"
+    }
   }
 ]
