@@ -2704,5 +2704,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68277"
     }
+  },
+  {
+    "runNumber": "68278",
+    "rawCode": "MED",
+    "timestamp": "2026-12-05T15:19:45.153613-05:00",
+    "address": "1000 Block Chinoe Road",
+    "extra": {
+      "incidentNumber": "68278",
+      "run_id": "68278",
+      "address": "1000 Block Chinoe Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E07,EC4,CRT1",
+      "units": "E07,EC4,CRT1",
+      "unitCount": "3",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68278"
+    }
   }
 ]
