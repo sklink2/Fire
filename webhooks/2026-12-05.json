@@ -2286,5 +2286,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68258"
     }
+  },
+  {
+    "runNumber": "68259",
+    "rawCode": "MED",
+    "timestamp": "2026-12-05T13:26:07.341804-05:00",
+    "address": "3300 Block Snaffle Road",
+    "extra": {
+      "incidentNumber": "68259",
+      "run_id": "68259",
+      "address": "3300 Block Snaffle Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E20,EC12,241",
+      "units": "E20,EC12,241",
+      "unitCount": "3",
+      "primaryTopic": "MED",
+      "commandUnits": "241",
+      "dedupeKey": "INCIDENT-68259"
+    }
   }
 ]
