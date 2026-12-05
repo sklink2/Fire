@@ -2242,5 +2242,27 @@
       "commandUnits": "202",
       "dedupeKey": "INCIDENT-68256"
     }
+  },
+  {
+    "runNumber": "68257",
+    "rawCode": "MED",
+    "timestamp": "2026-12-05T13:16:05.570081-05:00",
+    "address": "2100 Block Lansill Road",
+    "extra": {
+      "incidentNumber": "68257",
+      "run_id": "68257",
+      "address": "2100 Block Lansill Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E14,EC5",
+      "units": "E14,EC5",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68257"
+    }
   }
 ]
