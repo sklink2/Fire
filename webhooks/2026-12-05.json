@@ -130,5 +130,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68160"
     }
+  },
+  {
+    "runNumber": "68161",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-05T00:44:08.478937-05:00",
+    "address": "524 Angliana Avenue",
+    "extra": {
+      "incidentNumber": "68161",
+      "run_id": "68161",
+      "address": "524 Angliana Avenue",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E06,E11,L01,204",
+      "units": "E06,E11,L01,204",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-68161"
+    }
   }
 ]
