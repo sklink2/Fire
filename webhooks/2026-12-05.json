@@ -1120,5 +1120,27 @@
       "commandUnits": "241,220,202",
       "dedupeKey": "INCIDENT-68203"
     }
+  },
+  {
+    "runNumber": "68205",
+    "rawCode": "MED",
+    "timestamp": "2026-12-05T08:11:56.408714-05:00",
+    "address": "2300 Block Paris Pike",
+    "extra": {
+      "incidentNumber": "68205",
+      "run_id": "68205",
+      "address": "2300 Block Paris Pike",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E08",
+      "units": "E08",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68205"
+    }
   }
 ]
