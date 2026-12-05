@@ -5784,5 +5784,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68147"
     }
+  },
+  {
+    "runNumber": "68151",
+    "rawCode": "FVEA",
+    "timestamp": "2026-12-04T23:20:36.349932-05:00",
+    "address": "Virginia Avenue & S Limestone",
+    "extra": {
+      "incidentNumber": "68151",
+      "run_id": "68151",
+      "address": "Virginia Avenue & S Limestone",
+      "rawType": "FVEA",
+      "typeCode": "FVEA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E06,EC12,241,E02",
+      "units": "E06,EC12,241,E02",
+      "unitCount": "4",
+      "primaryTopic": "FVEA",
+      "commandUnits": "241",
+      "dedupeKey": "INCIDENT-68151"
+    }
   }
 ]
