@@ -5828,5 +5828,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68152"
     }
+  },
+  {
+    "runNumber": "68154",
+    "rawCode": "FSIA",
+    "timestamp": "2026-12-04T23:54:00.546679-05:00",
+    "address": "715 Golfview Drive",
+    "extra": {
+      "incidentNumber": "68154",
+      "run_id": "68154",
+      "address": "715 Golfview Drive",
+      "rawType": "FSIA",
+      "typeCode": "FSIA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E06,E11,204",
+      "units": "E06,E11,204",
+      "unitCount": "3",
+      "primaryTopic": "FSIA",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-68154"
+    }
   }
 ]
