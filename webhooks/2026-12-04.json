@@ -4728,5 +4728,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68105"
     }
+  },
+  {
+    "runNumber": "68104",
+    "rawCode": "FELS",
+    "timestamp": "2026-12-04T19:43:25.140684-05:00",
+    "address": "245 Lexington Green Circle",
+    "extra": {
+      "incidentNumber": "68104",
+      "run_id": "68104",
+      "address": "245 Lexington Green Circle",
+      "rawType": "FELS",
+      "typeCode": "FELS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "L04,204,RS1",
+      "units": "L04,204,RS1",
+      "unitCount": "3",
+      "primaryTopic": "FELS",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-68104"
+    }
   }
 ]
