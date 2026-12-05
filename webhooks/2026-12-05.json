@@ -1208,5 +1208,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68206"
     }
+  },
+  {
+    "runNumber": "68210",
+    "rawCode": "MED",
+    "timestamp": "2026-12-05T08:31:58.993735-05:00",
+    "address": "1900 Block N Broadway",
+    "extra": {
+      "incidentNumber": "68210",
+      "run_id": "68210",
+      "address": "1900 Block N Broadway",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E08,EC3",
+      "units": "E08,EC3",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68210"
+    }
   }
 ]
