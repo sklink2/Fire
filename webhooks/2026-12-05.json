@@ -1736,5 +1736,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68231"
     }
+  },
+  {
+    "runNumber": "68234",
+    "rawCode": "MED",
+    "timestamp": "2026-12-05T10:45:39.345590-05:00",
+    "address": "500 Block Newtown Pike",
+    "extra": {
+      "incidentNumber": "68234",
+      "run_id": "68234",
+      "address": "500 Block Newtown Pike",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E04",
+      "units": "E04",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68234"
+    }
   }
 ]
