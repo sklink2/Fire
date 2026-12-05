@@ -5410,5 +5410,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68132"
     }
+  },
+  {
+    "runNumber": "68131",
+    "rawCode": "FVEA",
+    "timestamp": "2026-12-04T21:50:24.541111-05:00",
+    "address": "Liberty Road & Old Todds Road",
+    "extra": {
+      "incidentNumber": "68131",
+      "run_id": "68131",
+      "address": "Liberty Road & Old Todds Road",
+      "rawType": "FVEA",
+      "typeCode": "FVEA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E21,EC11,241",
+      "units": "E21,EC11,241",
+      "unitCount": "3",
+      "primaryTopic": "FVEA",
+      "commandUnits": "241",
+      "dedupeKey": "INCIDENT-68131"
+    }
   }
 ]
