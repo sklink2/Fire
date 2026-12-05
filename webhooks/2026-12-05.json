@@ -1472,5 +1472,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68220"
     }
+  },
+  {
+    "runNumber": "68221",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-05T09:32:07.440546-05:00",
+    "address": "635 Maxwelton Court",
+    "extra": {
+      "incidentNumber": "68221",
+      "run_id": "68221",
+      "address": "635 Maxwelton Court",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E06,E11,L02,204",
+      "units": "E06,E11,L02,204",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-68221"
+    }
   }
 ]
