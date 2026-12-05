@@ -2220,5 +2220,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68255"
     }
+  },
+  {
+    "runNumber": "68256",
+    "rawCode": "FSMO",
+    "timestamp": "2026-12-05T12:59:21.795589-05:00",
+    "address": "4012 Mooncoin Way",
+    "extra": {
+      "incidentNumber": "68256",
+      "run_id": "68256",
+      "address": "4012 Mooncoin Way",
+      "rawType": "FSMO",
+      "typeCode": "FSMO",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E15,E22,L07,202",
+      "units": "E15,E22,L07,202",
+      "unitCount": "4",
+      "primaryTopic": "FSMO",
+      "commandUnits": "202",
+      "dedupeKey": "INCIDENT-68256"
+    }
   }
 ]
