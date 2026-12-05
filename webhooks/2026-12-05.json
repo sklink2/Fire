@@ -350,5 +350,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68170"
     }
+  },
+  {
+    "runNumber": "68172",
+    "rawCode": "MED",
+    "timestamp": "2026-12-05T02:04:23.015545-05:00",
+    "address": "1100 Block Orion Way",
+    "extra": {
+      "incidentNumber": "68172",
+      "run_id": "68172",
+      "address": "1100 Block Orion Way",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E08,EC8",
+      "units": "E08,EC8",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68172"
+    }
   }
 ]
