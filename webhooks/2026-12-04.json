@@ -5036,5 +5036,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68116"
     }
+  },
+  {
+    "runNumber": "68117",
+    "rawCode": "FELS",
+    "timestamp": "2026-12-04T20:40:13.454128-05:00",
+    "address": "175 E Main Street",
+    "extra": {
+      "incidentNumber": "68117",
+      "run_id": "68117",
+      "address": "175 E Main Street",
+      "rawType": "FELS",
+      "typeCode": "FELS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E13,L01,205",
+      "units": "E13,L01,205",
+      "unitCount": "3",
+      "primaryTopic": "FELS",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-68117"
+    }
   }
 ]
