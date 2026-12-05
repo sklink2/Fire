@@ -5718,5 +5718,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68146"
     }
+  },
+  {
+    "runNumber": "68149",
+    "rawCode": "MED",
+    "timestamp": "2026-12-04T23:13:55.462350-05:00",
+    "address": "400 Block W High Street",
+    "extra": {
+      "incidentNumber": "68149",
+      "run_id": "68149",
+      "address": "400 Block W High Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC10,RS1",
+      "units": "EC10,RS1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68149"
+    }
   }
 ]
