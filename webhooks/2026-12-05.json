@@ -3012,5 +3012,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68292"
     }
+  },
+  {
+    "runNumber": "68291",
+    "rawCode": "FDET",
+    "timestamp": "2026-12-05T16:59:59.787306-05:00",
+    "address": "425 W High Street",
+    "extra": {
+      "incidentNumber": "68291",
+      "run_id": "68291",
+      "address": "425 W High Street",
+      "rawType": "FDET",
+      "typeCode": "FDET",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC30",
+      "units": "EC30",
+      "unitCount": "1",
+      "primaryTopic": "FDET",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68291"
+    }
   }
 ]
