@@ -5850,5 +5850,27 @@
       "commandUnits": "204",
       "dedupeKey": "INCIDENT-68154"
     }
+  },
+  {
+    "runNumber": "68153",
+    "rawCode": "MED",
+    "timestamp": "2026-12-04T23:54:00.830747-05:00",
+    "address": "300 Block Southpoint Drive",
+    "extra": {
+      "incidentNumber": "68153",
+      "run_id": "68153",
+      "address": "300 Block Southpoint Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC9",
+      "units": "EC9",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68153"
+    }
   }
 ]
