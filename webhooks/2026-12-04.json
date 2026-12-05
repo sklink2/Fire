@@ -5586,5 +5586,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68140"
     }
+  },
+  {
+    "runNumber": "68141",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-04T22:53:52.681337-05:00",
+    "address": "416 W Fourth Street",
+    "extra": {
+      "incidentNumber": "68141",
+      "run_id": "68141",
+      "address": "416 W Fourth Street",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E01,E04,E10,L01,205",
+      "units": "E01,E04,E10,L01,205",
+      "unitCount": "5",
+      "primaryTopic": "FPRT",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-68141"
+    }
   }
 ]
