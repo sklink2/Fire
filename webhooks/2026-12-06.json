@@ -1098,5 +1098,27 @@
       "commandUnits": "202",
       "dedupeKey": "INCIDENT-68412"
     }
+  },
+  {
+    "runNumber": "68414",
+    "rawCode": "MED",
+    "timestamp": "2026-12-06T08:55:39.533368-05:00",
+    "address": "2300 Block Calendula Road",
+    "extra": {
+      "incidentNumber": "68414",
+      "run_id": "68414",
+      "address": "2300 Block Calendula Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E24,EC6",
+      "units": "E24,EC6",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68414"
+    }
   }
 ]
