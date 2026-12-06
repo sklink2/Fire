@@ -1142,5 +1142,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68416"
     }
+  },
+  {
+    "runNumber": "68415",
+    "rawCode": "MED",
+    "timestamp": "2026-12-06T09:05:43.640617-05:00",
+    "address": "100 Block Shoreside Drive",
+    "extra": {
+      "incidentNumber": "68415",
+      "run_id": "68415",
+      "address": "100 Block Shoreside Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E09,EC2",
+      "units": "E09,EC2",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68415"
+    }
   }
 ]
