@@ -1076,5 +1076,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68413"
     }
+  },
+  {
+    "runNumber": "68412",
+    "rawCode": "FMIS",
+    "timestamp": "2026-12-06T08:48:59.294904-05:00",
+    "address": "3170 Mapleleaf Drive",
+    "extra": {
+      "incidentNumber": "68412",
+      "run_id": "68412",
+      "address": "3170 Mapleleaf Drive",
+      "rawType": "FMIS",
+      "typeCode": "FMIS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E21,202",
+      "units": "E21,202",
+      "unitCount": "2",
+      "primaryTopic": "FMIS",
+      "commandUnits": "202",
+      "dedupeKey": "INCIDENT-68412"
+    }
   }
 ]
