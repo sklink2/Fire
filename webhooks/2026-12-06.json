@@ -944,5 +944,27 @@
       "commandUnits": "203",
       "dedupeKey": "INCIDENT-68406"
     }
+  },
+  {
+    "runNumber": "68405",
+    "rawCode": "MED",
+    "timestamp": "2026-12-06T07:55:34.457274-05:00",
+    "address": "3000 Block Rio Dosa Drive",
+    "extra": {
+      "incidentNumber": "68405",
+      "run_id": "68405",
+      "address": "3000 Block Rio Dosa Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC11",
+      "units": "EC11",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68405"
+    }
   }
 ]
