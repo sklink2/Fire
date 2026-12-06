@@ -4486,5 +4486,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68357"
     }
+  },
+  {
+    "runNumber": "68359",
+    "rawCode": "FNGL",
+    "timestamp": "2026-12-05T23:17:34.349726-05:00",
+    "address": "2652 Trailwood Lane",
+    "extra": {
+      "incidentNumber": "68359",
+      "run_id": "68359",
+      "address": "2652 Trailwood Lane",
+      "rawType": "FNGL",
+      "typeCode": "FNGL",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E10,E24,L03,EC7,203,220",
+      "units": "E10,E24,L03,EC7,203,220",
+      "unitCount": "6",
+      "primaryTopic": "FNGL",
+      "commandUnits": "220,203",
+      "dedupeKey": "INCIDENT-68359"
+    }
   }
 ]
