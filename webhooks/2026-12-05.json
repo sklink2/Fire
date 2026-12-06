@@ -4508,5 +4508,27 @@
       "commandUnits": "220,203",
       "dedupeKey": "INCIDENT-68359"
     }
+  },
+  {
+    "runNumber": "68360",
+    "rawCode": "MED",
+    "timestamp": "2026-12-05T23:27:37.899664-05:00",
+    "address": "N Ashland Avenue & E Main Street",
+    "extra": {
+      "incidentNumber": "68360",
+      "run_id": "68360",
+      "address": "N Ashland Avenue & E Main Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E05",
+      "units": "E05",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68360"
+    }
   }
 ]
