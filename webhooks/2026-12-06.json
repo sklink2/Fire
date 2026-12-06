@@ -1208,5 +1208,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68418"
     }
+  },
+  {
+    "runNumber": "68419",
+    "rawCode": "MED",
+    "timestamp": "2026-12-06T09:52:30.584266-05:00",
+    "address": "800 Block Rose Street",
+    "extra": {
+      "incidentNumber": "68419",
+      "run_id": "68419",
+      "address": "800 Block Rose Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC7",
+      "units": "EC7",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68419"
+    }
   }
 ]
