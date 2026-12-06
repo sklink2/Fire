@@ -2638,5 +2638,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68481"
     }
+  },
+  {
+    "runNumber": "68482",
+    "rawCode": "FNGL",
+    "timestamp": "2026-12-06T17:13:37.467166-05:00",
+    "address": "137 Locust Avenue",
+    "extra": {
+      "incidentNumber": "68482",
+      "run_id": "68482",
+      "address": "137 Locust Avenue",
+      "rawType": "FNGL",
+      "typeCode": "FNGL",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E02,E08,L05,EC3,201,220",
+      "units": "E02,E08,L05,EC3,201,220",
+      "unitCount": "6",
+      "primaryTopic": "FNGL",
+      "commandUnits": "220,201",
+      "dedupeKey": "INCIDENT-68482"
+    }
   }
 ]
