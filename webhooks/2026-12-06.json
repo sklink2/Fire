@@ -2660,5 +2660,27 @@
       "commandUnits": "220,201",
       "dedupeKey": "INCIDENT-68482"
     }
+  },
+  {
+    "runNumber": "68483",
+    "rawCode": "MED",
+    "timestamp": "2026-12-06T17:20:18.083611-05:00",
+    "address": "1500 Block Trent Boulevard",
+    "extra": {
+      "incidentNumber": "68483",
+      "run_id": "68483",
+      "address": "1500 Block Trent Boulevard",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E16,EC7",
+      "units": "E16,EC7",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68483"
+    }
   }
 ]
