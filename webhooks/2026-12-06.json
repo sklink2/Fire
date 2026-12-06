@@ -1516,5 +1516,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68432"
     }
+  },
+  {
+    "runNumber": "68430",
+    "rawCode": "MED",
+    "timestamp": "2026-12-06T11:22:42.075295-05:00",
+    "address": "1200 Block Trent Boulevard",
+    "extra": {
+      "incidentNumber": "68430",
+      "run_id": "68430",
+      "address": "1200 Block Trent Boulevard",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E16,EC13",
+      "units": "E16,EC13",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68430"
+    }
   }
 ]
