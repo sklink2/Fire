@@ -460,5 +460,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68384"
     }
+  },
+  {
+    "runNumber": "68383",
+    "rawCode": "MED",
+    "timestamp": "2026-12-06T03:04:50.278322-05:00",
+    "address": "200 Block Elmwood Drive",
+    "extra": {
+      "incidentNumber": "68383",
+      "run_id": "68383",
+      "address": "200 Block Elmwood Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC8",
+      "units": "EC8",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68383"
+    }
   }
 ]
