@@ -4244,5 +4244,27 @@
       "commandUnits": "204",
       "dedupeKey": "INCIDENT-68346"
     }
+  },
+  {
+    "runNumber": "68350",
+    "rawCode": "FLIFT",
+    "timestamp": "2026-12-05T22:27:29.694080-05:00",
+    "address": "1255 Bordeaux Drive",
+    "extra": {
+      "incidentNumber": "68350",
+      "run_id": "68350",
+      "address": "1255 Bordeaux Drive",
+      "rawType": "FLIFT",
+      "typeCode": "FLIFT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "L04",
+      "units": "L04",
+      "unitCount": "1",
+      "primaryTopic": "FLIFT",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68350"
+    }
   }
 ]
