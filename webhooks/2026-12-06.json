@@ -350,5 +350,27 @@
       "commandUnits": "205",
       "dedupeKey": "INCIDENT-68378"
     }
+  },
+  {
+    "runNumber": "68381",
+    "rawCode": "MED",
+    "timestamp": "2026-12-06T02:51:28.374674-05:00",
+    "address": "600 Block Old Frankfort Circle",
+    "extra": {
+      "incidentNumber": "68381",
+      "run_id": "68381",
+      "address": "600 Block Old Frankfort Circle",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC6",
+      "units": "EC6",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68381"
+    }
   }
 ]
