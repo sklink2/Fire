@@ -856,5 +856,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68402"
     }
+  },
+  {
+    "runNumber": "68403",
+    "rawCode": "MED",
+    "timestamp": "2026-12-06T07:38:48.610861-05:00",
+    "address": "3200 Block Beaumont Centre Circle",
+    "extra": {
+      "incidentNumber": "68403",
+      "run_id": "68403",
+      "address": "3200 Block Beaumont Centre Circle",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E20,EC12",
+      "units": "E20,EC12",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68403"
+    }
   }
 ]
