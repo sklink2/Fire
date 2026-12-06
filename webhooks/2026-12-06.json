@@ -548,5 +548,27 @@
       "commandUnits": "205",
       "dedupeKey": "INCIDENT-68389"
     }
+  },
+  {
+    "runNumber": "68388",
+    "rawCode": "MED",
+    "timestamp": "2026-12-06T03:34:54.336791-05:00",
+    "address": "2200 Block Coburn Boulevard",
+    "extra": {
+      "incidentNumber": "68388",
+      "run_id": "68388",
+      "address": "2200 Block Coburn Boulevard",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC2",
+      "units": "EC2",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68388"
+    }
   }
 ]
