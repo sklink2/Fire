@@ -2264,5 +2264,27 @@
       "commandUnits": "203",
       "dedupeKey": "INCIDENT-68464"
     }
+  },
+  {
+    "runNumber": "68467",
+    "rawCode": "MED",
+    "timestamp": "2026-12-06T15:53:26.640840-05:00",
+    "address": "900 Block Highland Drive",
+    "extra": {
+      "incidentNumber": "68467",
+      "run_id": "68467",
+      "address": "900 Block Highland Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E02,EC1",
+      "units": "E02,EC1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68467"
+    }
   }
 ]
