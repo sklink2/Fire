@@ -4046,5 +4046,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68339"
     }
+  },
+  {
+    "runNumber": "68338",
+    "rawCode": "MED",
+    "timestamp": "2026-12-05T21:30:39.277098-05:00",
+    "address": "100 Block N Limestone",
+    "extra": {
+      "incidentNumber": "68338",
+      "run_id": "68338",
+      "address": "100 Block N Limestone",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "L01,EC10",
+      "units": "L01,EC10",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68338"
+    }
   }
 ]
