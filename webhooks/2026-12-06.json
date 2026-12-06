@@ -1318,5 +1318,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68423"
     }
+  },
+  {
+    "runNumber": "68425",
+    "rawCode": "MED",
+    "timestamp": "2026-12-06T10:32:36.000230-05:00",
+    "address": "400 Block Hollow Creek Road",
+    "extra": {
+      "incidentNumber": "68425",
+      "run_id": "68425",
+      "address": "400 Block Hollow Creek Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E02,EC3,EC5",
+      "units": "E02,EC3,EC5",
+      "unitCount": "3",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68425"
+    }
   }
 ]
