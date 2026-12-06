@@ -3474,5 +3474,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68312"
     }
+  },
+  {
+    "runNumber": "68313",
+    "rawCode": "MED",
+    "timestamp": "2026-12-05T19:03:36.446997-05:00",
+    "address": "300 Block Bainbridge Drive",
+    "extra": {
+      "incidentNumber": "68313",
+      "run_id": "68313",
+      "address": "300 Block Bainbridge Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E21,EC3",
+      "units": "E21,EC3",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68313"
+    }
   }
 ]
