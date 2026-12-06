@@ -1648,5 +1648,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68437"
     }
+  },
+  {
+    "runNumber": "68439",
+    "rawCode": "MED",
+    "timestamp": "2026-12-06T12:39:34.933657-05:00",
+    "address": "1500 Block Port Royal Drive",
+    "extra": {
+      "incidentNumber": "68439",
+      "run_id": "68439",
+      "address": "1500 Block Port Royal Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC12",
+      "units": "EC12",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68439"
+    }
   }
 ]
