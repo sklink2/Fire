@@ -4112,5 +4112,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68340"
     }
+  },
+  {
+    "runNumber": "68342",
+    "rawCode": "MED",
+    "timestamp": "2026-12-05T21:50:42.746914-05:00",
+    "address": "3200 Block Carriage Lane",
+    "extra": {
+      "incidentNumber": "68342",
+      "run_id": "68342",
+      "address": "3200 Block Carriage Lane",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E09,EC2",
+      "units": "E09,EC2",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68342"
+    }
   }
 ]
