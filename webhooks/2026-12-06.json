@@ -306,5 +306,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68377"
     }
+  },
+  {
+    "runNumber": "68379",
+    "rawCode": "MED",
+    "timestamp": "2026-12-06T02:34:45.813700-05:00",
+    "address": "800 Block S Broadway",
+    "extra": {
+      "incidentNumber": "68379",
+      "run_id": "68379",
+      "address": "800 Block S Broadway",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E11,EC10",
+      "units": "E11,EC10",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68379"
+    }
   }
 ]
