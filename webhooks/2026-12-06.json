@@ -2154,5 +2154,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68458"
     }
+  },
+  {
+    "runNumber": "68461",
+    "rawCode": "MED",
+    "timestamp": "2026-12-06T15:03:15.813316-05:00",
+    "address": "400 Block S Broadway",
+    "extra": {
+      "incidentNumber": "68461",
+      "run_id": "68461",
+      "address": "400 Block S Broadway",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC10,RS1",
+      "units": "EC10,RS1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68461"
+    }
   }
 ]
