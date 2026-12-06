@@ -878,5 +878,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68403"
     }
+  },
+  {
+    "runNumber": "68404",
+    "rawCode": "FINV",
+    "timestamp": "2026-12-06T07:45:29.370594-05:00",
+    "address": "613 Tallow Court",
+    "extra": {
+      "incidentNumber": "68404",
+      "run_id": "68404",
+      "address": "613 Tallow Court",
+      "rawType": "FINV",
+      "typeCode": "FINV",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E21",
+      "units": "E21",
+      "unitCount": "1",
+      "primaryTopic": "FINV",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68404"
+    }
   }
 ]
