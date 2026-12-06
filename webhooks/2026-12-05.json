@@ -4178,5 +4178,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68344"
     }
+  },
+  {
+    "runNumber": "68345",
+    "rawCode": "FSIA",
+    "timestamp": "2026-12-05T22:10:46.642492-05:00",
+    "address": "Dunhill Lane & Dunhill Court",
+    "extra": {
+      "incidentNumber": "68345",
+      "run_id": "68345",
+      "address": "Dunhill Lane & Dunhill Court",
+      "rawType": "FSIA",
+      "typeCode": "FSIA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E17,E21,201",
+      "units": "E17,E21,201",
+      "unitCount": "3",
+      "primaryTopic": "FSIA",
+      "commandUnits": "201",
+      "dedupeKey": "INCIDENT-68345"
+    }
   }
 ]
