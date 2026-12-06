@@ -4266,5 +4266,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68350"
     }
+  },
+  {
+    "runNumber": "68349",
+    "rawCode": "MED",
+    "timestamp": "2026-12-05T22:27:31.291003-05:00",
+    "address": "600 Block N Martin Luther King Boulevard",
+    "extra": {
+      "incidentNumber": "68349",
+      "run_id": "68349",
+      "address": "600 Block N Martin Luther King Boulevard",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC1,241",
+      "units": "EC1,241",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "241",
+      "dedupeKey": "INCIDENT-68349"
+    }
   }
 ]
