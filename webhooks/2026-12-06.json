@@ -2396,5 +2396,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68470"
     }
+  },
+  {
+    "runNumber": "68472",
+    "rawCode": "MED",
+    "timestamp": "2026-12-06T16:13:27.695367-05:00",
+    "address": "200 Block Perry Street",
+    "extra": {
+      "incidentNumber": "68472",
+      "run_id": "68472",
+      "address": "200 Block Perry Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC10,RS1",
+      "units": "EC10,RS1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68472"
+    }
   }
 ]
