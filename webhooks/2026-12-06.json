@@ -790,5 +790,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68399"
     }
+  },
+  {
+    "runNumber": "68401",
+    "rawCode": "MED",
+    "timestamp": "2026-12-06T07:22:08.019499-05:00",
+    "address": "100 Block Street Phillip Drive",
+    "extra": {
+      "incidentNumber": "68401",
+      "run_id": "68401",
+      "address": "100 Block Street Phillip Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC2",
+      "units": "EC2",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68401"
+    }
   }
 ]
