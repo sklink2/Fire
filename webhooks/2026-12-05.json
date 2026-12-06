@@ -3606,5 +3606,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68318"
     }
+  },
+  {
+    "runNumber": "68319",
+    "rawCode": "FVEA",
+    "timestamp": "2026-12-05T19:27:01.370865-05:00",
+    "address": "Todds Road & Man O War Boulevard",
+    "extra": {
+      "incidentNumber": "68319",
+      "run_id": "68319",
+      "address": "Todds Road & Man O War Boulevard",
+      "rawType": "FVEA",
+      "typeCode": "FVEA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E09,EC2,241",
+      "units": "E09,EC2,241",
+      "unitCount": "3",
+      "primaryTopic": "FVEA",
+      "commandUnits": "241",
+      "dedupeKey": "INCIDENT-68319"
+    }
   }
 ]
