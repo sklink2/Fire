@@ -3650,5 +3650,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68323"
     }
+  },
+  {
+    "runNumber": "68322",
+    "rawCode": "FSIA",
+    "timestamp": "2026-12-05T19:33:42.256098-05:00",
+    "address": "Tates Creek Road & Delong Road",
+    "extra": {
+      "incidentNumber": "68322",
+      "run_id": "68322",
+      "address": "Tates Creek Road & Delong Road",
+      "rawType": "FSIA",
+      "typeCode": "FSIA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E16,E22,202",
+      "units": "E16,E22,202",
+      "unitCount": "3",
+      "primaryTopic": "FSIA",
+      "commandUnits": "202",
+      "dedupeKey": "INCIDENT-68322"
+    }
   }
 ]
