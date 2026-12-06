@@ -4002,5 +4002,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68335"
     }
+  },
+  {
+    "runNumber": "68337",
+    "rawCode": "MED",
+    "timestamp": "2026-12-05T21:20:38.284503-05:00",
+    "address": "400 Block Dabney Drive",
+    "extra": {
+      "incidentNumber": "68337",
+      "run_id": "68337",
+      "address": "400 Block Dabney Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E21,EC11,CRT1",
+      "units": "E21,EC11,CRT1",
+      "unitCount": "3",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68337"
+    }
   }
 ]
