@@ -372,5 +372,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68381"
     }
+  },
+  {
+    "runNumber": "68380",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-06T02:51:28.751773-05:00",
+    "address": "1 Street Joseph Drive",
+    "extra": {
+      "incidentNumber": "68380",
+      "run_id": "68380",
+      "address": "1 Street Joseph Drive",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E06,E11,E12,L04,204",
+      "units": "E06,E11,E12,L04,204",
+      "unitCount": "5",
+      "primaryTopic": "FPRT",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-68380"
+    }
   }
 ]
