@@ -438,5 +438,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68385"
     }
+  },
+  {
+    "runNumber": "68384",
+    "rawCode": "MED",
+    "timestamp": "2026-12-06T03:04:49.941124-05:00",
+    "address": "2200 Block Walcot Way",
+    "extra": {
+      "incidentNumber": "68384",
+      "run_id": "68384",
+      "address": "2200 Block Walcot Way",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E24,EC10",
+      "units": "E24,EC10",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68384"
+    }
   }
 ]
