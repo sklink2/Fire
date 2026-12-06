@@ -680,5 +680,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68394"
     }
+  },
+  {
+    "runNumber": "68395",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-06T06:25:16.557047-05:00",
+    "address": "1817 Wayland Drive",
+    "extra": {
+      "incidentNumber": "68395",
+      "run_id": "68395",
+      "address": "1817 Wayland Drive",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E02,E08,L05",
+      "units": "E02,E08,L05",
+      "unitCount": "3",
+      "primaryTopic": "FPRT",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68395"
+    }
   }
 ]
