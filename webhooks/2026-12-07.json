@@ -966,5 +966,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68582"
     }
+  },
+  {
+    "runNumber": "68581",
+    "rawCode": "MED",
+    "timestamp": "2026-12-07T07:45:51.455336-05:00",
+    "address": "1500 Block Casper Court",
+    "extra": {
+      "incidentNumber": "68581",
+      "run_id": "68581",
+      "address": "1500 Block Casper Court",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E10,EC6",
+      "units": "E10,EC6",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68581"
+    }
   }
 ]
