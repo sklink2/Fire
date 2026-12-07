@@ -3738,5 +3738,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68705"
     }
+  },
+  {
+    "runNumber": "68708",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-07T18:07:22.310014-05:00",
+    "address": "101 Helm Street",
+    "extra": {
+      "incidentNumber": "68708",
+      "run_id": "68708",
+      "address": "101 Helm Street",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E01,E05,L01,205",
+      "units": "E01,E05,L01,205",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-68708"
+    }
   }
 ]
