@@ -2990,5 +2990,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68670"
     }
+  },
+  {
+    "runNumber": "68672",
+    "rawCode": "MED",
+    "timestamp": "2026-12-07T15:36:59.392256-05:00",
+    "address": "2800 Block Palumbo Drive",
+    "extra": {
+      "incidentNumber": "68672",
+      "run_id": "68672",
+      "address": "2800 Block Palumbo Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E21,EC13",
+      "units": "E21,EC13",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68672"
+    }
   }
 ]
