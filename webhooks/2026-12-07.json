@@ -702,5 +702,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68569"
     }
+  },
+  {
+    "runNumber": "68570",
+    "rawCode": "FSMO",
+    "timestamp": "2026-12-07T06:35:40.627115-05:00",
+    "address": "137 Rose Street",
+    "extra": {
+      "incidentNumber": "68570",
+      "run_id": "68570",
+      "address": "137 Rose Street",
+      "rawType": "FSMO",
+      "typeCode": "FSMO",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E05,E06,L01,205",
+      "units": "E05,E06,L01,205",
+      "unitCount": "4",
+      "primaryTopic": "FSMO",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-68570"
+    }
   }
 ]
