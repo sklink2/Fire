@@ -3452,5 +3452,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68518"
     }
+  },
+  {
+    "runNumber": "68519",
+    "rawCode": "MED",
+    "timestamp": "2026-12-06T21:34:14.032388-05:00",
+    "address": "500 Block E High Street",
+    "extra": {
+      "incidentNumber": "68519",
+      "run_id": "68519",
+      "address": "500 Block E High Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC7",
+      "units": "EC7",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68519"
+    }
   }
 ]
