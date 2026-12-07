@@ -3760,5 +3760,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68532"
     }
+  },
+  {
+    "runNumber": "68533",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-06T23:47:55.745321-05:00",
+    "address": "2050 Garden Springs Drive",
+    "extra": {
+      "incidentNumber": "68533",
+      "run_id": "68533",
+      "address": "2050 Garden Springs Drive",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E11,E12,E20,L04",
+      "units": "E11,E12,E20,L04",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68533"
+    }
   }
 ]
