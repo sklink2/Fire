@@ -3320,5 +3320,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68686"
     }
+  },
+  {
+    "runNumber": "68688",
+    "rawCode": "MED",
+    "timestamp": "2026-12-07T17:07:12.274433-05:00",
+    "address": "700 Block E Loudon Avenue",
+    "extra": {
+      "incidentNumber": "68688",
+      "run_id": "68688",
+      "address": "700 Block E Loudon Avenue",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC3,CRT1",
+      "units": "EC3,CRT1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68688"
+    }
   }
 ]
