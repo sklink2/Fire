@@ -3562,5 +3562,27 @@
       "commandUnits": "241",
       "dedupeKey": "INCIDENT-68523"
     }
+  },
+  {
+    "runNumber": "68524",
+    "rawCode": "MED",
+    "timestamp": "2026-12-06T22:34:24.588081-05:00",
+    "address": "700 Block Charles Avenue",
+    "extra": {
+      "incidentNumber": "68524",
+      "run_id": "68524",
+      "address": "700 Block Charles Avenue",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E04,EC6",
+      "units": "E04,EC6",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68524"
+    }
   }
 ]
