@@ -1340,5 +1340,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68597"
     }
+  },
+  {
+    "runNumber": "68598",
+    "rawCode": "MED",
+    "timestamp": "2026-12-07T09:26:05.483950-05:00",
+    "address": "400 Block Cunningham Lane",
+    "extra": {
+      "incidentNumber": "68598",
+      "run_id": "68598",
+      "address": "400 Block Cunningham Lane",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "L01,EC1",
+      "units": "L01,EC1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68598"
+    }
   }
 ]
