@@ -3782,5 +3782,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68533"
     }
+  },
+  {
+    "runNumber": "68535",
+    "rawCode": "FELS",
+    "timestamp": "2026-12-06T23:54:36.114906-05:00",
+    "address": "2050 Garden Springs Drive",
+    "extra": {
+      "incidentNumber": "68535",
+      "run_id": "68535",
+      "address": "2050 Garden Springs Drive",
+      "rawType": "FELS",
+      "typeCode": "FELS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "L02,203,RS1",
+      "units": "L02,203,RS1",
+      "unitCount": "3",
+      "primaryTopic": "FELS",
+      "commandUnits": "203",
+      "dedupeKey": "INCIDENT-68535"
+    }
   }
 ]
