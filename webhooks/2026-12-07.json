@@ -218,5 +218,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68547"
     }
+  },
+  {
+    "runNumber": "68548",
+    "rawCode": "MED",
+    "timestamp": "2026-12-07T01:18:09.413852-05:00",
+    "address": "2400 Block Mirahill Drive",
+    "extra": {
+      "incidentNumber": "68548",
+      "run_id": "68548",
+      "address": "2400 Block Mirahill Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC2",
+      "units": "EC2",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68548"
+    }
   }
 ]
