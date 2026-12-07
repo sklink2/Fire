@@ -658,5 +658,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68568"
     }
+  },
+  {
+    "runNumber": "68567",
+    "rawCode": "MED",
+    "timestamp": "2026-12-07T05:45:33.923062-05:00",
+    "address": "2400 Block Yuma Court",
+    "extra": {
+      "incidentNumber": "68567",
+      "run_id": "68567",
+      "address": "2400 Block Yuma Court",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC12",
+      "units": "EC12",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68567"
+    }
   }
 ]
