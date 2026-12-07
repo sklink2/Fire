@@ -988,5 +988,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68581"
     }
+  },
+  {
+    "runNumber": "68584",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-07T07:52:30.632139-05:00",
+    "address": "2391 Sir Barton Way",
+    "extra": {
+      "incidentNumber": "68584",
+      "run_id": "68584",
+      "address": "2391 Sir Barton Way",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E02,E21,L05,201",
+      "units": "E02,E21,L05,201",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "201",
+      "dedupeKey": "INCIDENT-68584"
+    }
   }
 ]
