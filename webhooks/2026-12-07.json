@@ -3012,5 +3012,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68672"
     }
+  },
+  {
+    "runNumber": "68673",
+    "rawCode": "FELF",
+    "timestamp": "2026-12-07T15:40:21.520635-05:00",
+    "address": "3507 Kenesaw Drive",
+    "extra": {
+      "incidentNumber": "68673",
+      "run_id": "68673",
+      "address": "3507 Kenesaw Drive",
+      "rawType": "FELF",
+      "typeCode": "FELF",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E16,E22,L07,202",
+      "units": "E16,E22,L07,202",
+      "unitCount": "4",
+      "primaryTopic": "FELF",
+      "commandUnits": "202",
+      "dedupeKey": "INCIDENT-68673"
+    }
   }
 ]
