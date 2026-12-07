@@ -240,5 +240,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68548"
     }
+  },
+  {
+    "runNumber": "68549",
+    "rawCode": "MED",
+    "timestamp": "2026-12-07T01:24:51.755474-05:00",
+    "address": "W Maxwell Street & S Upper Street",
+    "extra": {
+      "incidentNumber": "68549",
+      "run_id": "68549",
+      "address": "W Maxwell Street & S Upper Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "241",
+      "units": "241",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "241",
+      "dedupeKey": "INCIDENT-68549"
+    }
   }
 ]
