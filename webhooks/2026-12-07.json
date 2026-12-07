@@ -922,5 +922,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68579"
     }
+  },
+  {
+    "runNumber": "68580",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-07T07:42:30.858936-05:00",
+    "address": "3816 Cayman Lane",
+    "extra": {
+      "incidentNumber": "68580",
+      "run_id": "68580",
+      "address": "3816 Cayman Lane",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E02,E17,E21,L05,201",
+      "units": "E02,E17,E21,L05,201",
+      "unitCount": "5",
+      "primaryTopic": "FPRT",
+      "commandUnits": "201",
+      "dedupeKey": "INCIDENT-68580"
+    }
   }
 ]
