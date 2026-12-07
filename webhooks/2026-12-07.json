@@ -1032,5 +1032,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68583"
     }
+  },
+  {
+    "runNumber": "68585",
+    "rawCode": "MED",
+    "timestamp": "2026-12-07T08:05:52.628273-05:00",
+    "address": "400 Block Race Street",
+    "extra": {
+      "incidentNumber": "68585",
+      "run_id": "68585",
+      "address": "400 Block Race Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E01,EC1",
+      "units": "E01,EC1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68585"
+    }
   }
 ]
