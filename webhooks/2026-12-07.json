@@ -1758,5 +1758,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68616"
     }
+  },
+  {
+    "runNumber": "68617",
+    "rawCode": "MED",
+    "timestamp": "2026-12-07T10:59:39.674133-05:00",
+    "address": "3200 Block Bowie Drive",
+    "extra": {
+      "incidentNumber": "68617",
+      "run_id": "68617",
+      "address": "3200 Block Bowie Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC13,CRT1",
+      "units": "EC13,CRT1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68617"
+    }
   }
 ]
