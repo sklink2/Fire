@@ -482,5 +482,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68559"
     }
+  },
+  {
+    "runNumber": "68560",
+    "rawCode": "MED",
+    "timestamp": "2026-12-07T04:11:57.402573-05:00",
+    "address": "W Main Street & N Broadway",
+    "extra": {
+      "incidentNumber": "68560",
+      "run_id": "68560",
+      "address": "W Main Street & N Broadway",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC10,RS1",
+      "units": "EC10,RS1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68560"
+    }
   }
 ]
