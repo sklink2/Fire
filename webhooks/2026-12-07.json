@@ -1450,5 +1450,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68602"
     }
+  },
+  {
+    "runNumber": "68604",
+    "rawCode": "MED",
+    "timestamp": "2026-12-07T09:52:48.714091-05:00",
+    "address": "100 Block W Main Street",
+    "extra": {
+      "incidentNumber": "68604",
+      "run_id": "68604",
+      "address": "100 Block W Main Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E01",
+      "units": "E01",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68604"
+    }
   }
 ]
