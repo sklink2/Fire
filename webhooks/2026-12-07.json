@@ -944,5 +944,27 @@
       "commandUnits": "201",
       "dedupeKey": "INCIDENT-68580"
     }
+  },
+  {
+    "runNumber": "68582",
+    "rawCode": "MED",
+    "timestamp": "2026-12-07T07:45:51.197374-05:00",
+    "address": "2200 Block Valencia Drive",
+    "extra": {
+      "incidentNumber": "68582",
+      "run_id": "68582",
+      "address": "2200 Block Valencia Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC12",
+      "units": "EC12",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68582"
+    }
   }
 ]
