@@ -570,5 +570,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68563"
     }
+  },
+  {
+    "runNumber": "68564",
+    "rawCode": "MED",
+    "timestamp": "2026-12-07T04:55:25.126830-05:00",
+    "address": "1000 Block Export Street",
+    "extra": {
+      "incidentNumber": "68564",
+      "run_id": "68564",
+      "address": "1000 Block Export Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E06,EC7",
+      "units": "E06,EC7",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68564"
+    }
   }
 ]
