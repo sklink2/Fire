@@ -3452,5 +3452,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68694"
     }
+  },
+  {
+    "runNumber": "68695",
+    "rawCode": "FVAJ",
+    "timestamp": "2026-12-07T17:30:36.833509-05:00",
+    "address": "W Reynolds Road & Ruccio Way",
+    "extra": {
+      "incidentNumber": "68695",
+      "run_id": "68695",
+      "address": "W Reynolds Road & Ruccio Way",
+      "rawType": "FVAJ",
+      "typeCode": "FVAJ",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E15,L04,EC9,204,241,RS1",
+      "units": "E15,L04,EC9,204,241,RS1",
+      "unitCount": "6",
+      "primaryTopic": "FVAJ",
+      "commandUnits": "241,204",
+      "dedupeKey": "INCIDENT-68695"
+    }
   }
 ]
