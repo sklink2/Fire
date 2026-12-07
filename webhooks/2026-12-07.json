@@ -262,5 +262,27 @@
       "commandUnits": "241",
       "dedupeKey": "INCIDENT-68549"
     }
+  },
+  {
+    "runNumber": "68550",
+    "rawCode": "MED",
+    "timestamp": "2026-12-07T01:54:55.094870-05:00",
+    "address": "1200 Block Centre Parkway",
+    "extra": {
+      "incidentNumber": "68550",
+      "run_id": "68550",
+      "address": "1200 Block Centre Parkway",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC4",
+      "units": "EC4",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68550"
+    }
   }
 ]
