@@ -636,5 +636,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68566"
     }
+  },
+  {
+    "runNumber": "68568",
+    "rawCode": "FDUM",
+    "timestamp": "2026-12-07T05:45:33.439885-05:00",
+    "address": "212 Street Ann Drive",
+    "extra": {
+      "incidentNumber": "68568",
+      "run_id": "68568",
+      "address": "212 Street Ann Drive",
+      "rawType": "FDUM",
+      "typeCode": "FDUM",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E09",
+      "units": "E09",
+      "unitCount": "1",
+      "primaryTopic": "FDUM",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68568"
+    }
   }
 ]
