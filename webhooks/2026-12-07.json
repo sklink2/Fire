@@ -1494,5 +1494,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68603"
     }
+  },
+  {
+    "runNumber": "68606",
+    "rawCode": "MED",
+    "timestamp": "2026-12-07T09:59:31.272077-05:00",
+    "address": "900 Block Chas Drive",
+    "extra": {
+      "incidentNumber": "68606",
+      "run_id": "68606",
+      "address": "900 Block Chas Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E22,EC12",
+      "units": "E22,EC12",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68606"
+    }
   }
 ]
