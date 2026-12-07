@@ -2660,5 +2660,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68656"
     }
+  },
+  {
+    "runNumber": "68657",
+    "rawCode": "MED",
+    "timestamp": "2026-12-07T14:43:32.724705-05:00",
+    "address": "1100 Block Winburn Drive",
+    "extra": {
+      "incidentNumber": "68657",
+      "run_id": "68657",
+      "address": "1100 Block Winburn Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E19,EC1",
+      "units": "E19,EC1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68657"
+    }
   }
 ]
