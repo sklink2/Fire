@@ -812,5 +812,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68574"
     }
+  },
+  {
+    "runNumber": "68575",
+    "rawCode": "MED",
+    "timestamp": "2026-12-07T07:15:46.533192-05:00",
+    "address": "2000 Block Fairmont Court",
+    "extra": {
+      "incidentNumber": "68575",
+      "run_id": "68575",
+      "address": "2000 Block Fairmont Court",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E09,EC2",
+      "units": "E09,EC2",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68575"
+    }
   }
 ]
