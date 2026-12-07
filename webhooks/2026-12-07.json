@@ -3760,5 +3760,27 @@
       "commandUnits": "205",
       "dedupeKey": "INCIDENT-68708"
     }
+  },
+  {
+    "runNumber": "68707",
+    "rawCode": "MED",
+    "timestamp": "2026-12-07T18:07:22.975713-05:00",
+    "address": "Richmond Road & Shriners Lane",
+    "extra": {
+      "incidentNumber": "68707",
+      "run_id": "68707",
+      "address": "Richmond Road & Shriners Lane",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC1",
+      "units": "EC1",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68707"
+    }
   }
 ]
