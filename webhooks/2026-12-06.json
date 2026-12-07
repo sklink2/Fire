@@ -3606,5 +3606,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68525"
     }
+  },
+  {
+    "runNumber": "68526",
+    "rawCode": "MED",
+    "timestamp": "2026-12-06T22:54:27.079625-05:00",
+    "address": "800 Block Edmond Street",
+    "extra": {
+      "incidentNumber": "68526",
+      "run_id": "68526",
+      "address": "800 Block Edmond Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC10",
+      "units": "EC10",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68526"
+    }
   }
 ]
