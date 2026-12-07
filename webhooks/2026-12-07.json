@@ -1516,5 +1516,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68606"
     }
+  },
+  {
+    "runNumber": "68605",
+    "rawCode": "MED",
+    "timestamp": "2026-12-07T09:59:32.469252-05:00",
+    "address": "400 Block Mckenna Court",
+    "extra": {
+      "incidentNumber": "68605",
+      "run_id": "68605",
+      "address": "400 Block Mckenna Court",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E08,EC11",
+      "units": "E08,EC11",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68605"
+    }
   }
 ]
