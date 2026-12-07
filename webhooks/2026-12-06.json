@@ -3804,5 +3804,27 @@
       "commandUnits": "203",
       "dedupeKey": "INCIDENT-68535"
     }
+  },
+  {
+    "runNumber": "68534",
+    "rawCode": "FWID",
+    "timestamp": "2026-12-06T23:54:36.399134-05:00",
+    "address": "753 Seattle Drive",
+    "extra": {
+      "incidentNumber": "68534",
+      "run_id": "68534",
+      "address": "753 Seattle Drive",
+      "rawType": "FWID",
+      "typeCode": "FWID",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E14",
+      "units": "E14",
+      "unitCount": "1",
+      "primaryTopic": "FWID",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68534"
+    }
   }
 ]
