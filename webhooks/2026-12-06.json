@@ -3364,5 +3364,27 @@
       "commandUnits": "204",
       "dedupeKey": "INCIDENT-68514"
     }
+  },
+  {
+    "runNumber": "68516",
+    "rawCode": "MED",
+    "timestamp": "2026-12-06T21:20:54.517052-05:00",
+    "address": "2700 Block Polo Club Boulevard",
+    "extra": {
+      "incidentNumber": "68516",
+      "run_id": "68516",
+      "address": "2700 Block Polo Club Boulevard",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E21,EC11",
+      "units": "E21,EC11",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68516"
+    }
   }
 ]
