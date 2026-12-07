@@ -3738,5 +3738,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68531"
     }
+  },
+  {
+    "runNumber": "68532",
+    "rawCode": "FWID",
+    "timestamp": "2026-12-06T23:44:35.938169-05:00",
+    "address": "1101 Centre Parkway",
+    "extra": {
+      "incidentNumber": "68532",
+      "run_id": "68532",
+      "address": "1101 Centre Parkway",
+      "rawType": "FWID",
+      "typeCode": "FWID",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E07",
+      "units": "E07",
+      "unitCount": "1",
+      "primaryTopic": "FWID",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68532"
+    }
   }
 ]
