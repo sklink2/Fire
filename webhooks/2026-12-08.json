@@ -1912,5 +1912,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68847"
     }
+  },
+  {
+    "runNumber": "68849",
+    "rawCode": "FSIA",
+    "timestamp": "2026-12-08T12:13:25.578487-05:00",
+    "address": "795 Manchester Street",
+    "extra": {
+      "incidentNumber": "68849",
+      "run_id": "68849",
+      "address": "795 Manchester Street",
+      "rawType": "FSIA",
+      "typeCode": "FSIA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E01,E04,203",
+      "units": "E01,E04,203",
+      "unitCount": "3",
+      "primaryTopic": "FSIA",
+      "commandUnits": "203",
+      "dedupeKey": "INCIDENT-68849"
+    }
   }
 ]
