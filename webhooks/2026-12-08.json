@@ -2880,5 +2880,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68890"
     }
+  },
+  {
+    "runNumber": "68891",
+    "rawCode": "MED",
+    "timestamp": "2026-12-08T15:13:51.464411-05:00",
+    "address": "2000 Block Daniel Court",
+    "extra": {
+      "incidentNumber": "68891",
+      "run_id": "68891",
+      "address": "2000 Block Daniel Court",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E11,EC1",
+      "units": "E11,EC1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68891"
+    }
   }
 ]
