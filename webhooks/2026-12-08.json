@@ -2308,5 +2308,27 @@
       "commandUnits": "204",
       "dedupeKey": "INCIDENT-68865"
     }
+  },
+  {
+    "runNumber": "68868",
+    "rawCode": "MED",
+    "timestamp": "2026-12-08T13:20:15.313377-05:00",
+    "address": "900 Block Woodshire Way",
+    "extra": {
+      "incidentNumber": "68868",
+      "run_id": "68868",
+      "address": "900 Block Woodshire Way",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E22",
+      "units": "E22",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68868"
+    }
   }
 ]
