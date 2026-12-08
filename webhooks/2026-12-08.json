@@ -2814,5 +2814,27 @@
       "commandUnits": "202",
       "dedupeKey": "INCIDENT-68888"
     }
+  },
+  {
+    "runNumber": "68887",
+    "rawCode": "MED",
+    "timestamp": "2026-12-08T15:00:32.540473-05:00",
+    "address": "600 Block Mason Headley Road",
+    "extra": {
+      "incidentNumber": "68887",
+      "run_id": "68887",
+      "address": "600 Block Mason Headley Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC12",
+      "units": "EC12",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68887"
+    }
   }
 ]
