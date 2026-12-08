@@ -2088,5 +2088,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68856"
     }
+  },
+  {
+    "runNumber": "68855",
+    "rawCode": "MED",
+    "timestamp": "2026-12-08T12:46:50.183738-05:00",
+    "address": "2100 Block Paul Jones Way",
+    "extra": {
+      "incidentNumber": "68855",
+      "run_id": "68855",
+      "address": "2100 Block Paul Jones Way",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "L06,CRT1",
+      "units": "L06,CRT1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68855"
+    }
   }
 ]
