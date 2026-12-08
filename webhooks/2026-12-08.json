@@ -2748,5 +2748,27 @@
       "commandUnits": "241",
       "dedupeKey": "INCIDENT-68885"
     }
+  },
+  {
+    "runNumber": "68884",
+    "rawCode": "MED",
+    "timestamp": "2026-12-08T14:50:29.778586-05:00",
+    "address": "1400 Block Trent Boulevard",
+    "extra": {
+      "incidentNumber": "68884",
+      "run_id": "68884",
+      "address": "1400 Block Trent Boulevard",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E16,EC13",
+      "units": "E16,EC13",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68884"
+    }
   }
 ]
