@@ -4002,5 +4002,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68717"
     }
+  },
+  {
+    "runNumber": "68718",
+    "rawCode": "MED",
+    "timestamp": "2026-12-07T19:20:51.638009-05:00",
+    "address": "1700 Block Pleasant Ridge Drive",
+    "extra": {
+      "incidentNumber": "68718",
+      "run_id": "68718",
+      "address": "1700 Block Pleasant Ridge Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E21,EC11,201",
+      "units": "E21,EC11,201",
+      "unitCount": "3",
+      "primaryTopic": "MED",
+      "commandUnits": "201",
+      "dedupeKey": "INCIDENT-68718"
+    }
   }
 ]
