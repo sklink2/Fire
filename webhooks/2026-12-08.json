@@ -3078,5 +3078,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68900"
     }
+  },
+  {
+    "runNumber": "68899",
+    "rawCode": "MED",
+    "timestamp": "2026-12-08T15:50:36.753186-05:00",
+    "address": "100 Block N Mill Street",
+    "extra": {
+      "incidentNumber": "68899",
+      "run_id": "68899",
+      "address": "100 Block N Mill Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E01,EC10",
+      "units": "E01,EC10",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68899"
+    }
   }
 ]
