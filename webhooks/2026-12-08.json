@@ -3276,5 +3276,27 @@
       "commandUnits": "202",
       "dedupeKey": "INCIDENT-68908"
     }
+  },
+  {
+    "runNumber": "68911",
+    "rawCode": "MED",
+    "timestamp": "2026-12-08T16:30:44.028866-05:00",
+    "address": "3000 Block Fieldstone Way",
+    "extra": {
+      "incidentNumber": "68911",
+      "run_id": "68911",
+      "address": "3000 Block Fieldstone Way",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E20",
+      "units": "E20",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68911"
+    }
   }
 ]
