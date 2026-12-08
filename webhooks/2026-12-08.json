@@ -372,5 +372,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68777"
     }
+  },
+  {
+    "runNumber": "68778",
+    "rawCode": "FINV",
+    "timestamp": "2026-12-08T05:09:01.523900-05:00",
+    "address": "Madison Place & W High Street",
+    "extra": {
+      "incidentNumber": "68778",
+      "run_id": "68778",
+      "address": "Madison Place & W High Street",
+      "rawType": "FINV",
+      "typeCode": "FINV",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E06,L01",
+      "units": "E06,L01",
+      "unitCount": "2",
+      "primaryTopic": "FINV",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68778"
+    }
   }
 ]
