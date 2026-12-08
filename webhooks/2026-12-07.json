@@ -3958,5 +3958,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68715"
     }
+  },
+  {
+    "runNumber": "68716",
+    "rawCode": "FNGL",
+    "timestamp": "2026-12-07T19:07:31.067999-05:00",
+    "address": "419 Michigan Street",
+    "extra": {
+      "incidentNumber": "68716",
+      "run_id": "68716",
+      "address": "419 Michigan Street",
+      "rawType": "FNGL",
+      "typeCode": "FNGL",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E01,E10,L03,EC1,205",
+      "units": "E01,E10,L03,EC1,205",
+      "unitCount": "5",
+      "primaryTopic": "FNGL",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-68716"
+    }
   }
 ]
