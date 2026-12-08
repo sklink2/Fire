@@ -2682,5 +2682,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68882"
     }
+  },
+  {
+    "runNumber": "68882",
+    "rawCode": "FVAJ",
+    "timestamp": "2026-12-08T14:40:26.505924-05:00",
+    "address": "Nicholasville Road & Westwood Drive",
+    "extra": {
+      "incidentNumber": "68882",
+      "run_id": "68882",
+      "address": "Nicholasville Road & Westwood Drive",
+      "rawType": "FVAJ",
+      "typeCode": "FVAJ",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E06,L02,EC7,204,241,RS1",
+      "units": "E06,L02,EC7,204,241,RS1",
+      "unitCount": "6",
+      "primaryTopic": "FVAJ",
+      "commandUnits": "241,204",
+      "dedupeKey": "INCIDENT-68882"
+    }
   }
 ]
