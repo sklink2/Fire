@@ -1296,5 +1296,27 @@
       "commandUnits": "202",
       "dedupeKey": "INCIDENT-68820"
     }
+  },
+  {
+    "runNumber": "68819",
+    "rawCode": "MED",
+    "timestamp": "2026-12-08T09:53:05.365467-05:00",
+    "address": "2000 Block Pleasant Ridge Drive",
+    "extra": {
+      "incidentNumber": "68819",
+      "run_id": "68819",
+      "address": "2000 Block Pleasant Ridge Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E21,EC2",
+      "units": "E21,EC2",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68819"
+    }
   }
 ]
