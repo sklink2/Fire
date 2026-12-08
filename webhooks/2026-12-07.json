@@ -4618,5 +4618,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68746"
     }
+  },
+  {
+    "runNumber": "68745",
+    "rawCode": "FINV",
+    "timestamp": "2026-12-07T21:44:33.432790-05:00",
+    "address": "3156 Arrowhead Drive",
+    "extra": {
+      "incidentNumber": "68745",
+      "run_id": "68745",
+      "address": "3156 Arrowhead Drive",
+      "rawType": "FINV",
+      "typeCode": "FINV",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E20,L04",
+      "units": "E20,L04",
+      "unitCount": "2",
+      "primaryTopic": "FINV",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68745"
+    }
   }
 ]
