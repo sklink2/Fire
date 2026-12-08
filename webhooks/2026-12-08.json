@@ -2704,5 +2704,27 @@
       "commandUnits": "241,204",
       "dedupeKey": "INCIDENT-68882"
     }
+  },
+  {
+    "runNumber": "68883",
+    "rawCode": "MED",
+    "timestamp": "2026-12-08T14:47:08.399707-05:00",
+    "address": "2400 Block Mackinwood Drive",
+    "extra": {
+      "incidentNumber": "68883",
+      "run_id": "68883",
+      "address": "2400 Block Mackinwood Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC10",
+      "units": "EC10",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68883"
+    }
   }
 ]
