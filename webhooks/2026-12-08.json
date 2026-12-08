@@ -3232,5 +3232,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68906"
     }
+  },
+  {
+    "runNumber": "68909",
+    "rawCode": "FELF",
+    "timestamp": "2026-12-08T16:24:02.136321-05:00",
+    "address": "770 Rose Street",
+    "extra": {
+      "incidentNumber": "68909",
+      "run_id": "68909",
+      "address": "770 Rose Street",
+      "rawType": "FELF",
+      "typeCode": "FELF",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E05,E12,L02,205",
+      "units": "E05,E12,L02,205",
+      "unitCount": "4",
+      "primaryTopic": "FELF",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-68909"
+    }
   }
 ]
