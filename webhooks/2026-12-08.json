@@ -3166,5 +3166,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68903"
     }
+  },
+  {
+    "runNumber": "68905",
+    "rawCode": "MED",
+    "timestamp": "2026-12-08T16:10:41.970533-05:00",
+    "address": "500 Block W Second Street",
+    "extra": {
+      "incidentNumber": "68905",
+      "run_id": "68905",
+      "address": "500 Block W Second Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E01,EC21",
+      "units": "E01,EC21",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68905"
+    }
   }
 ]
