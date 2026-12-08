@@ -3606,5 +3606,27 @@
       "commandUnits": "203",
       "dedupeKey": "INCIDENT-68923"
     }
+  },
+  {
+    "runNumber": "68924",
+    "rawCode": "MED",
+    "timestamp": "2026-12-08T17:34:13.372736-05:00",
+    "address": "700 Block Lynn Road",
+    "extra": {
+      "incidentNumber": "68924",
+      "run_id": "68924",
+      "address": "700 Block Lynn Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E11,EC12",
+      "units": "E11,EC12",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68924"
+    }
   }
 ]
