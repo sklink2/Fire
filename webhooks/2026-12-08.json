@@ -2286,5 +2286,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68864"
     }
+  },
+  {
+    "runNumber": "68865",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-08T13:10:13.819863-05:00",
+    "address": "690 Mason Headley Road",
+    "extra": {
+      "incidentNumber": "68865",
+      "run_id": "68865",
+      "address": "690 Mason Headley Road",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E06,E12,E20,L04,204",
+      "units": "E06,E12,E20,L04,204",
+      "unitCount": "5",
+      "primaryTopic": "FPRT",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-68865"
+    }
   }
 ]
