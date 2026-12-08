@@ -482,5 +482,27 @@
       "commandUnits": "201",
       "dedupeKey": "INCIDENT-68781"
     }
+  },
+  {
+    "runNumber": "68783",
+    "rawCode": "MED",
+    "timestamp": "2026-12-08T05:55:48.577232-05:00",
+    "address": "700 Block Newtown Court",
+    "extra": {
+      "incidentNumber": "68783",
+      "run_id": "68783",
+      "address": "700 Block Newtown Court",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E10,EC3",
+      "units": "E10,EC3",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68783"
+    }
   }
 ]
