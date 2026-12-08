@@ -3144,5 +3144,27 @@
       "commandUnits": "220,204",
       "dedupeKey": "INCIDENT-68904"
     }
+  },
+  {
+    "runNumber": "68903",
+    "rawCode": "MED",
+    "timestamp": "2026-12-08T16:04:00.942351-05:00",
+    "address": "300 Block Furlong View Court",
+    "extra": {
+      "incidentNumber": "68903",
+      "run_id": "68903",
+      "address": "300 Block Furlong View Court",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "RS1",
+      "units": "RS1",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68903"
+    }
   }
 ]
