@@ -1956,5 +1956,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68848"
     }
+  },
+  {
+    "runNumber": "68852",
+    "rawCode": "MED",
+    "timestamp": "2026-12-08T12:30:05.516081-05:00",
+    "address": "4600 Block Hickory Creek Drive",
+    "extra": {
+      "incidentNumber": "68852",
+      "run_id": "68852",
+      "address": "4600 Block Hickory Creek Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC2",
+      "units": "EC2",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68852"
+    }
   }
 ]
