@@ -3298,5 +3298,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68911"
     }
+  },
+  {
+    "runNumber": "68910",
+    "rawCode": "FASS",
+    "timestamp": "2026-12-08T16:30:44.371336-05:00",
+    "address": "435 W Fourth Street",
+    "extra": {
+      "incidentNumber": "68910",
+      "run_id": "68910",
+      "address": "435 W Fourth Street",
+      "rawType": "FASS",
+      "typeCode": "FASS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E02,220",
+      "units": "E02,220",
+      "unitCount": "2",
+      "primaryTopic": "FASS",
+      "commandUnits": "220",
+      "dedupeKey": "INCIDENT-68910"
+    }
   }
 ]
