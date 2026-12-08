@@ -460,5 +460,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68782"
     }
+  },
+  {
+    "runNumber": "68781",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-08T05:42:28.000798-05:00",
+    "address": "2251 Elkhorn Road",
+    "extra": {
+      "incidentNumber": "68781",
+      "run_id": "68781",
+      "address": "2251 Elkhorn Road",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E02,E08,E17,L05,201",
+      "units": "E02,E08,E17,L05,201",
+      "unitCount": "5",
+      "primaryTopic": "FPRT",
+      "commandUnits": "201",
+      "dedupeKey": "INCIDENT-68781"
+    }
   }
 ]
