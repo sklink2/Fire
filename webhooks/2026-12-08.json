@@ -768,5 +768,27 @@
       "commandUnits": "241",
       "dedupeKey": "INCIDENT-68796"
     }
+  },
+  {
+    "runNumber": "68795",
+    "rawCode": "MED",
+    "timestamp": "2026-12-08T07:29:23.642539-05:00",
+    "address": "1700 Block Sharkey Way",
+    "extra": {
+      "incidentNumber": "68795",
+      "run_id": "68795",
+      "address": "1700 Block Sharkey Way",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E13,EC5,CRT1",
+      "units": "E13,EC5,CRT1",
+      "unitCount": "3",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68795"
+    }
   }
 ]
