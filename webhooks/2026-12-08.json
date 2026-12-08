@@ -3650,5 +3650,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68925"
     }
+  },
+  {
+    "runNumber": "68927",
+    "rawCode": "FSTR",
+    "timestamp": "2026-12-08T17:40:55.229675-05:00",
+    "address": "Harrods Pointe Trce & Agape Drive",
+    "extra": {
+      "incidentNumber": "68927",
+      "run_id": "68927",
+      "address": "Harrods Pointe Trce & Agape Drive",
+      "rawType": "FSTR",
+      "typeCode": "FSTR",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E07,E09,E14,E15,L04,L07,EC11,202,204,205,241",
+      "units": "E07,E09,E14,E15,L04,L07,EC11,202,204,205,241",
+      "unitCount": "11",
+      "primaryTopic": "FSTR",
+      "commandUnits": "241,202,204,205",
+      "dedupeKey": "INCIDENT-68927"
+    }
   }
 ]
