@@ -1626,5 +1626,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68834"
     }
+  },
+  {
+    "runNumber": "68835",
+    "rawCode": "MED",
+    "timestamp": "2026-12-08T10:59:52.845077-05:00",
+    "address": "300 Block Shadow Glen Court",
+    "extra": {
+      "incidentNumber": "68835",
+      "run_id": "68835",
+      "address": "300 Block Shadow Glen Court",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E09,EC2",
+      "units": "E09,EC2",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68835"
+    }
   }
 ]
