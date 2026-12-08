@@ -3430,5 +3430,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68914"
     }
+  },
+  {
+    "runNumber": "68916",
+    "rawCode": "MED",
+    "timestamp": "2026-12-08T17:14:10.614118-05:00",
+    "address": "400 Block Redding Road",
+    "extra": {
+      "incidentNumber": "68916",
+      "run_id": "68916",
+      "address": "400 Block Redding Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC2",
+      "units": "EC2",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68916"
+    }
   }
 ]
