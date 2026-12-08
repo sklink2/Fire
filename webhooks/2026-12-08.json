@@ -3122,5 +3122,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68902"
     }
+  },
+  {
+    "runNumber": "68904",
+    "rawCode": "FNGL",
+    "timestamp": "2026-12-08T16:04:00.603572-05:00",
+    "address": "245 Rand Avenue",
+    "extra": {
+      "incidentNumber": "68904",
+      "run_id": "68904",
+      "address": "245 Rand Avenue",
+      "rawType": "FNGL",
+      "typeCode": "FNGL",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E02,E06,L01,204,220",
+      "units": "E02,E06,L01,204,220",
+      "unitCount": "5",
+      "primaryTopic": "FNGL",
+      "commandUnits": "220,204",
+      "dedupeKey": "INCIDENT-68904"
+    }
   }
 ]
