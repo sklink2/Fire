@@ -3584,5 +3584,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68921"
     }
+  },
+  {
+    "runNumber": "68923",
+    "rawCode": "FELS",
+    "timestamp": "2026-12-08T17:30:51.235085-05:00",
+    "address": "159 Old Georgetown Street",
+    "extra": {
+      "incidentNumber": "68923",
+      "run_id": "68923",
+      "address": "159 Old Georgetown Street",
+      "rawType": "FELS",
+      "typeCode": "FELS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E13,L01,203",
+      "units": "E13,L01,203",
+      "unitCount": "3",
+      "primaryTopic": "FELS",
+      "commandUnits": "203",
+      "dedupeKey": "INCIDENT-68923"
+    }
   }
 ]
