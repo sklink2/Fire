@@ -1758,5 +1758,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68838"
     }
+  },
+  {
+    "runNumber": "68841",
+    "rawCode": "MED",
+    "timestamp": "2026-12-08T11:19:54.721985-05:00",
+    "address": "3000 Block Atkinson Avenue",
+    "extra": {
+      "incidentNumber": "68841",
+      "run_id": "68841",
+      "address": "3000 Block Atkinson Avenue",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "L06,EC2",
+      "units": "L06,EC2",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68841"
+    }
   }
 ]
