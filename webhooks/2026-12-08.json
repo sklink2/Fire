@@ -2660,5 +2660,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68881"
     }
+  },
+  {
+    "runNumber": "68882",
+    "rawCode": "FVEA",
+    "timestamp": "2026-12-08T14:37:05.422898-05:00",
+    "address": "Nicholasville Road & Westwood Drive",
+    "extra": {
+      "incidentNumber": "68882",
+      "run_id": "68882",
+      "address": "Nicholasville Road & Westwood Drive",
+      "rawType": "FVEA",
+      "typeCode": "FVEA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E06,EC7",
+      "units": "E06,EC7",
+      "unitCount": "2",
+      "primaryTopic": "FVEA",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68882"
+    }
   }
 ]
