@@ -966,5 +966,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68804"
     }
+  },
+  {
+    "runNumber": "68806",
+    "rawCode": "MED",
+    "timestamp": "2026-12-08T08:32:52.665807-05:00",
+    "address": "700 Block National Avenue",
+    "extra": {
+      "incidentNumber": "68806",
+      "run_id": "68806",
+      "address": "700 Block National Avenue",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC1",
+      "units": "EC1",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68806"
+    }
   }
 ]
