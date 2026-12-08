@@ -3386,5 +3386,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68913"
     }
+  },
+  {
+    "runNumber": "68915",
+    "rawCode": "FSIA",
+    "timestamp": "2026-12-08T17:10:50.740567-05:00",
+    "address": "3176 Maria Drive",
+    "extra": {
+      "incidentNumber": "68915",
+      "run_id": "68915",
+      "address": "3176 Maria Drive",
+      "rawType": "FSIA",
+      "typeCode": "FSIA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E17,E23,201",
+      "units": "E17,E23,201",
+      "unitCount": "3",
+      "primaryTopic": "FSIA",
+      "commandUnits": "201",
+      "dedupeKey": "INCIDENT-68915"
+    }
   }
 ]
