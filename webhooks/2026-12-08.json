@@ -944,5 +944,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68803"
     }
+  },
+  {
+    "runNumber": "68804",
+    "rawCode": "FASS",
+    "timestamp": "2026-12-08T08:22:49.262660-05:00",
+    "address": "3105 Spurr Road",
+    "extra": {
+      "incidentNumber": "68804",
+      "run_id": "68804",
+      "address": "3105 Spurr Road",
+      "rawType": "FASS",
+      "typeCode": "FASS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC20,EC22",
+      "units": "EC20,EC22",
+      "unitCount": "2",
+      "primaryTopic": "FASS",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68804"
+    }
   }
 ]
