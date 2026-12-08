@@ -2506,5 +2506,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68874"
     }
+  },
+  {
+    "runNumber": "68875",
+    "rawCode": "FINV",
+    "timestamp": "2026-12-08T13:43:38.680139-05:00",
+    "address": "3688 Park Pointe Drive",
+    "extra": {
+      "incidentNumber": "68875",
+      "run_id": "68875",
+      "address": "3688 Park Pointe Drive",
+      "rawType": "FINV",
+      "typeCode": "FINV",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "L06",
+      "units": "L06",
+      "unitCount": "1",
+      "primaryTopic": "FINV",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68875"
+    }
   }
 ]
