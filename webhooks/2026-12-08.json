@@ -3034,5 +3034,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68897"
     }
+  },
+  {
+    "runNumber": "68898",
+    "rawCode": "FVAJ",
+    "timestamp": "2026-12-08T15:47:16.186508-05:00",
+    "address": "Sandersville Road & Greendale Road",
+    "extra": {
+      "incidentNumber": "68898",
+      "run_id": "68898",
+      "address": "Sandersville Road & Greendale Road",
+      "rawType": "FVAJ",
+      "typeCode": "FVAJ",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E04,L01,EC8,205,241,RS1",
+      "units": "E04,L01,EC8,205,241,RS1",
+      "unitCount": "6",
+      "primaryTopic": "FVAJ",
+      "commandUnits": "241,205",
+      "dedupeKey": "INCIDENT-68898"
+    }
   }
 ]
