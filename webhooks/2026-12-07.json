@@ -4288,5 +4288,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68729"
     }
+  },
+  {
+    "runNumber": "68732",
+    "rawCode": "MED",
+    "timestamp": "2026-12-07T20:21:01.336952-05:00",
+    "address": "300 Block N Broadway",
+    "extra": {
+      "incidentNumber": "68732",
+      "run_id": "68732",
+      "address": "300 Block N Broadway",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E04,EC2",
+      "units": "E04,EC2",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68732"
+    }
   }
 ]
