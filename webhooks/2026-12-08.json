@@ -4398,5 +4398,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68957"
     }
+  },
+  {
+    "runNumber": "68959",
+    "rawCode": "FVLA",
+    "timestamp": "2026-12-08T20:21:18.368974-05:00",
+    "address": "75 Nb / 101.4 Mm",
+    "extra": {
+      "incidentNumber": "68959",
+      "run_id": "68959",
+      "address": "75 Nb / 101.4 Mm",
+      "rawType": "FVLA",
+      "typeCode": "FVLA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E18,E21,L06,T1,202",
+      "units": "E18,E21,L06,T1,202",
+      "unitCount": "5",
+      "primaryTopic": "FVLA",
+      "commandUnits": "202",
+      "dedupeKey": "INCIDENT-68959"
+    }
   }
 ]
