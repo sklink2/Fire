@@ -372,5 +372,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69005"
     }
+  },
+  {
+    "runNumber": "69007",
+    "rawCode": "FVEA",
+    "timestamp": "2026-12-09T03:42:26.108215-05:00",
+    "address": "633 Mt Tabor Road",
+    "extra": {
+      "incidentNumber": "69007",
+      "run_id": "69007",
+      "address": "633 Mt Tabor Road",
+      "rawType": "FVEA",
+      "typeCode": "FVEA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E16,EC13,241",
+      "units": "E16,EC13,241",
+      "unitCount": "3",
+      "primaryTopic": "FVEA",
+      "commandUnits": "241",
+      "dedupeKey": "INCIDENT-69007"
+    }
   }
 ]
