@@ -3364,5 +3364,27 @@
       "commandUnits": "241",
       "dedupeKey": "INCIDENT-69135"
     }
+  },
+  {
+    "runNumber": "69136",
+    "rawCode": "FMEA",
+    "timestamp": "2026-12-09T17:11:17.374678-05:00",
+    "address": "2101 Cornerstone Drive",
+    "extra": {
+      "incidentNumber": "69136",
+      "run_id": "69136",
+      "address": "2101 Cornerstone Drive",
+      "rawType": "FMEA",
+      "typeCode": "FMEA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E02",
+      "units": "E02",
+      "unitCount": "1",
+      "primaryTopic": "FMEA",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69136"
+    }
   }
 ]
