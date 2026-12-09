@@ -746,5 +746,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69021"
     }
+  },
+  {
+    "runNumber": "69023",
+    "rawCode": "MED",
+    "timestamp": "2026-12-09T06:36:14.688668-05:00",
+    "address": "200 Block Fontaine Circle",
+    "extra": {
+      "incidentNumber": "69023",
+      "run_id": "69023",
+      "address": "200 Block Fontaine Circle",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC2",
+      "units": "EC2",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69023"
+    }
   }
 ]
