@@ -3606,5 +3606,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69146"
     }
+  },
+  {
+    "runNumber": "69147",
+    "rawCode": "FELS",
+    "timestamp": "2026-12-09T17:44:43.265876-05:00",
+    "address": "3051 Rio Dosa Drive",
+    "extra": {
+      "incidentNumber": "69147",
+      "run_id": "69147",
+      "address": "3051 Rio Dosa Drive",
+      "rawType": "FELS",
+      "typeCode": "FELS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E09,L06,201",
+      "units": "E09,L06,201",
+      "unitCount": "3",
+      "primaryTopic": "FELS",
+      "commandUnits": "201",
+      "dedupeKey": "INCIDENT-69147"
+    }
   }
 ]
