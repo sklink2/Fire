@@ -504,5 +504,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69011"
     }
+  },
+  {
+    "runNumber": "69013",
+    "rawCode": "MED",
+    "timestamp": "2026-12-09T05:29:25.437817-05:00",
+    "address": "200 Block Lakeshore Drive",
+    "extra": {
+      "incidentNumber": "69013",
+      "run_id": "69013",
+      "address": "200 Block Lakeshore Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E05,EC2",
+      "units": "E05,EC2",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69013"
+    }
   }
 ]
