@@ -482,5 +482,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69010"
     }
+  },
+  {
+    "runNumber": "69011",
+    "rawCode": "MED",
+    "timestamp": "2026-12-09T05:22:43.137557-05:00",
+    "address": "1000 Block Industry Road",
+    "extra": {
+      "incidentNumber": "69011",
+      "run_id": "69011",
+      "address": "1000 Block Industry Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC8",
+      "units": "EC8",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69011"
+    }
   }
 ]
