@@ -3342,5 +3342,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69134"
     }
+  },
+  {
+    "runNumber": "69135",
+    "rawCode": "MED",
+    "timestamp": "2026-12-09T17:01:15.560105-05:00",
+    "address": "3000 Block Our Tibbs Trail",
+    "extra": {
+      "incidentNumber": "69135",
+      "run_id": "69135",
+      "address": "3000 Block Our Tibbs Trail",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E24,EC10,241",
+      "units": "E24,EC10,241",
+      "unitCount": "3",
+      "primaryTopic": "MED",
+      "commandUnits": "241",
+      "dedupeKey": "INCIDENT-69135"
+    }
   }
 ]
