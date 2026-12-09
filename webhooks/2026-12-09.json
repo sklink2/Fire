@@ -86,5 +86,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68992"
     }
+  },
+  {
+    "runNumber": "68993",
+    "rawCode": "MED",
+    "timestamp": "2026-12-09T01:22:03.940248-05:00",
+    "address": "4600 Block Walnut Creek Drive",
+    "extra": {
+      "incidentNumber": "68993",
+      "run_id": "68993",
+      "address": "4600 Block Walnut Creek Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC2",
+      "units": "EC2",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68993"
+    }
   }
 ]
