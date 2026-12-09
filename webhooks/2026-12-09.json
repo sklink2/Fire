@@ -2616,5 +2616,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69103"
     }
+  },
+  {
+    "runNumber": "69104",
+    "rawCode": "MED",
+    "timestamp": "2026-12-09T15:04:15.294143-05:00",
+    "address": "3700 Block Sunflower Street",
+    "extra": {
+      "incidentNumber": "69104",
+      "run_id": "69104",
+      "address": "3700 Block Sunflower Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC11",
+      "units": "EC11",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69104"
+    }
   }
 ]
