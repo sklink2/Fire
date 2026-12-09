@@ -1956,5 +1956,27 @@
       "commandUnits": "203",
       "dedupeKey": "INCIDENT-69075"
     }
+  },
+  {
+    "runNumber": "69076",
+    "rawCode": "FSIA",
+    "timestamp": "2026-12-09T12:20:30.406759-05:00",
+    "address": "474 Moss Drive",
+    "extra": {
+      "incidentNumber": "69076",
+      "run_id": "69076",
+      "address": "474 Moss Drive",
+      "rawType": "FSIA",
+      "typeCode": "FSIA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E01,E08,201",
+      "units": "E01,E08,201",
+      "unitCount": "3",
+      "primaryTopic": "FSIA",
+      "commandUnits": "201",
+      "dedupeKey": "INCIDENT-69076"
+    }
   }
 ]
