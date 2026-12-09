@@ -2484,5 +2484,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69096"
     }
+  },
+  {
+    "runNumber": "69098",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-09T14:14:08.705436-05:00",
+    "address": "2250 Leestown Road",
+    "extra": {
+      "incidentNumber": "69098",
+      "run_id": "69098",
+      "address": "2250 Leestown Road",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E10,E13,L03,203",
+      "units": "E10,E13,L03,203",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "203",
+      "dedupeKey": "INCIDENT-69098"
+    }
   }
 ]
