@@ -2330,5 +2330,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69090"
     }
+  },
+  {
+    "runNumber": "69091",
+    "rawCode": "FNGL",
+    "timestamp": "2026-12-09T13:44:04.831556-05:00",
+    "address": "901 Walnut Hill Road",
+    "extra": {
+      "incidentNumber": "69091",
+      "run_id": "69091",
+      "address": "901 Walnut Hill Road",
+      "rawType": "FNGL",
+      "typeCode": "FNGL",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E06,E21,L05,EC11,202,220",
+      "units": "E06,E21,L05,EC11,202,220",
+      "unitCount": "6",
+      "primaryTopic": "FNGL",
+      "commandUnits": "220,202",
+      "dedupeKey": "INCIDENT-69091"
+    }
   }
 ]
