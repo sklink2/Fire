@@ -2242,5 +2242,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69087"
     }
+  },
+  {
+    "runNumber": "69086",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-09T13:03:58.051391-05:00",
+    "address": "2153 Shaker Run Road",
+    "extra": {
+      "incidentNumber": "69086",
+      "run_id": "69086",
+      "address": "2153 Shaker Run Road",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E17,E21,L05,201",
+      "units": "E17,E21,L05,201",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "201",
+      "dedupeKey": "INCIDENT-69086"
+    }
   }
 ]
