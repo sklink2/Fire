@@ -4948,5 +4948,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-68982"
     }
+  },
+  {
+    "runNumber": "68983",
+    "rawCode": "MED",
+    "timestamp": "2026-12-08T22:58:22.403144-05:00",
+    "address": "300 Block Bainbridge Drive",
+    "extra": {
+      "incidentNumber": "68983",
+      "run_id": "68983",
+      "address": "300 Block Bainbridge Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC2",
+      "units": "EC2",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68983"
+    }
   }
 ]
