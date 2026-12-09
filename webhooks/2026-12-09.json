@@ -416,5 +416,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69006"
     }
+  },
+  {
+    "runNumber": "69008",
+    "rawCode": "MED",
+    "timestamp": "2026-12-09T04:15:52.615019-05:00",
+    "address": "500 Block Elm Tree Lane",
+    "extra": {
+      "incidentNumber": "69008",
+      "run_id": "69008",
+      "address": "500 Block Elm Tree Lane",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC1",
+      "units": "EC1",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69008"
+    }
   }
 ]
