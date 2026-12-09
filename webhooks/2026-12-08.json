@@ -4420,5 +4420,27 @@
       "commandUnits": "202",
       "dedupeKey": "INCIDENT-68959"
     }
+  },
+  {
+    "runNumber": "68958",
+    "rawCode": "FNGL",
+    "timestamp": "2026-12-08T20:21:18.838568-05:00",
+    "address": "322 Santa Anita Court",
+    "extra": {
+      "incidentNumber": "68958",
+      "run_id": "68958",
+      "address": "322 Santa Anita Court",
+      "rawType": "FNGL",
+      "typeCode": "FNGL",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E02,E08,L05,EC3,201,220",
+      "units": "E02,E08,L05,EC3,201,220",
+      "unitCount": "6",
+      "primaryTopic": "FNGL",
+      "commandUnits": "220,201",
+      "dedupeKey": "INCIDENT-68958"
+    }
   }
 ]
