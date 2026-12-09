@@ -284,5 +284,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69002"
     }
+  },
+  {
+    "runNumber": "69001",
+    "rawCode": "FLIFT",
+    "timestamp": "2026-12-09T02:02:10.844944-05:00",
+    "address": "1640 Brentmoor Drive",
+    "extra": {
+      "incidentNumber": "69001",
+      "run_id": "69001",
+      "address": "1640 Brentmoor Drive",
+      "rawType": "FLIFT",
+      "typeCode": "FLIFT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E16,E22",
+      "units": "E16,E22",
+      "unitCount": "2",
+      "primaryTopic": "FLIFT",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69001"
+    }
   }
 ]
