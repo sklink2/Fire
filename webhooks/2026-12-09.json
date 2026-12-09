@@ -306,5 +306,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69001"
     }
+  },
+  {
+    "runNumber": "69003",
+    "rawCode": "MED",
+    "timestamp": "2026-12-09T02:12:13.095711-05:00",
+    "address": "3400 Block Lansdowne Drive",
+    "extra": {
+      "incidentNumber": "69003",
+      "run_id": "69003",
+      "address": "3400 Block Lansdowne Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC9",
+      "units": "EC9",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69003"
+    }
   }
 ]
