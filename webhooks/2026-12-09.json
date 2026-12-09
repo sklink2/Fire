@@ -1934,5 +1934,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69074"
     }
+  },
+  {
+    "runNumber": "69075",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-09T12:13:48.059564-05:00",
+    "address": "3105 Spurr Road",
+    "extra": {
+      "incidentNumber": "69075",
+      "run_id": "69075",
+      "address": "3105 Spurr Road",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E10,E24,L03,203",
+      "units": "E10,E24,L03,203",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "203",
+      "dedupeKey": "INCIDENT-69075"
+    }
   }
 ]
