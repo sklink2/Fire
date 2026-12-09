@@ -1582,5 +1582,27 @@
       "commandUnits": "201",
       "dedupeKey": "INCIDENT-69057"
     }
+  },
+  {
+    "runNumber": "69056",
+    "rawCode": "MED",
+    "timestamp": "2026-12-09T10:06:49.190511-05:00",
+    "address": "2200 Block Elkhorn Road",
+    "extra": {
+      "incidentNumber": "69056",
+      "run_id": "69056",
+      "address": "2200 Block Elkhorn Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "L05,EC12",
+      "units": "L05,EC12",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69056"
+    }
   }
 ]
