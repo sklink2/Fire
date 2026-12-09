@@ -1978,5 +1978,27 @@
       "commandUnits": "201",
       "dedupeKey": "INCIDENT-69076"
     }
+  },
+  {
+    "runNumber": "69077",
+    "rawCode": "MED",
+    "timestamp": "2026-12-09T12:33:51.568343-05:00",
+    "address": "3800 Block Forsythe Drive",
+    "extra": {
+      "incidentNumber": "69077",
+      "run_id": "69077",
+      "address": "3800 Block Forsythe Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC12",
+      "units": "EC12",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69077"
+    }
   }
 ]
