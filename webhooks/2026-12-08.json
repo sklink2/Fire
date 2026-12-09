@@ -4860,5 +4860,27 @@
       "commandUnits": "202",
       "dedupeKey": "INCIDENT-68978"
     }
+  },
+  {
+    "runNumber": "68979",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-08T22:31:39.268144-05:00",
+    "address": "2601 Richmond Road",
+    "extra": {
+      "incidentNumber": "68979",
+      "run_id": "68979",
+      "address": "2601 Richmond Road",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E09,E21,L06,201",
+      "units": "E09,E21,L06,201",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "201",
+      "dedupeKey": "INCIDENT-68979"
+    }
   }
 ]
