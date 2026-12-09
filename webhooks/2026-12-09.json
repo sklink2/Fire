@@ -2968,5 +2968,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69119"
     }
+  },
+  {
+    "runNumber": "69120",
+    "rawCode": "MED",
+    "timestamp": "2026-12-09T16:07:46.603129-05:00",
+    "address": "2300 Block Mulundy Way",
+    "extra": {
+      "incidentNumber": "69120",
+      "run_id": "69120",
+      "address": "2300 Block Mulundy Way",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E10,EC12",
+      "units": "E10,EC12",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69120"
+    }
   }
 ]
