@@ -680,5 +680,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69018"
     }
+  },
+  {
+    "runNumber": "69020",
+    "rawCode": "MED",
+    "timestamp": "2026-12-09T06:26:12.028396-05:00",
+    "address": "0 Block Street Joseph Drive",
+    "extra": {
+      "incidentNumber": "69020",
+      "run_id": "69020",
+      "address": "0 Block Street Joseph Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC12",
+      "units": "EC12",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69020"
+    }
   }
 ]
