@@ -900,5 +900,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69029"
     }
+  },
+  {
+    "runNumber": "69030",
+    "rawCode": "MED",
+    "timestamp": "2026-12-09T07:39:44.418940-05:00",
+    "address": "200 Block W New Circle Road",
+    "extra": {
+      "incidentNumber": "69030",
+      "run_id": "69030",
+      "address": "200 Block W New Circle Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E08,EC3",
+      "units": "E08,EC3",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69030"
+    }
   }
 ]
