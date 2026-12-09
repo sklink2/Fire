@@ -3716,5 +3716,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69150"
     }
+  },
+  {
+    "runNumber": "69152",
+    "rawCode": "FVEA",
+    "timestamp": "2026-12-09T18:01:26.609118-05:00",
+    "address": "3550 Pimlico Parkway",
+    "extra": {
+      "incidentNumber": "69152",
+      "run_id": "69152",
+      "address": "3550 Pimlico Parkway",
+      "rawType": "FVEA",
+      "typeCode": "FVEA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E16,EC2,241",
+      "units": "E16,EC2,241",
+      "unitCount": "3",
+      "primaryTopic": "FVEA",
+      "commandUnits": "241",
+      "dedupeKey": "INCIDENT-69152"
+    }
   }
 ]
