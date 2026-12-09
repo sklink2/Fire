@@ -1736,5 +1736,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69065"
     }
+  },
+  {
+    "runNumber": "69066",
+    "rawCode": "FINV",
+    "timestamp": "2026-12-09T10:56:54.154759-05:00",
+    "address": "3390 Mantilla Drive",
+    "extra": {
+      "incidentNumber": "69066",
+      "run_id": "69066",
+      "address": "3390 Mantilla Drive",
+      "rawType": "FINV",
+      "typeCode": "FINV",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E20",
+      "units": "E20",
+      "unitCount": "1",
+      "primaryTopic": "FINV",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69066"
+    }
   }
 ]
