@@ -966,5 +966,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69032"
     }
+  },
+  {
+    "runNumber": "69033",
+    "rawCode": "MED",
+    "timestamp": "2026-12-09T08:03:07.483962-05:00",
+    "address": "100 Block Malabu Drive",
+    "extra": {
+      "incidentNumber": "69033",
+      "run_id": "69033",
+      "address": "100 Block Malabu Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E15,EC9",
+      "units": "E15,EC9",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69033"
+    }
   }
 ]
