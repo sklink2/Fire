@@ -4882,5 +4882,27 @@
       "commandUnits": "201",
       "dedupeKey": "INCIDENT-68979"
     }
+  },
+  {
+    "runNumber": "68981",
+    "rawCode": "MED",
+    "timestamp": "2026-12-08T22:38:21.434765-05:00",
+    "address": "1800 Block Cattle Path",
+    "extra": {
+      "incidentNumber": "68981",
+      "run_id": "68981",
+      "address": "1800 Block Cattle Path",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E17,EC11",
+      "units": "E17,EC11",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-68981"
+    }
   }
 ]
