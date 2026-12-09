@@ -3144,5 +3144,27 @@
       "commandUnits": "201",
       "dedupeKey": "INCIDENT-69128"
     }
+  },
+  {
+    "runNumber": "69127",
+    "rawCode": "MED",
+    "timestamp": "2026-12-09T16:27:51.490358-05:00",
+    "address": "400 Block Southland Drive",
+    "extra": {
+      "incidentNumber": "69127",
+      "run_id": "69127",
+      "address": "400 Block Southland Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC5",
+      "units": "EC5",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69127"
+    }
   }
 ]
