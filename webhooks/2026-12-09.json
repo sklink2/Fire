@@ -4530,5 +4530,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69185"
     }
+  },
+  {
+    "runNumber": "69187",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-09T23:52:19.880756-05:00",
+    "address": "307 Boysenberry Street",
+    "extra": {
+      "incidentNumber": "69187",
+      "run_id": "69187",
+      "address": "307 Boysenberry Street",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E10,E13,L03,203",
+      "units": "E10,E13,L03,203",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "203",
+      "dedupeKey": "INCIDENT-69187"
+    }
   }
 ]
