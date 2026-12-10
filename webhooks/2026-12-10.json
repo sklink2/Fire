@@ -3848,5 +3848,27 @@
       "commandUnits": "205",
       "dedupeKey": "INCIDENT-69361"
     }
+  },
+  {
+    "runNumber": "69362",
+    "rawCode": "FLIFT",
+    "timestamp": "2026-12-10T18:55:17.388550-05:00",
+    "address": "1555 Eastland Parkway",
+    "extra": {
+      "incidentNumber": "69362",
+      "run_id": "69362",
+      "address": "1555 Eastland Parkway",
+      "rawType": "FLIFT",
+      "typeCode": "FLIFT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E02,EC8",
+      "units": "E02,EC8",
+      "unitCount": "2",
+      "primaryTopic": "FLIFT",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69362"
+    }
   }
 ]
