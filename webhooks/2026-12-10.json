@@ -42,5 +42,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69190"
     }
+  },
+  {
+    "runNumber": "69189",
+    "rawCode": "FMIS",
+    "timestamp": "2026-12-10T00:12:22.814399-05:00",
+    "address": "957 Lily Drive",
+    "extra": {
+      "incidentNumber": "69189",
+      "run_id": "69189",
+      "address": "957 Lily Drive",
+      "rawType": "FMIS",
+      "typeCode": "FMIS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E20,204",
+      "units": "E20,204",
+      "unitCount": "2",
+      "primaryTopic": "FMIS",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-69189"
+    }
   }
 ]
