@@ -394,5 +394,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69204"
     }
+  },
+  {
+    "runNumber": "69205",
+    "rawCode": "MED",
+    "timestamp": "2026-12-10T03:36:12.373154-05:00",
+    "address": "400 Block W Sixth Street",
+    "extra": {
+      "incidentNumber": "69205",
+      "run_id": "69205",
+      "address": "400 Block W Sixth Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E04,EC1",
+      "units": "E04,EC1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69205"
+    }
   }
 ]
