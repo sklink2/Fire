@@ -4090,5 +4090,27 @@
       "commandUnits": "204",
       "dedupeKey": "INCIDENT-69167"
     }
+  },
+  {
+    "runNumber": "69168",
+    "rawCode": "MED",
+    "timestamp": "2026-12-09T20:01:43.602370-05:00",
+    "address": "500 Block Rogers Road",
+    "extra": {
+      "incidentNumber": "69168",
+      "run_id": "69168",
+      "address": "500 Block Rogers Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E08,EC3",
+      "units": "E08,EC3",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69168"
+    }
   }
 ]
