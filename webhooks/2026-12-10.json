@@ -1824,5 +1824,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69268"
     }
+  },
+  {
+    "runNumber": "69269",
+    "rawCode": "FNGL",
+    "timestamp": "2026-12-10T11:24:05.779296-05:00",
+    "address": "410 Rose Lane",
+    "extra": {
+      "incidentNumber": "69269",
+      "run_id": "69269",
+      "address": "410 Rose Lane",
+      "rawType": "FNGL",
+      "typeCode": "FNGL",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E05,E06,L02,EC7,204,220",
+      "units": "E05,E06,L02,EC7,204,220",
+      "unitCount": "6",
+      "primaryTopic": "FNGL",
+      "commandUnits": "220,204",
+      "dedupeKey": "INCIDENT-69269"
+    }
   }
 ]
