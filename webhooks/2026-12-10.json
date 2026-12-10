@@ -834,5 +834,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69223"
     }
+  },
+  {
+    "runNumber": "69225",
+    "rawCode": "FCAR",
+    "timestamp": "2026-12-10T07:40:13.179815-05:00",
+    "address": "140 Ransom Avenue",
+    "extra": {
+      "incidentNumber": "69225",
+      "run_id": "69225",
+      "address": "140 Ransom Avenue",
+      "rawType": "FCAR",
+      "typeCode": "FCAR",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "L02",
+      "units": "L02",
+      "unitCount": "1",
+      "primaryTopic": "FCAR",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69225"
+    }
   }
 ]
