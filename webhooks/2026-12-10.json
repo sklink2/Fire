@@ -482,5 +482,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69207"
     }
+  },
+  {
+    "runNumber": "69209",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-10T04:46:24.007157-05:00",
+    "address": "1987 N Broadway",
+    "extra": {
+      "incidentNumber": "69209",
+      "run_id": "69209",
+      "address": "1987 N Broadway",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E08,E10,L03,201",
+      "units": "E08,E10,L03,201",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "201",
+      "dedupeKey": "INCIDENT-69209"
+    }
   }
 ]
