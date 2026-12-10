@@ -1978,5 +1978,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69276"
     }
+  },
+  {
+    "runNumber": "69278",
+    "rawCode": "FVEA",
+    "timestamp": "2026-12-10T12:04:13.275303-05:00",
+    "address": "915 Murray Drive",
+    "extra": {
+      "incidentNumber": "69278",
+      "run_id": "69278",
+      "address": "915 Murray Drive",
+      "rawType": "FVEA",
+      "typeCode": "FVEA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E02,EC3,241",
+      "units": "E02,EC3,241",
+      "unitCount": "3",
+      "primaryTopic": "FVEA",
+      "commandUnits": "241",
+      "dedupeKey": "INCIDENT-69278"
+    }
   }
 ]
