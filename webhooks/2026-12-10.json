@@ -3386,5 +3386,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69340"
     }
+  },
+  {
+    "runNumber": "69339",
+    "rawCode": "FNGL",
+    "timestamp": "2026-12-10T17:01:41.036556-05:00",
+    "address": "2066 Fairmont Court",
+    "extra": {
+      "incidentNumber": "69339",
+      "run_id": "69339",
+      "address": "2066 Fairmont Court",
+      "rawType": "FNGL",
+      "typeCode": "FNGL",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E02,E09,L02,EC9,202,220",
+      "units": "E02,E09,L02,EC9,202,220",
+      "unitCount": "6",
+      "primaryTopic": "FNGL",
+      "commandUnits": "220,202",
+      "dedupeKey": "INCIDENT-69339"
+    }
   }
 ]
