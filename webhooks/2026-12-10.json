@@ -3804,5 +3804,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69359"
     }
+  },
+  {
+    "runNumber": "69360",
+    "rawCode": "MED",
+    "timestamp": "2026-12-10T18:45:16.142350-05:00",
+    "address": "100 Block W Vine Street",
+    "extra": {
+      "incidentNumber": "69360",
+      "run_id": "69360",
+      "address": "100 Block W Vine Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC10,RS1",
+      "units": "EC10,RS1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69360"
+    }
   }
 ]
