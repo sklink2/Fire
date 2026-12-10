@@ -1406,5 +1406,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69248"
     }
+  },
+  {
+    "runNumber": "69250",
+    "rawCode": "MED",
+    "timestamp": "2026-12-10T09:57:13.281184-05:00",
+    "address": "1000 Block Aurora Avenue",
+    "extra": {
+      "incidentNumber": "69250",
+      "run_id": "69250",
+      "address": "1000 Block Aurora Avenue",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E05,EC1",
+      "units": "E05,EC1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69250"
+    }
   }
 ]
