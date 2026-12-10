@@ -3518,5 +3518,27 @@
       "commandUnits": "201",
       "dedupeKey": "INCIDENT-69345"
     }
+  },
+  {
+    "runNumber": "69347",
+    "rawCode": "FNGL",
+    "timestamp": "2026-12-10T17:38:26.224114-05:00",
+    "address": "800 Rose Street",
+    "extra": {
+      "incidentNumber": "69347",
+      "run_id": "69347",
+      "address": "800 Rose Street",
+      "rawType": "FNGL",
+      "typeCode": "FNGL",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E05,E06,L02,EC1,204",
+      "units": "E05,E06,L02,EC1,204",
+      "unitCount": "5",
+      "primaryTopic": "FNGL",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-69347"
+    }
   }
 ]
