@@ -1296,5 +1296,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69244"
     }
+  },
+  {
+    "runNumber": "69245",
+    "rawCode": "FCMS",
+    "timestamp": "2026-12-10T09:33:49.327136-05:00",
+    "address": "3960 Weber Way",
+    "extra": {
+      "incidentNumber": "69245",
+      "run_id": "69245",
+      "address": "3960 Weber Way",
+      "rawType": "FCMS",
+      "typeCode": "FCMS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E20,L04,EC5,204,220",
+      "units": "E20,L04,EC5,204,220",
+      "unitCount": "5",
+      "primaryTopic": "FCMS",
+      "commandUnits": "220,204",
+      "dedupeKey": "INCIDENT-69245"
+    }
   }
 ]
