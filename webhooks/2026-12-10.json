@@ -746,5 +746,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69220"
     }
+  },
+  {
+    "runNumber": "69221",
+    "rawCode": "MED",
+    "timestamp": "2026-12-10T07:10:08.139656-05:00",
+    "address": "1900 Block Brynell Drive",
+    "extra": {
+      "incidentNumber": "69221",
+      "run_id": "69221",
+      "address": "1900 Block Brynell Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E02,EC8",
+      "units": "E02,EC8",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69221"
+    }
   }
 ]
