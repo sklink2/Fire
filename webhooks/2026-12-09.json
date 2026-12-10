@@ -4002,5 +4002,27 @@
       "commandUnits": "203",
       "dedupeKey": "INCIDENT-69164"
     }
+  },
+  {
+    "runNumber": "69163",
+    "rawCode": "MED",
+    "timestamp": "2026-12-09T19:21:39.580617-05:00",
+    "address": "500 Block Big Bear Lane",
+    "extra": {
+      "incidentNumber": "69163",
+      "run_id": "69163",
+      "address": "500 Block Big Bear Lane",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC13",
+      "units": "EC13",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69163"
+    }
   }
 ]
