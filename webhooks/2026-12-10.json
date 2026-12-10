@@ -1428,5 +1428,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69250"
     }
+  },
+  {
+    "runNumber": "69252",
+    "rawCode": "MED",
+    "timestamp": "2026-12-10T10:20:37.163133-05:00",
+    "address": "700 Block Rose Street",
+    "extra": {
+      "incidentNumber": "69252",
+      "run_id": "69252",
+      "address": "700 Block Rose Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E06,EC10",
+      "units": "E06,EC10",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69252"
+    }
   }
 ]
