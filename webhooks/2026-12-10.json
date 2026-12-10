@@ -1714,5 +1714,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69262"
     }
+  },
+  {
+    "runNumber": "69264",
+    "rawCode": "FBOT",
+    "timestamp": "2026-12-10T11:07:23.084396-05:00",
+    "address": "466 Plymouth Drive",
+    "extra": {
+      "incidentNumber": "69264",
+      "run_id": "69264",
+      "address": "466 Plymouth Drive",
+      "rawType": "FBOT",
+      "typeCode": "FBOT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E15,202,434",
+      "units": "E15,202,434",
+      "unitCount": "3",
+      "primaryTopic": "FBOT",
+      "commandUnits": "202",
+      "dedupeKey": "INCIDENT-69264"
+    }
   }
 ]
