@@ -1758,5 +1758,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69266"
     }
+  },
+  {
+    "runNumber": "69265",
+    "rawCode": "MED",
+    "timestamp": "2026-12-10T11:10:43.395080-05:00",
+    "address": "2100 Block Street Mathilda Drive",
+    "extra": {
+      "incidentNumber": "69265",
+      "run_id": "69265",
+      "address": "2100 Block Street Mathilda Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E02,EC2,241",
+      "units": "E02,EC2,241",
+      "unitCount": "3",
+      "primaryTopic": "MED",
+      "commandUnits": "241",
+      "dedupeKey": "INCIDENT-69265"
+    }
   }
 ]
