@@ -504,5 +504,27 @@
       "commandUnits": "201",
       "dedupeKey": "INCIDENT-69209"
     }
+  },
+  {
+    "runNumber": "69210",
+    "rawCode": "MED",
+    "timestamp": "2026-12-10T04:56:22.844966-05:00",
+    "address": "300 Block Hummingbird Lane",
+    "extra": {
+      "incidentNumber": "69210",
+      "run_id": "69210",
+      "address": "300 Block Hummingbird Lane",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E11,EC12,241",
+      "units": "E11,EC12,241",
+      "unitCount": "3",
+      "primaryTopic": "MED",
+      "commandUnits": "241",
+      "dedupeKey": "INCIDENT-69210"
+    }
   }
 ]
