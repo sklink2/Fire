@@ -1736,5 +1736,27 @@
       "commandUnits": "202",
       "dedupeKey": "INCIDENT-69264"
     }
+  },
+  {
+    "runNumber": "69266",
+    "rawCode": "FINV",
+    "timestamp": "2026-12-10T11:10:43.073255-05:00",
+    "address": "3141 Beaumont Centre Circle",
+    "extra": {
+      "incidentNumber": "69266",
+      "run_id": "69266",
+      "address": "3141 Beaumont Centre Circle",
+      "rawType": "FINV",
+      "typeCode": "FINV",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E20,L04",
+      "units": "E20,L04",
+      "unitCount": "2",
+      "primaryTopic": "FINV",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69266"
+    }
   }
 ]
