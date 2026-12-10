@@ -284,5 +284,27 @@
       "commandUnits": "241,201",
       "dedupeKey": "INCIDENT-69198"
     }
+  },
+  {
+    "runNumber": "69200",
+    "rawCode": "FINV",
+    "timestamp": "2026-12-10T02:12:40.069761-05:00",
+    "address": "1205 Centre Parkway",
+    "extra": {
+      "incidentNumber": "69200",
+      "run_id": "69200",
+      "address": "1205 Centre Parkway",
+      "rawType": "FINV",
+      "typeCode": "FINV",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E16,L07",
+      "units": "E16,L07",
+      "unitCount": "2",
+      "primaryTopic": "FINV",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69200"
+    }
   }
 ]
