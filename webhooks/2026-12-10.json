@@ -1252,5 +1252,27 @@
       "commandUnits": "241",
       "dedupeKey": "INCIDENT-69241"
     }
+  },
+  {
+    "runNumber": "69243",
+    "rawCode": "MED",
+    "timestamp": "2026-12-10T09:27:07.936902-05:00",
+    "address": "300 Block Gawaine Drive",
+    "extra": {
+      "incidentNumber": "69243",
+      "run_id": "69243",
+      "address": "300 Block Gawaine Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC12",
+      "units": "EC12",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69243"
+    }
   }
 ]
