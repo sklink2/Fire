@@ -1032,5 +1032,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69232"
     }
+  },
+  {
+    "runNumber": "69231",
+    "rawCode": "FMEA",
+    "timestamp": "2026-12-10T08:16:59.299178-05:00",
+    "address": "1511 Versailles Road",
+    "extra": {
+      "incidentNumber": "69231",
+      "run_id": "69231",
+      "address": "1511 Versailles Road",
+      "rawType": "FMEA",
+      "typeCode": "FMEA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E14",
+      "units": "E14",
+      "unitCount": "1",
+      "primaryTopic": "FMEA",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69231"
+    }
   }
 ]
