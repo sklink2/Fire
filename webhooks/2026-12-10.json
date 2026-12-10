@@ -3496,5 +3496,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69346"
     }
+  },
+  {
+    "runNumber": "69345",
+    "rawCode": "FCHI",
+    "timestamp": "2026-12-10T17:35:05.414869-05:00",
+    "address": "2337 The Woods Lane",
+    "extra": {
+      "incidentNumber": "69345",
+      "run_id": "69345",
+      "address": "2337 The Woods Lane",
+      "rawType": "FCHI",
+      "typeCode": "FCHI",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E07,E09,L06,201",
+      "units": "E07,E09,L06,201",
+      "unitCount": "4",
+      "primaryTopic": "FCHI",
+      "commandUnits": "201",
+      "dedupeKey": "INCIDENT-69345"
+    }
   }
 ]
