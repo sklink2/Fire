@@ -1054,5 +1054,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69231"
     }
+  },
+  {
+    "runNumber": "69233",
+    "rawCode": "MED",
+    "timestamp": "2026-12-10T08:23:37.860578-05:00",
+    "address": "200 Block Ruccio Way",
+    "extra": {
+      "incidentNumber": "69233",
+      "run_id": "69233",
+      "address": "200 Block Ruccio Way",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC9",
+      "units": "EC9",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69233"
+    }
   }
 ]
