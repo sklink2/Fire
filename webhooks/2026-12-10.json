@@ -856,5 +856,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69225"
     }
+  },
+  {
+    "runNumber": "69227",
+    "rawCode": "FINV",
+    "timestamp": "2026-12-10T07:43:32.988314-05:00",
+    "address": "3604 Boxlea Way",
+    "extra": {
+      "incidentNumber": "69227",
+      "run_id": "69227",
+      "address": "3604 Boxlea Way",
+      "rawType": "FINV",
+      "typeCode": "FINV",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E16",
+      "units": "E16",
+      "unitCount": "1",
+      "primaryTopic": "FINV",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69227"
+    }
   }
 ]
