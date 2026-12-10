@@ -174,5 +174,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69194"
     }
+  },
+  {
+    "runNumber": "69196",
+    "rawCode": "MED",
+    "timestamp": "2026-12-10T01:12:31.404742-05:00",
+    "address": "500 Block Stonehaven Drive",
+    "extra": {
+      "incidentNumber": "69196",
+      "run_id": "69196",
+      "address": "500 Block Stonehaven Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E02,EC3",
+      "units": "E02,EC3",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69196"
+    }
   }
 ]
