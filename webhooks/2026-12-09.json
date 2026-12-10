@@ -3980,5 +3980,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69161"
     }
+  },
+  {
+    "runNumber": "69164",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-09T19:21:39.273099-05:00",
+    "address": "2212 Prescott Lane",
+    "extra": {
+      "incidentNumber": "69164",
+      "run_id": "69164",
+      "address": "2212 Prescott Lane",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E10,E24,L03,203",
+      "units": "E10,E24,L03,203",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "203",
+      "dedupeKey": "INCIDENT-69164"
+    }
   }
 ]
