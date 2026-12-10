@@ -262,5 +262,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69199"
     }
+  },
+  {
+    "runNumber": "69198",
+    "rawCode": "FVAJ",
+    "timestamp": "2026-12-10T02:09:19.967963-05:00",
+    "address": "580 Bryanwood Parkway",
+    "extra": {
+      "incidentNumber": "69198",
+      "run_id": "69198",
+      "address": "580 Bryanwood Parkway",
+      "rawType": "FVAJ",
+      "typeCode": "FVAJ",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E02,L05,EC8,201,241",
+      "units": "E02,L05,EC8,201,241",
+      "unitCount": "5",
+      "primaryTopic": "FVAJ",
+      "commandUnits": "241,201",
+      "dedupeKey": "INCIDENT-69198"
+    }
   }
 ]
