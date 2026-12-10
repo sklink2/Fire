@@ -2638,5 +2638,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69306"
     }
+  },
+  {
+    "runNumber": "69307",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-10T14:37:56.492270-05:00",
+    "address": "1209 E New Circle Road",
+    "extra": {
+      "incidentNumber": "69307",
+      "run_id": "69307",
+      "address": "1209 E New Circle Road",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E02,E17,L06,201",
+      "units": "E02,E17,L06,201",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "201",
+      "dedupeKey": "INCIDENT-69307"
+    }
   }
 ]
