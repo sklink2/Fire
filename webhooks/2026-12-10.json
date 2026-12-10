@@ -2682,5 +2682,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69308"
     }
+  },
+  {
+    "runNumber": "69309",
+    "rawCode": "FSCU",
+    "timestamp": "2026-12-10T14:48:00.323995-05:00",
+    "address": "1970 Pleasant Ridge Drive",
+    "extra": {
+      "incidentNumber": "69309",
+      "run_id": "69309",
+      "address": "1970 Pleasant Ridge Drive",
+      "rawType": "FSCU",
+      "typeCode": "FSCU",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E09,E16",
+      "units": "E09,E16",
+      "unitCount": "2",
+      "primaryTopic": "FSCU",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69309"
+    }
   }
 ]
