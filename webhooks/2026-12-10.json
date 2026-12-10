@@ -526,5 +526,27 @@
       "commandUnits": "241",
       "dedupeKey": "INCIDENT-69210"
     }
+  },
+  {
+    "runNumber": "69211",
+    "rawCode": "MED",
+    "timestamp": "2026-12-10T05:13:08.552934-05:00",
+    "address": "1800 Block Williamsburg Road",
+    "extra": {
+      "incidentNumber": "69211",
+      "run_id": "69211",
+      "address": "1800 Block Williamsburg Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC5",
+      "units": "EC5",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69211"
+    }
   }
 ]
