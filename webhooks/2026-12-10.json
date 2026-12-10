@@ -2814,5 +2814,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69314"
     }
+  },
+  {
+    "runNumber": "69315",
+    "rawCode": "MED",
+    "timestamp": "2026-12-10T15:11:22.482849-05:00",
+    "address": "700 Block Enterprise Drive",
+    "extra": {
+      "incidentNumber": "69315",
+      "run_id": "69315",
+      "address": "700 Block Enterprise Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E14,EC10,CRT1",
+      "units": "E14,EC10,CRT1",
+      "unitCount": "3",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69315"
+    }
   }
 ]
