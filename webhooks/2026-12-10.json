@@ -1318,5 +1318,27 @@
       "commandUnits": "220,204",
       "dedupeKey": "INCIDENT-69245"
     }
+  },
+  {
+    "runNumber": "69246",
+    "rawCode": "FVEA",
+    "timestamp": "2026-12-10T09:37:08.646821-05:00",
+    "address": "75 Nb / 113.0 Mm (Paris Pike",
+    "extra": {
+      "incidentNumber": "69246",
+      "run_id": "69246",
+      "address": "75 Nb / 113.0 Mm (Paris Pike",
+      "rawType": "FVEA",
+      "typeCode": "FVEA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E17,E21,EC8",
+      "units": "E17,E21,EC8",
+      "unitCount": "3",
+      "primaryTopic": "FVEA",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69246"
+    }
   }
 ]
