@@ -2132,5 +2132,27 @@
       "commandUnits": "202",
       "dedupeKey": "INCIDENT-69284"
     }
+  },
+  {
+    "runNumber": "69285",
+    "rawCode": "MED",
+    "timestamp": "2026-12-10T12:50:59.830410-05:00",
+    "address": "2400 Block Georgetown Road",
+    "extra": {
+      "incidentNumber": "69285",
+      "run_id": "69285",
+      "address": "2400 Block Georgetown Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "T1",
+      "units": "T1",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69285"
+    }
   }
 ]
