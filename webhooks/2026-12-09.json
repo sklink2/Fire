@@ -4046,5 +4046,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69166"
     }
+  },
+  {
+    "runNumber": "69165",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-09T19:31:39.658853-05:00",
+    "address": "3170 Mapleleaf Drive",
+    "extra": {
+      "incidentNumber": "69165",
+      "run_id": "69165",
+      "address": "3170 Mapleleaf Drive",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E17,E21,L06,201",
+      "units": "E17,E21,L06,201",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "201",
+      "dedupeKey": "INCIDENT-69165"
+    }
   }
 ]
