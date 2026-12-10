@@ -3826,5 +3826,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69360"
     }
+  },
+  {
+    "runNumber": "69361",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-10T18:48:35.881705-05:00",
+    "address": "456 Rose Lane",
+    "extra": {
+      "incidentNumber": "69361",
+      "run_id": "69361",
+      "address": "456 Rose Lane",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E05,E06,L02,205",
+      "units": "E05,E06,L02,205",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-69361"
+    }
   }
 ]
