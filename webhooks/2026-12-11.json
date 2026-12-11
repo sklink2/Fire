@@ -2792,5 +2792,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69527"
     }
+  },
+  {
+    "runNumber": "69526",
+    "rawCode": "MED",
+    "timestamp": "2026-12-11T15:28:18.395183-05:00",
+    "address": "Fortune Drive & Haddon Drive",
+    "extra": {
+      "incidentNumber": "69526",
+      "run_id": "69526",
+      "address": "Fortune Drive & Haddon Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC2",
+      "units": "EC2",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69526"
+    }
   }
 ]
