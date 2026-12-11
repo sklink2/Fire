@@ -702,5 +702,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69431"
     }
+  },
+  {
+    "runNumber": "69432",
+    "rawCode": "FWID",
+    "timestamp": "2026-12-11T05:33:33.459271-05:00",
+    "address": "1600 Tropicana Drive",
+    "extra": {
+      "incidentNumber": "69432",
+      "run_id": "69432",
+      "address": "1600 Tropicana Drive",
+      "rawType": "FWID",
+      "typeCode": "FWID",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E14",
+      "units": "E14",
+      "unitCount": "1",
+      "primaryTopic": "FWID",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69432"
+    }
   }
 ]
