@@ -790,5 +790,27 @@
       "commandUnits": "205",
       "dedupeKey": "INCIDENT-69435"
     }
+  },
+  {
+    "runNumber": "69436",
+    "rawCode": "MED",
+    "timestamp": "2026-12-11T06:16:58.986253-05:00",
+    "address": "3300 Block Spangler Drive",
+    "extra": {
+      "incidentNumber": "69436",
+      "run_id": "69436",
+      "address": "3300 Block Spangler Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E22,EC4",
+      "units": "E22,EC4",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69436"
+    }
   }
 ]
