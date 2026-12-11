@@ -3606,5 +3606,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69564"
     }
+  },
+  {
+    "runNumber": "69563",
+    "rawCode": "FOTS",
+    "timestamp": "2026-12-11T18:32:07.445988-05:00",
+    "address": "1375 Old Frankfort Pike",
+    "extra": {
+      "incidentNumber": "69563",
+      "run_id": "69563",
+      "address": "1375 Old Frankfort Pike",
+      "rawType": "FOTS",
+      "typeCode": "FOTS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC10",
+      "units": "EC10",
+      "unitCount": "1",
+      "primaryTopic": "FOTS",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69563"
+    }
   }
 ]
