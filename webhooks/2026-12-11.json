@@ -2506,5 +2506,27 @@
       "commandUnits": "201",
       "dedupeKey": "INCIDENT-69512"
     }
+  },
+  {
+    "runNumber": "69513",
+    "rawCode": "MED",
+    "timestamp": "2026-12-11T14:41:31.177405-05:00",
+    "address": "600 Block Tower Plz",
+    "extra": {
+      "incidentNumber": "69513",
+      "run_id": "69513",
+      "address": "600 Block Tower Plz",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC1",
+      "units": "EC1",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69513"
+    }
   }
 ]
