@@ -3298,5 +3298,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69550"
     }
+  },
+  {
+    "runNumber": "69551",
+    "rawCode": "FINV",
+    "timestamp": "2026-12-11T17:08:32.838031-05:00",
+    "address": "708 Riverwood Lane",
+    "extra": {
+      "incidentNumber": "69551",
+      "run_id": "69551",
+      "address": "708 Riverwood Lane",
+      "rawType": "FINV",
+      "typeCode": "FINV",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "L04",
+      "units": "L04",
+      "unitCount": "1",
+      "primaryTopic": "FINV",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69551"
+    }
   }
 ]
