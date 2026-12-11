@@ -64,5 +64,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69403"
     }
+  },
+  {
+    "runNumber": "69402",
+    "rawCode": "FSMO",
+    "timestamp": "2026-12-11T00:32:50.061421-05:00",
+    "address": "2151 Meeting Street",
+    "extra": {
+      "incidentNumber": "69402",
+      "run_id": "69402",
+      "address": "2151 Meeting Street",
+      "rawType": "FSMO",
+      "typeCode": "FSMO",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E02,E17,L05,201",
+      "units": "E02,E17,L05,201",
+      "unitCount": "4",
+      "primaryTopic": "FSMO",
+      "commandUnits": "201",
+      "dedupeKey": "INCIDENT-69402"
+    }
   }
 ]
