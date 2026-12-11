@@ -1142,5 +1142,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69451"
     }
+  },
+  {
+    "runNumber": "69452",
+    "rawCode": "FINV",
+    "timestamp": "2026-12-11T08:30:40.615418-05:00",
+    "address": "825 Chilesburg Court",
+    "extra": {
+      "incidentNumber": "69452",
+      "run_id": "69452",
+      "address": "825 Chilesburg Court",
+      "rawType": "FINV",
+      "typeCode": "FINV",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E21",
+      "units": "E21",
+      "unitCount": "1",
+      "primaryTopic": "FINV",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69452"
+    }
   }
 ]
