@@ -328,5 +328,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69415"
     }
+  },
+  {
+    "runNumber": "69414",
+    "rawCode": "MED",
+    "timestamp": "2026-12-11T02:02:59.306555-05:00",
+    "address": "2500 Block Danielle Lane",
+    "extra": {
+      "incidentNumber": "69414",
+      "run_id": "69414",
+      "address": "2500 Block Danielle Lane",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E02,EC8",
+      "units": "E02,EC8",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69414"
+    }
   }
 ]
