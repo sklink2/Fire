@@ -922,5 +922,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69441"
     }
+  },
+  {
+    "runNumber": "69442",
+    "rawCode": "MED",
+    "timestamp": "2026-12-11T07:27:08.674131-05:00",
+    "address": "500 Block S Upper Street",
+    "extra": {
+      "incidentNumber": "69442",
+      "run_id": "69442",
+      "address": "500 Block S Upper Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC7",
+      "units": "EC7",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69442"
+    }
   }
 ]
