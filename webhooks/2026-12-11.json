@@ -130,5 +130,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69405"
     }
+  },
+  {
+    "runNumber": "69407",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-11T00:56:10.865170-05:00",
+    "address": "788 Florence Avenue",
+    "extra": {
+      "incidentNumber": "69407",
+      "run_id": "69407",
+      "address": "788 Florence Avenue",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E04,E10,L03,203",
+      "units": "E04,E10,L03,203",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "203",
+      "dedupeKey": "INCIDENT-69407"
+    }
   }
 ]
