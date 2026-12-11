@@ -1428,5 +1428,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69463"
     }
+  },
+  {
+    "runNumber": "69464",
+    "rawCode": "FDET",
+    "timestamp": "2026-12-11T10:20:56.789930-05:00",
+    "address": "201 Avenue Of Champions",
+    "extra": {
+      "incidentNumber": "69464",
+      "run_id": "69464",
+      "address": "201 Avenue Of Champions",
+      "rawType": "FDET",
+      "typeCode": "FDET",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC21",
+      "units": "EC21",
+      "unitCount": "1",
+      "primaryTopic": "FDET",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69464"
+    }
   }
 ]
