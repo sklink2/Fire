@@ -3012,5 +3012,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69534"
     }
+  },
+  {
+    "runNumber": "69536",
+    "rawCode": "FELS",
+    "timestamp": "2026-12-11T16:15:04.953286-05:00",
+    "address": "140 E Main Street",
+    "extra": {
+      "incidentNumber": "69536",
+      "run_id": "69536",
+      "address": "140 E Main Street",
+      "rawType": "FELS",
+      "typeCode": "FELS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "L01,205,RS1",
+      "units": "L01,205,RS1",
+      "unitCount": "3",
+      "primaryTopic": "FELS",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-69536"
+    }
   }
 ]
