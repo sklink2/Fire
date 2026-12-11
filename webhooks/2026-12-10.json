@@ -4134,5 +4134,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69373"
     }
+  },
+  {
+    "runNumber": "69375",
+    "rawCode": "FVIS",
+    "timestamp": "2026-12-10T20:02:06.700601-05:00",
+    "address": "551 Rogers Road",
+    "extra": {
+      "incidentNumber": "69375",
+      "run_id": "69375",
+      "address": "551 Rogers Road",
+      "rawType": "FVIS",
+      "typeCode": "FVIS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E08,E13,L03,EC3,201,RS1",
+      "units": "E08,E13,L03,EC3,201,RS1",
+      "unitCount": "6",
+      "primaryTopic": "FVIS",
+      "commandUnits": "201",
+      "dedupeKey": "INCIDENT-69375"
+    }
   }
 ]
