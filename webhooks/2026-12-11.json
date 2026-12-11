@@ -2550,5 +2550,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69514"
     }
+  },
+  {
+    "runNumber": "69517",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-11T14:51:32.717692-05:00",
+    "address": "380 Virginia Avenue",
+    "extra": {
+      "incidentNumber": "69517",
+      "run_id": "69517",
+      "address": "380 Virginia Avenue",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E06,E11,L02,202",
+      "units": "E06,E11,L02,202",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "202",
+      "dedupeKey": "INCIDENT-69517"
+    }
   }
 ]
