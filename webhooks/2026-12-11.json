@@ -1318,5 +1318,27 @@
       "commandUnits": "201",
       "dedupeKey": "INCIDENT-69461"
     }
+  },
+  {
+    "runNumber": "69460",
+    "rawCode": "MED",
+    "timestamp": "2026-12-11T09:30:48.725600-05:00",
+    "address": "600 Block Kingston Road",
+    "extra": {
+      "incidentNumber": "69460",
+      "run_id": "69460",
+      "address": "600 Block Kingston Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E08,EC3",
+      "units": "E08,EC3",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69460"
+    }
   }
 ]
