@@ -3342,5 +3342,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69553"
     }
+  },
+  {
+    "runNumber": "69552",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-11T17:15:17.310109-05:00",
+    "address": "5749 Briar Hill Road",
+    "extra": {
+      "incidentNumber": "69552",
+      "run_id": "69552",
+      "address": "5749 Briar Hill Road",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E17,E23,L05,201",
+      "units": "E17,E23,L05,201",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "201",
+      "dedupeKey": "INCIDENT-69552"
+    }
   }
 ]
