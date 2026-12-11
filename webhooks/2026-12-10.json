@@ -3958,5 +3958,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69366"
     }
+  },
+  {
+    "runNumber": "69367",
+    "rawCode": "FSMO",
+    "timestamp": "2026-12-10T19:22:01.758503-05:00",
+    "address": "215 Arceme Avenue",
+    "extra": {
+      "incidentNumber": "69367",
+      "run_id": "69367",
+      "address": "215 Arceme Avenue",
+      "rawType": "FSMO",
+      "typeCode": "FSMO",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E01,E08,L01,205",
+      "units": "E01,E08,L01,205",
+      "unitCount": "4",
+      "primaryTopic": "FSMO",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-69367"
+    }
   }
 ]
