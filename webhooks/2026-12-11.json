@@ -1824,5 +1824,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69481"
     }
+  },
+  {
+    "runNumber": "69482",
+    "rawCode": "MED",
+    "timestamp": "2026-12-11T11:44:27.744132-05:00",
+    "address": "1700 Block Alysheba Way",
+    "extra": {
+      "incidentNumber": "69482",
+      "run_id": "69482",
+      "address": "1700 Block Alysheba Way",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "L06,EC11",
+      "units": "L06,EC11",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69482"
+    }
   }
 ]
