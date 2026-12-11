@@ -636,5 +636,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69428"
     }
+  },
+  {
+    "runNumber": "69429",
+    "rawCode": "FELS",
+    "timestamp": "2026-12-11T05:03:26.405979-05:00",
+    "address": "800 Rose Street",
+    "extra": {
+      "incidentNumber": "69429",
+      "run_id": "69429",
+      "address": "800 Rose Street",
+      "rawType": "FELS",
+      "typeCode": "FELS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E12,L02,204",
+      "units": "E12,L02,204",
+      "unitCount": "3",
+      "primaryTopic": "FELS",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-69429"
+    }
   }
 ]
