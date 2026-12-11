@@ -3914,5 +3914,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69364"
     }
+  },
+  {
+    "runNumber": "69365",
+    "rawCode": "FSTR",
+    "timestamp": "2026-12-10T19:11:59.346547-05:00",
+    "address": "Retrac Road & Winthrop Drive",
+    "extra": {
+      "incidentNumber": "69365",
+      "run_id": "69365",
+      "address": "Retrac Road & Winthrop Drive",
+      "rawType": "FSTR",
+      "typeCode": "FSTR",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E12,E15,E20,E22,L04,L07,EC9,202,204,220,241,RS1",
+      "units": "E12,E15,E20,E22,L04,L07,EC9,202,204,220,241,RS1",
+      "unitCount": "12",
+      "primaryTopic": "FSTR",
+      "commandUnits": "241,220,202,204",
+      "dedupeKey": "INCIDENT-69365"
+    }
   }
 ]
