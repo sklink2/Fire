@@ -768,5 +768,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69434"
     }
+  },
+  {
+    "runNumber": "69435",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-11T06:13:39.099211-05:00",
+    "address": "117 S Ashland Avenue",
+    "extra": {
+      "incidentNumber": "69435",
+      "run_id": "69435",
+      "address": "117 S Ashland Avenue",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E01,E05,L02,205",
+      "units": "E01,E05,L02,205",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-69435"
+    }
   }
 ]
