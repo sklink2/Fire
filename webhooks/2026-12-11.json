@@ -4178,5 +4178,27 @@
       "commandUnits": "204",
       "dedupeKey": "INCIDENT-69590"
     }
+  },
+  {
+    "runNumber": "69592",
+    "rawCode": "MED",
+    "timestamp": "2026-12-11T21:15:50.198668-05:00",
+    "address": "400 Block Ohio Street",
+    "extra": {
+      "incidentNumber": "69592",
+      "run_id": "69592",
+      "address": "400 Block Ohio Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC1",
+      "units": "EC1",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69592"
+    }
   }
 ]
