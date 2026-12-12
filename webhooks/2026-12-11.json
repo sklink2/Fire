@@ -4156,5 +4156,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69589"
     }
+  },
+  {
+    "runNumber": "69590",
+    "rawCode": "FELS",
+    "timestamp": "2026-12-11T21:12:30.505257-05:00",
+    "address": "325 Huguelet Drive",
+    "extra": {
+      "incidentNumber": "69590",
+      "run_id": "69590",
+      "address": "325 Huguelet Drive",
+      "rawType": "FELS",
+      "typeCode": "FELS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "L02,204,RS1",
+      "units": "L02,204,RS1",
+      "unitCount": "3",
+      "primaryTopic": "FELS",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-69590"
+    }
   }
 ]
