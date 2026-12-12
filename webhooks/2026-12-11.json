@@ -4464,5 +4464,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69603"
     }
+  },
+  {
+    "runNumber": "69604",
+    "rawCode": "MED",
+    "timestamp": "2026-12-11T22:56:08.110785-05:00",
+    "address": "500 Block W Sixth Street",
+    "extra": {
+      "incidentNumber": "69604",
+      "run_id": "69604",
+      "address": "500 Block W Sixth Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC1",
+      "units": "EC1",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-69604"
+    }
   }
 ]
