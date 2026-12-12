@@ -3760,5 +3760,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-69570"
     }
+  },
+  {
+    "runNumber": "69572",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-11T19:15:32.866326-05:00",
+    "address": "1030 Monarch Street",
+    "extra": {
+      "incidentNumber": "69572",
+      "run_id": "69572",
+      "address": "1030 Monarch Street",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E11,L04,204",
+      "units": "E11,L04,204",
+      "unitCount": "3",
+      "primaryTopic": "FPRT",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-69572"
+    }
   }
 ]
