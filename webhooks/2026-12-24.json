@@ -1802,5 +1802,27 @@
       "commandUnits": "201",
       "dedupeKey": "INCIDENT-4000630"
     }
+  },
+  {
+    "runNumber": "4000632",
+    "rawCode": "FVEA",
+    "timestamp": "2026-12-24T16:31:43.603829-05:00",
+    "address": "Hays Boulevard & Todds Road",
+    "extra": {
+      "incidentNumber": "4000632",
+      "run_id": "4000632",
+      "address": "Hays Boulevard & Todds Road",
+      "rawType": "FVEA",
+      "typeCode": "FVEA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "L06,EC11",
+      "units": "L06,EC11",
+      "unitCount": "2",
+      "primaryTopic": "FVEA",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4000632"
+    }
   }
 ]
