@@ -2374,5 +2374,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4000655"
     }
+  },
+  {
+    "runNumber": "4000656",
+    "rawCode": "FNGL",
+    "timestamp": "2026-12-24T18:49:23.037581-05:00",
+    "address": "221 Owsley Avenue",
+    "extra": {
+      "incidentNumber": "4000656",
+      "run_id": "4000656",
+      "address": "221 Owsley Avenue",
+      "rawType": "FNGL",
+      "typeCode": "FNGL",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E05,E16,L02,EC2,203,220",
+      "units": "E05,E16,L02,EC2,203,220",
+      "unitCount": "6",
+      "primaryTopic": "FNGL",
+      "commandUnits": "220,203",
+      "dedupeKey": "INCIDENT-4000656"
+    }
   }
 ]
