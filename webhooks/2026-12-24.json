@@ -2110,5 +2110,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4000644"
     }
+  },
+  {
+    "runNumber": "4000643",
+    "rawCode": "FSTR",
+    "timestamp": "2026-12-24T17:16:03.314973-05:00",
+    "address": "700 Mason Headley Road",
+    "extra": {
+      "incidentNumber": "4000643",
+      "run_id": "4000643",
+      "address": "700 Mason Headley Road",
+      "rawType": "FSTR",
+      "typeCode": "FSTR",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E06,E11,E12,E14,L02,L04,EC5,204,205,220,RS1",
+      "units": "E06,E11,E12,E14,L02,L04,EC5,204,205,220,RS1",
+      "unitCount": "11",
+      "primaryTopic": "FSTR",
+      "commandUnits": "220,204,205",
+      "dedupeKey": "INCIDENT-4000643"
+    }
   }
 ]
