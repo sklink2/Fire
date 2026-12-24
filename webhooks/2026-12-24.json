@@ -702,5 +702,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4000581"
     }
+  },
+  {
+    "runNumber": "4000580",
+    "rawCode": "FSTR",
+    "timestamp": "2026-12-24T11:00:23.978255-05:00",
+    "address": "2212 Shannawood Drive",
+    "extra": {
+      "incidentNumber": "4000580",
+      "run_id": "4000580",
+      "address": "2212 Shannawood Drive",
+      "rawType": "FSTR",
+      "typeCode": "FSTR",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E11,E12,E15,E20,L04,L07,EC12,204,205,220,241,RS1",
+      "units": "E11,E12,E15,E20,L04,L07,EC12,204,205,220,241,RS1",
+      "unitCount": "12",
+      "primaryTopic": "FSTR",
+      "commandUnits": "241,220,204,205",
+      "dedupeKey": "INCIDENT-4000580"
+    }
   }
 ]
