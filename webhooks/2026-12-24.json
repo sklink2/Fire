@@ -1186,5 +1186,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4000603"
     }
+  },
+  {
+    "runNumber": "4000602",
+    "rawCode": "FSTR",
+    "timestamp": "2026-12-24T13:01:43.189488-05:00",
+    "address": "3341 Commodore Drive",
+    "extra": {
+      "incidentNumber": "4000602",
+      "run_id": "4000602",
+      "address": "3341 Commodore Drive",
+      "rawType": "FSTR",
+      "typeCode": "FSTR",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E07,E09,E15,E16,L04,L07,EC4,202,204,220,241,RS1",
+      "units": "E07,E09,E15,E16,L04,L07,EC4,202,204,220,241,RS1",
+      "unitCount": "12",
+      "primaryTopic": "FSTR",
+      "commandUnits": "241,220,202,204",
+      "dedupeKey": "INCIDENT-4000602"
+    }
   }
 ]
