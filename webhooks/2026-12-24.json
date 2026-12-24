@@ -1274,5 +1274,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4000607"
     }
+  },
+  {
+    "runNumber": "4000606",
+    "rawCode": "FSMO",
+    "timestamp": "2026-12-24T13:15:43.982148-05:00",
+    "address": "116 Desha Road",
+    "extra": {
+      "incidentNumber": "4000606",
+      "run_id": "4000606",
+      "address": "116 Desha Road",
+      "rawType": "FSMO",
+      "typeCode": "FSMO",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E01,E05,L02,205",
+      "units": "E01,E05,L02,205",
+      "unitCount": "4",
+      "primaryTopic": "FSMO",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-4000606"
+    }
   }
 ]
