@@ -196,5 +196,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4000557"
     }
+  },
+  {
+    "runNumber": "4000559",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-24T08:33:22.686839-05:00",
+    "address": "813 Melrose Avenue",
+    "extra": {
+      "incidentNumber": "4000559",
+      "run_id": "4000559",
+      "address": "813 Melrose Avenue",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E05,E06,L02,205",
+      "units": "E05,E06,L02,205",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-4000559"
+    }
   }
 ]
