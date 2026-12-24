@@ -1626,5 +1626,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4000622"
     }
+  },
+  {
+    "runNumber": "4000623",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-24T15:03:03.477095-05:00",
+    "address": "3244 Brighton Place Drive",
+    "extra": {
+      "incidentNumber": "4000623",
+      "run_id": "4000623",
+      "address": "3244 Brighton Place Drive",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E09,E21,L06,201",
+      "units": "E09,E21,L06,201",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "201",
+      "dedupeKey": "INCIDENT-4000623"
+    }
   }
 ]
