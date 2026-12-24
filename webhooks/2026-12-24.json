@@ -2220,5 +2220,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4000648"
     }
+  },
+  {
+    "runNumber": "4000649",
+    "rawCode": "FELS",
+    "timestamp": "2026-12-24T17:44:02.341578-05:00",
+    "address": "1003 N Limestone",
+    "extra": {
+      "incidentNumber": "4000649",
+      "run_id": "4000649",
+      "address": "1003 N Limestone",
+      "rawType": "FELS",
+      "typeCode": "FELS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E08,L01,205",
+      "units": "E08,L01,205",
+      "unitCount": "3",
+      "primaryTopic": "FELS",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-4000649"
+    }
   }
 ]
