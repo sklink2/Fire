@@ -1208,5 +1208,27 @@
       "commandUnits": "241,220,202,204",
       "dedupeKey": "INCIDENT-4000602"
     }
+  },
+  {
+    "runNumber": "4000604",
+    "rawCode": "FLIFT",
+    "timestamp": "2026-12-24T13:11:03.195655-05:00",
+    "address": "2800 Alumni Drive",
+    "extra": {
+      "incidentNumber": "4000604",
+      "run_id": "4000604",
+      "address": "2800 Alumni Drive",
+      "rawType": "FLIFT",
+      "typeCode": "FLIFT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E09",
+      "units": "E09",
+      "unitCount": "1",
+      "primaryTopic": "FLIFT",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4000604"
+    }
   }
 ]
