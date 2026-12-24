@@ -636,5 +636,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4000576"
     }
+  },
+  {
+    "runNumber": "4000578",
+    "rawCode": "MED",
+    "timestamp": "2026-12-24T10:30:02.978061-05:00",
+    "address": "2200 Block Harkaway Place",
+    "extra": {
+      "incidentNumber": "4000578",
+      "run_id": "4000578",
+      "address": "2200 Block Harkaway Place",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC2",
+      "units": "EC2",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4000578"
+    }
   }
 ]
