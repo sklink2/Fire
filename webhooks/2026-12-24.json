@@ -2990,5 +2990,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4000682"
     }
+  },
+  {
+    "runNumber": "4000683",
+    "rawCode": "FSTR",
+    "timestamp": "2026-12-24T22:17:03.065989-05:00",
+    "address": "210 Rugby Road",
+    "extra": {
+      "incidentNumber": "4000683",
+      "run_id": "4000683",
+      "address": "210 Rugby Road",
+      "rawType": "FSTR",
+      "typeCode": "FSTR",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E04,E12,E13,E14,L01,L04,EC5,203,204,200,220,241,RS1",
+      "units": "E04,E12,E13,E14,L01,L04,EC5,203,204,200,220,241,RS1",
+      "unitCount": "13",
+      "primaryTopic": "FSTR",
+      "commandUnits": "241,220,200,203,204",
+      "dedupeKey": "INCIDENT-4000683"
+    }
   }
 ]
