@@ -1692,5 +1692,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4000769"
     }
+  },
+  {
+    "runNumber": "4000770",
+    "rawCode": "FSMO",
+    "timestamp": "2026-12-25T13:27:02.839230-05:00",
+    "address": "616 Kenova Trce",
+    "extra": {
+      "incidentNumber": "4000770",
+      "run_id": "4000770",
+      "address": "616 Kenova Trce",
+      "rawType": "FSMO",
+      "typeCode": "FSMO",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E10,E24,L03,203",
+      "units": "E10,E24,L03,203",
+      "unitCount": "4",
+      "primaryTopic": "FSMO",
+      "commandUnits": "203",
+      "dedupeKey": "INCIDENT-4000770"
+    }
   }
 ]
