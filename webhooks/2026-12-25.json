@@ -1340,5 +1340,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4000753"
     }
+  },
+  {
+    "runNumber": "4000754",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-25T11:51:22.776443-05:00",
+    "address": "521 S Broadway",
+    "extra": {
+      "incidentNumber": "4000754",
+      "run_id": "4000754",
+      "address": "521 S Broadway",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E06,E11,L01,204",
+      "units": "E06,E11,L01,204",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-4000754"
+    }
   }
 ]
