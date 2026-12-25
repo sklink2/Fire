@@ -2022,5 +2022,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4000784"
     }
+  },
+  {
+    "runNumber": "4000785",
+    "rawCode": "MED",
+    "timestamp": "2026-12-25T15:30:43.220895-05:00",
+    "address": "0 Block Richmond Avenue",
+    "extra": {
+      "incidentNumber": "4000785",
+      "run_id": "4000785",
+      "address": "0 Block Richmond Avenue",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC2",
+      "units": "EC2",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4000785"
+    }
   }
 ]
