@@ -240,5 +240,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4000706"
     }
+  },
+  {
+    "runNumber": "4000707",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-25T03:27:23.127740-05:00",
+    "address": "246 Willard Street",
+    "extra": {
+      "incidentNumber": "4000707",
+      "run_id": "4000707",
+      "address": "246 Willard Street",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E04,E13,L01,203",
+      "units": "E04,E13,L01,203",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "203",
+      "dedupeKey": "INCIDENT-4000707"
+    }
   }
 ]
