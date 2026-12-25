@@ -2704,5 +2704,27 @@
       "commandUnits": "241,220,201,202",
       "dedupeKey": "INCIDENT-4000668"
     }
+  },
+  {
+    "runNumber": "4000671",
+    "rawCode": "FINV",
+    "timestamp": "2026-12-24T19:54:42.980352-05:00",
+    "address": "3745 Camelot Drive",
+    "extra": {
+      "incidentNumber": "4000671",
+      "run_id": "4000671",
+      "address": "3745 Camelot Drive",
+      "rawType": "FINV",
+      "typeCode": "FINV",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "L04",
+      "units": "L04",
+      "unitCount": "1",
+      "primaryTopic": "FINV",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4000671"
+    }
   }
 ]
