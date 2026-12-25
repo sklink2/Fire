@@ -1032,5 +1032,27 @@
       "commandUnits": "204",
       "dedupeKey": "INCIDENT-4000739"
     }
+  },
+  {
+    "runNumber": "4000740",
+    "rawCode": "MED",
+    "timestamp": "2026-12-25T09:40:43.032752-05:00",
+    "address": "500 Block Bellcastle Road",
+    "extra": {
+      "incidentNumber": "4000740",
+      "run_id": "4000740",
+      "address": "500 Block Bellcastle Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E02,EC6",
+      "units": "E02,EC6",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4000740"
+    }
   }
 ]
