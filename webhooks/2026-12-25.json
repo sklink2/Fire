@@ -1186,5 +1186,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4000746"
     }
+  },
+  {
+    "runNumber": "4000747",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-25T10:43:43.235337-05:00",
+    "address": "1800 Haverwood Park",
+    "extra": {
+      "incidentNumber": "4000747",
+      "run_id": "4000747",
+      "address": "1800 Haverwood Park",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E11,E20,L04,204",
+      "units": "E11,E20,L04,204",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-4000747"
+    }
   }
 ]
