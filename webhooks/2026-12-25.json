@@ -350,5 +350,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4000711"
     }
+  },
+  {
+    "runNumber": "4000712",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-25T05:14:42.505948-05:00",
+    "address": "700 Mason Headley Road",
+    "extra": {
+      "incidentNumber": "4000712",
+      "run_id": "4000712",
+      "address": "700 Mason Headley Road",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E11,E12,L04,204",
+      "units": "E11,E12,L04,204",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-4000712"
+    }
   }
 ]
