@@ -2308,5 +2308,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4000798"
     }
+  },
+  {
+    "runNumber": "4000797",
+    "rawCode": "MED",
+    "timestamp": "2026-12-25T16:43:02.678526-05:00",
+    "address": "300 Block Quinton Court",
+    "extra": {
+      "incidentNumber": "4000797",
+      "run_id": "4000797",
+      "address": "300 Block Quinton Court",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC2",
+      "units": "EC2",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4000797"
+    }
   }
 ]
