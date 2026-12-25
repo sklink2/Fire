@@ -218,5 +218,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4000705"
     }
+  },
+  {
+    "runNumber": "4000706",
+    "rawCode": "MED",
+    "timestamp": "2026-12-25T03:22:42.784258-05:00",
+    "address": "100 Block W Vine Street",
+    "extra": {
+      "incidentNumber": "4000706",
+      "run_id": "4000706",
+      "address": "100 Block W Vine Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC10,RS1",
+      "units": "EC10,RS1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4000706"
+    }
   }
 ]
