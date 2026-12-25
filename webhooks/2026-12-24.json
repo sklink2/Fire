@@ -2726,5 +2726,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4000671"
     }
+  },
+  {
+    "runNumber": "4000668",
+    "rawCode": "FSTRW",
+    "timestamp": "2026-12-24T19:57:02.292651-05:00",
+    "address": "2500 Alumni Drive",
+    "extra": {
+      "incidentNumber": "4000668",
+      "run_id": "4000668",
+      "address": "2500 Alumni Drive",
+      "rawType": "FSTRW",
+      "typeCode": "FSTRW",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E07,E09,E12,E16,L05,L06,EC13,EC2,201,202,200,220,241,RS1",
+      "units": "E07,E09,E12,E16,L05,L06,EC13,EC2,201,202,200,220,241,RS1",
+      "unitCount": "14",
+      "primaryTopic": "FSTRW",
+      "commandUnits": "241,220,200,201,202",
+      "dedupeKey": "INCIDENT-4000668"
+    }
   }
 ]
