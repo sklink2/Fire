@@ -3254,5 +3254,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4000694"
     }
+  },
+  {
+    "runNumber": "4000695",
+    "rawCode": "FSTR",
+    "timestamp": "2026-12-24T23:52:43.478760-05:00",
+    "address": "1941 Cambridge Drive",
+    "extra": {
+      "incidentNumber": "4000695",
+      "run_id": "4000695",
+      "address": "1941 Cambridge Drive",
+      "rawType": "FSTR",
+      "typeCode": "FSTR",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E04,E11,E12,E13,L01,L04,EC12,204,205,220",
+      "units": "E04,E11,E12,E13,L01,L04,EC12,204,205,220",
+      "unitCount": "10",
+      "primaryTopic": "FSTR",
+      "commandUnits": "220,204,205",
+      "dedupeKey": "INCIDENT-4000695"
+    }
   }
 ]
