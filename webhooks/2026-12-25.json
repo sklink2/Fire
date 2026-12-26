@@ -3232,5 +3232,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4000837"
     }
+  },
+  {
+    "runNumber": "4000838",
+    "rawCode": "FNGL",
+    "timestamp": "2026-12-25T21:44:03.544752-05:00",
+    "address": "2008 Cambridge Drive",
+    "extra": {
+      "incidentNumber": "4000838",
+      "run_id": "4000838",
+      "address": "2008 Cambridge Drive",
+      "rawType": "FNGL",
+      "typeCode": "FNGL",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E14,E20,L04,EC10,204,220",
+      "units": "E14,E20,L04,EC10,204,220",
+      "unitCount": "6",
+      "primaryTopic": "FNGL",
+      "commandUnits": "220,204",
+      "dedupeKey": "INCIDENT-4000838"
+    }
   }
 ]
