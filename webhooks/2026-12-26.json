@@ -2022,5 +2022,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4000940"
     }
+  },
+  {
+    "runNumber": "4000942",
+    "rawCode": "MED",
+    "timestamp": "2026-12-26T13:19:43.441681-05:00",
+    "address": "3500 Block Bold Bidder Drive",
+    "extra": {
+      "incidentNumber": "4000942",
+      "run_id": "4000942",
+      "address": "3500 Block Bold Bidder Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC2",
+      "units": "EC2",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4000942"
+    }
   }
 ]
