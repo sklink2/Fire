@@ -1978,5 +1978,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4000938"
     }
+  },
+  {
+    "runNumber": "4000941",
+    "rawCode": "FINV",
+    "timestamp": "2026-12-26T13:17:23.116490-05:00",
+    "address": "2200 Tracery Oaks Drive",
+    "extra": {
+      "incidentNumber": "4000941",
+      "run_id": "4000941",
+      "address": "2200 Tracery Oaks Drive",
+      "rawType": "FINV",
+      "typeCode": "FINV",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E11,L04",
+      "units": "E11,L04",
+      "unitCount": "2",
+      "primaryTopic": "FINV",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4000941"
+    }
   }
 ]
