@@ -3056,5 +3056,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4000987"
     }
+  },
+  {
+    "runNumber": "4000988",
+    "rawCode": "MED",
+    "timestamp": "2026-12-26T18:46:24.109227-05:00",
+    "address": "400 Block Mcconnells Trce",
+    "extra": {
+      "incidentNumber": "4000988",
+      "run_id": "4000988",
+      "address": "400 Block Mcconnells Trce",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "T1,EC22",
+      "units": "T1,EC22",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4000988"
+    }
   }
 ]
