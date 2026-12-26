@@ -2308,5 +2308,27 @@
       "commandUnits": "203",
       "dedupeKey": "INCIDENT-4000954"
     }
+  },
+  {
+    "runNumber": "4000956",
+    "rawCode": "MED",
+    "timestamp": "2026-12-26T15:28:04.051362-05:00",
+    "address": "3800 Block Camelot Drive",
+    "extra": {
+      "incidentNumber": "4000956",
+      "run_id": "4000956",
+      "address": "3800 Block Camelot Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC9",
+      "units": "EC9",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4000956"
+    }
   }
 ]
