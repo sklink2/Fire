@@ -2286,5 +2286,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4000953"
     }
+  },
+  {
+    "runNumber": "4000954",
+    "rawCode": "FFIA",
+    "timestamp": "2026-12-26T15:23:23.689655-05:00",
+    "address": "933 Effie Road",
+    "extra": {
+      "incidentNumber": "4000954",
+      "run_id": "4000954",
+      "address": "933 Effie Road",
+      "rawType": "FFIA",
+      "typeCode": "FFIA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E04,E10,L03,203",
+      "units": "E04,E10,L03,203",
+      "unitCount": "4",
+      "primaryTopic": "FFIA",
+      "commandUnits": "203",
+      "dedupeKey": "INCIDENT-4000954"
+    }
   }
 ]
