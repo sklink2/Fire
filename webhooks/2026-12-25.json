@@ -2880,5 +2880,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4000822"
     }
+  },
+  {
+    "runNumber": "4000823",
+    "rawCode": "MED",
+    "timestamp": "2026-12-25T20:03:42.888243-05:00",
+    "address": "200 Block Eastin Road",
+    "extra": {
+      "incidentNumber": "4000823",
+      "run_id": "4000823",
+      "address": "200 Block Eastin Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E02,EC3",
+      "units": "E02,EC3",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4000823"
+    }
   }
 ]
