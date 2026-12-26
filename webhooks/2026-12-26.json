@@ -86,5 +86,27 @@
       "commandUnits": "204",
       "dedupeKey": "INCIDENT-4000853"
     }
+  },
+  {
+    "runNumber": "4000854",
+    "rawCode": "MED",
+    "timestamp": "2026-12-26T01:00:03.543629-05:00",
+    "address": "600 Block Tower Plz",
+    "extra": {
+      "incidentNumber": "4000854",
+      "run_id": "4000854",
+      "address": "600 Block Tower Plz",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC1",
+      "units": "EC1",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4000854"
+    }
   }
 ]
