@@ -1340,5 +1340,27 @@
       "commandUnits": "204",
       "dedupeKey": "INCIDENT-4000910"
     }
+  },
+  {
+    "runNumber": "4000911",
+    "rawCode": "MED",
+    "timestamp": "2026-12-26T10:41:02.628228-05:00",
+    "address": "3600 Block Olympia Circle",
+    "extra": {
+      "incidentNumber": "4000911",
+      "run_id": "4000911",
+      "address": "3600 Block Olympia Circle",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E16,EC13",
+      "units": "E16,EC13",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4000911"
+    }
   }
 ]
