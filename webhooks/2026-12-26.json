@@ -1802,5 +1802,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4000930"
     }
+  },
+  {
+    "runNumber": "4000932",
+    "rawCode": "MED",
+    "timestamp": "2026-12-26T12:42:23.319760-05:00",
+    "address": "1000 Block Patricia Lane",
+    "extra": {
+      "incidentNumber": "4000932",
+      "run_id": "4000932",
+      "address": "1000 Block Patricia Lane",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E10,EC10",
+      "units": "E10,EC10",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4000932"
+    }
   }
 ]
