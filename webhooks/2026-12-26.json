@@ -328,5 +328,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4000865"
     }
+  },
+  {
+    "runNumber": "4000864",
+    "rawCode": "MED",
+    "timestamp": "2026-12-26T02:17:03.053871-05:00",
+    "address": "500 Block Chestnut Street",
+    "extra": {
+      "incidentNumber": "4000864",
+      "run_id": "4000864",
+      "address": "500 Block Chestnut Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E01,EC1",
+      "units": "E01,EC1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4000864"
+    }
   }
 ]
