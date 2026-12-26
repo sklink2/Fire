@@ -1142,5 +1142,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4000901"
     }
+  },
+  {
+    "runNumber": "4000900",
+    "rawCode": "FINV",
+    "timestamp": "2026-12-26T09:42:43.693191-05:00",
+    "address": "171 Bradley Lane",
+    "extra": {
+      "incidentNumber": "4000900",
+      "run_id": "4000900",
+      "address": "171 Bradley Lane",
+      "rawType": "FINV",
+      "typeCode": "FINV",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E24",
+      "units": "E24",
+      "unitCount": "1",
+      "primaryTopic": "FINV",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4000900"
+    }
   }
 ]
