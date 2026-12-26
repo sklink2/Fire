@@ -1582,5 +1582,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4000921"
     }
+  },
+  {
+    "runNumber": "4000922",
+    "rawCode": "FNGL",
+    "timestamp": "2026-12-26T11:37:03.428199-05:00",
+    "address": "425 Speigle Street",
+    "extra": {
+      "incidentNumber": "4000922",
+      "run_id": "4000922",
+      "address": "425 Speigle Street",
+      "rawType": "FNGL",
+      "typeCode": "FNGL",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E04,E10,L01,EC10,205,220",
+      "units": "E04,E10,L01,EC10,205,220",
+      "unitCount": "6",
+      "primaryTopic": "FNGL",
+      "commandUnits": "220,205",
+      "dedupeKey": "INCIDENT-4000922"
+    }
   }
 ]
