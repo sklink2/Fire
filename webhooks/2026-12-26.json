@@ -1120,5 +1120,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4000902"
     }
+  },
+  {
+    "runNumber": "4000901",
+    "rawCode": "MED",
+    "timestamp": "2026-12-26T09:42:43.643013-05:00",
+    "address": "1300 Block Centre Parkway",
+    "extra": {
+      "incidentNumber": "4000901",
+      "run_id": "4000901",
+      "address": "1300 Block Centre Parkway",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC4",
+      "units": "EC4",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4000901"
+    }
   }
 ]
