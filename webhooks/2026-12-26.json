@@ -1164,5 +1164,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4000900"
     }
+  },
+  {
+    "runNumber": "4000903",
+    "rawCode": "MED",
+    "timestamp": "2026-12-26T09:52:02.238619-05:00",
+    "address": "100 Block Trade Street",
+    "extra": {
+      "incidentNumber": "4000903",
+      "run_id": "4000903",
+      "address": "100 Block Trade Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC6",
+      "units": "EC6",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4000903"
+    }
   }
 ]
