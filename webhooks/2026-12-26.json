@@ -2880,5 +2880,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4000979"
     }
+  },
+  {
+    "runNumber": "4000980",
+    "rawCode": "MED",
+    "timestamp": "2026-12-26T18:20:44.109990-05:00",
+    "address": "1800 Block Newtown Pike",
+    "extra": {
+      "incidentNumber": "4000980",
+      "run_id": "4000980",
+      "address": "1800 Block Newtown Pike",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E10,EC6,203,241,RS1",
+      "units": "E10,EC6,203,241,RS1",
+      "unitCount": "5",
+      "primaryTopic": "LARGE_RESPONSE",
+      "commandUnits": "241,203",
+      "dedupeKey": "INCIDENT-4000980"
+    }
   }
 ]
