@@ -1318,5 +1318,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001085"
     }
+  },
+  {
+    "runNumber": "4001086",
+    "rawCode": "FSTR",
+    "timestamp": "2026-12-27T09:54:04.140052-05:00",
+    "address": "2661 Trailwood Lane",
+    "extra": {
+      "incidentNumber": "4001086",
+      "run_id": "4001086",
+      "address": "2661 Trailwood Lane",
+      "rawType": "FSTR",
+      "typeCode": "FSTR",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E08,E10,E13,E24,L01,L03,EC6,203,205,220,241,RS1",
+      "units": "E08,E10,E13,E24,L01,L03,EC6,203,205,220,241,RS1",
+      "unitCount": "12",
+      "primaryTopic": "FSTR",
+      "commandUnits": "241,220,203,205",
+      "dedupeKey": "INCIDENT-4001086"
+    }
   }
 ]
