@@ -416,5 +416,27 @@
       "commandUnits": "205",
       "dedupeKey": "INCIDENT-4001045"
     }
+  },
+  {
+    "runNumber": "4001046",
+    "rawCode": "MED",
+    "timestamp": "2026-12-27T02:37:44.137080-05:00",
+    "address": "3500 Block Pimlico Parkway",
+    "extra": {
+      "incidentNumber": "4001046",
+      "run_id": "4001046",
+      "address": "3500 Block Pimlico Parkway",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC13",
+      "units": "EC13",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001046"
+    }
   }
 ]
