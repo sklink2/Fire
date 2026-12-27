@@ -394,5 +394,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001044"
     }
+  },
+  {
+    "runNumber": "4001045",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-27T02:35:24.848509-05:00",
+    "address": "231 Walton Avenue",
+    "extra": {
+      "incidentNumber": "4001045",
+      "run_id": "4001045",
+      "address": "231 Walton Avenue",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E01,E05,L01,205",
+      "units": "E01,E05,L01,205",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-4001045"
+    }
   }
 ]
