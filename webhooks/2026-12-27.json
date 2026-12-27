@@ -1010,5 +1010,27 @@
       "commandUnits": "205",
       "dedupeKey": "INCIDENT-4001071"
     }
+  },
+  {
+    "runNumber": "4001072",
+    "rawCode": "FLIFT",
+    "timestamp": "2026-12-27T07:31:43.368087-05:00",
+    "address": "701 Liberty Ridge Lane",
+    "extra": {
+      "incidentNumber": "4001072",
+      "run_id": "4001072",
+      "address": "701 Liberty Ridge Lane",
+      "rawType": "FLIFT",
+      "typeCode": "FLIFT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E21",
+      "units": "E21",
+      "unitCount": "1",
+      "primaryTopic": "FLIFT",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001072"
+    }
   }
 ]
