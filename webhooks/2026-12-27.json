@@ -196,5 +196,27 @@
       "commandUnits": "205",
       "dedupeKey": "INCIDENT-4001035"
     }
+  },
+  {
+    "runNumber": "4001037",
+    "rawCode": "MED",
+    "timestamp": "2026-12-27T01:48:43.649180-05:00",
+    "address": "1700 Block Cantrill Drive",
+    "extra": {
+      "incidentNumber": "4001037",
+      "run_id": "4001037",
+      "address": "1700 Block Cantrill Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC3",
+      "units": "EC3",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001037"
+    }
   }
 ]
