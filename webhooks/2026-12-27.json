@@ -1868,5 +1868,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001110"
     }
+  },
+  {
+    "runNumber": "4001111",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-27T12:39:44.334428-05:00",
+    "address": "449 Cromwell Way",
+    "extra": {
+      "incidentNumber": "4001111",
+      "run_id": "4001111",
+      "address": "449 Cromwell Way",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E15,E20,L04,204",
+      "units": "E15,E20,L04,204",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-4001111"
+    }
   }
 ]
