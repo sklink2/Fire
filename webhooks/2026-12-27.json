@@ -1032,5 +1032,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001072"
     }
+  },
+  {
+    "runNumber": "4001073",
+    "rawCode": "FELS",
+    "timestamp": "2026-12-27T07:34:03.632048-05:00",
+    "address": "1935 Stanton Way",
+    "extra": {
+      "incidentNumber": "4001073",
+      "run_id": "4001073",
+      "address": "1935 Stanton Way",
+      "rawType": "FELS",
+      "typeCode": "FELS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E08,L03,203",
+      "units": "E08,L03,203",
+      "unitCount": "3",
+      "primaryTopic": "FELS",
+      "commandUnits": "203",
+      "dedupeKey": "INCIDENT-4001073"
+    }
   }
 ]
