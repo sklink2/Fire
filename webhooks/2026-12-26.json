@@ -3320,5 +3320,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4000999"
     }
+  },
+  {
+    "runNumber": "4001000",
+    "rawCode": "FNGL",
+    "timestamp": "2026-12-26T20:24:24.168138-05:00",
+    "address": "3641 Rabbits Foot Trail",
+    "extra": {
+      "incidentNumber": "4001000",
+      "run_id": "4001000",
+      "address": "3641 Rabbits Foot Trail",
+      "rawType": "FNGL",
+      "typeCode": "FNGL",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E11,E20,L04,EC5,204,220",
+      "units": "E11,E20,L04,EC5,204,220",
+      "unitCount": "6",
+      "primaryTopic": "FNGL",
+      "commandUnits": "220,204",
+      "dedupeKey": "INCIDENT-4001000"
+    }
   }
 ]
