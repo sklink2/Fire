@@ -1472,5 +1472,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001091"
     }
+  },
+  {
+    "runNumber": "4001093",
+    "rawCode": "MED",
+    "timestamp": "2026-12-27T11:04:04.990453-05:00",
+    "address": "200 Block Twelfth Street",
+    "extra": {
+      "incidentNumber": "4001093",
+      "run_id": "4001093",
+      "address": "200 Block Twelfth Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E08,EC3",
+      "units": "E08,EC3",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001093"
+    }
   }
 ]
