@@ -2396,5 +2396,27 @@
       "commandUnits": "205",
       "dedupeKey": "INCIDENT-4001135"
     }
+  },
+  {
+    "runNumber": "4001134",
+    "rawCode": "MED",
+    "timestamp": "2026-12-27T15:20:45.315495-05:00",
+    "address": "100 Block W Tiverton Way",
+    "extra": {
+      "incidentNumber": "4001134",
+      "run_id": "4001134",
+      "address": "100 Block W Tiverton Way",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E15,EC4,241",
+      "units": "E15,EC4,241",
+      "unitCount": "3",
+      "primaryTopic": "MED",
+      "commandUnits": "241",
+      "dedupeKey": "INCIDENT-4001134"
+    }
   }
 ]
