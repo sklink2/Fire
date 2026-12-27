@@ -2946,5 +2946,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001159"
     }
+  },
+  {
+    "runNumber": "4001160",
+    "rawCode": "FNGL",
+    "timestamp": "2026-12-27T17:54:44.996251-05:00",
+    "address": "392 Hermitage Drive",
+    "extra": {
+      "incidentNumber": "4001160",
+      "run_id": "4001160",
+      "address": "392 Hermitage Drive",
+      "rawType": "FNGL",
+      "typeCode": "FNGL",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E02,E08,L05,EC8,201,220",
+      "units": "E02,E08,L05,EC8,201,220",
+      "unitCount": "6",
+      "primaryTopic": "FNGL",
+      "commandUnits": "220,201",
+      "dedupeKey": "INCIDENT-4001160"
+    }
   }
 ]
