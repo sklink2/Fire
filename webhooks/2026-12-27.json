@@ -1890,5 +1890,27 @@
       "commandUnits": "204",
       "dedupeKey": "INCIDENT-4001111"
     }
+  },
+  {
+    "runNumber": "4001112",
+    "rawCode": "MED",
+    "timestamp": "2026-12-27T12:44:25.174964-05:00",
+    "address": "300 Block Roosevelt Boulevard",
+    "extra": {
+      "incidentNumber": "4001112",
+      "run_id": "4001112",
+      "address": "300 Block Roosevelt Boulevard",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC10",
+      "units": "EC10",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001112"
+    }
   }
 ]
