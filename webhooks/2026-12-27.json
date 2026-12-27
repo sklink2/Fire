@@ -2418,5 +2418,27 @@
       "commandUnits": "241",
       "dedupeKey": "INCIDENT-4001134"
     }
+  },
+  {
+    "runNumber": "4001136",
+    "rawCode": "FVEA",
+    "timestamp": "2026-12-27T15:23:05.624992-05:00",
+    "address": "W Fourth Street & Jefferson Street",
+    "extra": {
+      "incidentNumber": "4001136",
+      "run_id": "4001136",
+      "address": "W Fourth Street & Jefferson Street",
+      "rawType": "FVEA",
+      "typeCode": "FVEA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E04,EC1",
+      "units": "E04,EC1",
+      "unitCount": "2",
+      "primaryTopic": "FVEA",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001136"
+    }
   }
 ]
