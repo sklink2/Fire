@@ -3584,5 +3584,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001008"
     }
+  },
+  {
+    "runNumber": "4001011",
+    "rawCode": "MED",
+    "timestamp": "2026-12-26T21:27:23.322561-05:00",
+    "address": "200 Block Darenia Lane",
+    "extra": {
+      "incidentNumber": "4001011",
+      "run_id": "4001011",
+      "address": "200 Block Darenia Lane",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E24,EC3",
+      "units": "E24,EC3",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001011"
+    }
   }
 ]
