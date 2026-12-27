@@ -2220,5 +2220,27 @@
       "commandUnits": "220,204",
       "dedupeKey": "INCIDENT-4001126"
     }
+  },
+  {
+    "runNumber": "4001127",
+    "rawCode": "MED",
+    "timestamp": "2026-12-27T14:43:24.138849-05:00",
+    "address": "200 Block Ruccio Way",
+    "extra": {
+      "incidentNumber": "4001127",
+      "run_id": "4001127",
+      "address": "200 Block Ruccio Way",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC9",
+      "units": "EC9",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001127"
+    }
   }
 ]
