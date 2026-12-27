@@ -3694,5 +3694,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001013"
     }
+  },
+  {
+    "runNumber": "4001015",
+    "rawCode": "MED",
+    "timestamp": "2026-12-26T22:07:03.828965-05:00",
+    "address": "200 Block E Third Street",
+    "extra": {
+      "incidentNumber": "4001015",
+      "run_id": "4001015",
+      "address": "200 Block E Third Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E01",
+      "units": "E01",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001015"
+    }
   }
 ]
