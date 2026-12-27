@@ -3606,5 +3606,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001011"
     }
+  },
+  {
+    "runNumber": "4001012",
+    "rawCode": "MED",
+    "timestamp": "2026-12-26T21:41:24.089733-05:00",
+    "address": "900 Block Valley Avenue",
+    "extra": {
+      "incidentNumber": "4001012",
+      "run_id": "4001012",
+      "address": "900 Block Valley Avenue",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC10,CRT1",
+      "units": "EC10,CRT1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001012"
+    }
   }
 ]
