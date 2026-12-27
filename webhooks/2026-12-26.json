@@ -3936,5 +3936,27 @@
       "commandUnits": "205",
       "dedupeKey": "INCIDENT-4001026"
     }
+  },
+  {
+    "runNumber": "4001025",
+    "rawCode": "MED",
+    "timestamp": "2026-12-26T23:59:04.629698-05:00",
+    "address": "2100 Block Sallee Drive",
+    "extra": {
+      "incidentNumber": "4001025",
+      "run_id": "4001025",
+      "address": "2100 Block Sallee Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E20,EC5",
+      "units": "E20,EC5",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001025"
+    }
   }
 ]
