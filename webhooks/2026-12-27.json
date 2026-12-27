@@ -900,5 +900,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001067"
     }
+  },
+  {
+    "runNumber": "4001067",
+    "rawCode": "FVAJ",
+    "timestamp": "2026-12-27T06:56:43.533665-05:00",
+    "address": "Greendale Road & Mercer Road",
+    "extra": {
+      "incidentNumber": "4001067",
+      "run_id": "4001067",
+      "address": "Greendale Road & Mercer Road",
+      "rawType": "FVAJ",
+      "typeCode": "FVAJ",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E24,L03,EC5,203,241,RS1",
+      "units": "E24,L03,EC5,203,241,RS1",
+      "unitCount": "6",
+      "primaryTopic": "FVAJ",
+      "commandUnits": "241,203",
+      "dedupeKey": "INCIDENT-4001067"
+    }
   }
 ]
