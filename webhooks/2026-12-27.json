@@ -2176,5 +2176,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001123"
     }
+  },
+  {
+    "runNumber": "4001125",
+    "rawCode": "FFIA",
+    "timestamp": "2026-12-27T14:36:25.815096-05:00",
+    "address": "3417 Milam Lane",
+    "extra": {
+      "incidentNumber": "4001125",
+      "run_id": "4001125",
+      "address": "3417 Milam Lane",
+      "rawType": "FFIA",
+      "typeCode": "FFIA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E07,E22,L07,202",
+      "units": "E07,E22,L07,202",
+      "unitCount": "4",
+      "primaryTopic": "FFIA",
+      "commandUnits": "202",
+      "dedupeKey": "INCIDENT-4001125"
+    }
   }
 ]
