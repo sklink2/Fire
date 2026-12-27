@@ -3298,5 +3298,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4000996"
     }
+  },
+  {
+    "runNumber": "4000999",
+    "rawCode": "MED",
+    "timestamp": "2026-12-26T20:17:24.377922-05:00",
+    "address": "2000 Block Garden Springs Drive",
+    "extra": {
+      "incidentNumber": "4000999",
+      "run_id": "4000999",
+      "address": "2000 Block Garden Springs Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC12,EC5",
+      "units": "EC12,EC5",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4000999"
+    }
   }
 ]
