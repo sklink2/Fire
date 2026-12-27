@@ -2198,5 +2198,27 @@
       "commandUnits": "202",
       "dedupeKey": "INCIDENT-4001125"
     }
+  },
+  {
+    "runNumber": "4001126",
+    "rawCode": "FNGL",
+    "timestamp": "2026-12-27T14:41:05.393340-05:00",
+    "address": "640 Montclair Drive",
+    "extra": {
+      "incidentNumber": "4001126",
+      "run_id": "4001126",
+      "address": "640 Montclair Drive",
+      "rawType": "FNGL",
+      "typeCode": "FNGL",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E05,E06,L02,EC4,204,220",
+      "units": "E05,E06,L02,EC4,204,220",
+      "unitCount": "6",
+      "primaryTopic": "FNGL",
+      "commandUnits": "220,204",
+      "dedupeKey": "INCIDENT-4001126"
+    }
   }
 ]
