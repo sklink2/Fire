@@ -3914,5 +3914,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001023"
     }
+  },
+  {
+    "runNumber": "4001026",
+    "rawCode": "FELF",
+    "timestamp": "2026-12-26T23:59:04.254988-05:00",
+    "address": "115 W Loudon Avenue",
+    "extra": {
+      "incidentNumber": "4001026",
+      "run_id": "4001026",
+      "address": "115 W Loudon Avenue",
+      "rawType": "FELF",
+      "typeCode": "FELF",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E01,E08,L01,205",
+      "units": "E01,E08,L01,205",
+      "unitCount": "4",
+      "primaryTopic": "FELF",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-4001026"
+    }
   }
 ]
