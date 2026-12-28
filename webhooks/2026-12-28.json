@@ -3518,5 +3518,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001366"
     }
+  },
+  {
+    "runNumber": "4001368",
+    "rawCode": "FNGL",
+    "timestamp": "2026-12-28T17:17:05.905097-05:00",
+    "address": "1003 N Limestone",
+    "extra": {
+      "incidentNumber": "4001368",
+      "run_id": "4001368",
+      "address": "1003 N Limestone",
+      "rawType": "FNGL",
+      "typeCode": "FNGL",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E02,E08,L01,EC3,205,220",
+      "units": "E02,E08,L01,EC3,205,220",
+      "unitCount": "6",
+      "primaryTopic": "FNGL",
+      "commandUnits": "220,205",
+      "dedupeKey": "INCIDENT-4001368"
+    }
   }
 ]
