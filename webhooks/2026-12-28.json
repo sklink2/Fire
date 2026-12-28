@@ -1054,5 +1054,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001258"
     }
+  },
+  {
+    "runNumber": "4001257",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-28T08:32:04.679715-05:00",
+    "address": "2050 Versailles Road",
+    "extra": {
+      "incidentNumber": "4001257",
+      "run_id": "4001257",
+      "address": "2050 Versailles Road",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E11,E14,L04,204",
+      "units": "E11,E14,L04,204",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-4001257"
+    }
   }
 ]
