@@ -570,5 +570,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001238"
     }
+  },
+  {
+    "runNumber": "4001240",
+    "rawCode": "FSMO",
+    "timestamp": "2026-12-28T06:09:44.259709-05:00",
+    "address": "337 S Broadway Park",
+    "extra": {
+      "incidentNumber": "4001240",
+      "run_id": "4001240",
+      "address": "337 S Broadway Park",
+      "rawType": "FSMO",
+      "typeCode": "FSMO",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E06,E11,L01,204",
+      "units": "E06,E11,L01,204",
+      "unitCount": "4",
+      "primaryTopic": "FSMO",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-4001240"
+    }
   }
 ]
