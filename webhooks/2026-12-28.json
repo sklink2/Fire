@@ -3034,5 +3034,27 @@
       "commandUnits": "220",
       "dedupeKey": "INCIDENT-4001343"
     }
+  },
+  {
+    "runNumber": "4001346",
+    "rawCode": "MED",
+    "timestamp": "2026-12-28T15:48:25.404105-05:00",
+    "address": "3700 Block Appian Way",
+    "extra": {
+      "incidentNumber": "4001346",
+      "run_id": "4001346",
+      "address": "3700 Block Appian Way",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E22,EC13",
+      "units": "E22,EC13",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001346"
+    }
   }
 ]
