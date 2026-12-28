@@ -3870,5 +3870,27 @@
       "commandUnits": "220,201",
       "dedupeKey": "INCIDENT-4001382"
     }
+  },
+  {
+    "runNumber": "4001383",
+    "rawCode": "FSMO",
+    "timestamp": "2026-12-28T18:38:45.474247-05:00",
+    "address": "408 Pennsylvania Court",
+    "extra": {
+      "incidentNumber": "4001383",
+      "run_id": "4001383",
+      "address": "408 Pennsylvania Court",
+      "rawType": "FSMO",
+      "typeCode": "FSMO",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E05,E06,L02,205",
+      "units": "E05,E06,L02,205",
+      "unitCount": "4",
+      "primaryTopic": "FSMO",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-4001383"
+    }
   }
 ]
