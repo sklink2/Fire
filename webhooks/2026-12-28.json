@@ -614,5 +614,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001239"
     }
+  },
+  {
+    "runNumber": "4001240",
+    "rawCode": "FSTR",
+    "timestamp": "2026-12-28T06:16:45.151270-05:00",
+    "address": "337 S Broadway Park",
+    "extra": {
+      "incidentNumber": "4001240",
+      "run_id": "4001240",
+      "address": "337 S Broadway Park",
+      "rawType": "FSTR",
+      "typeCode": "FSTR",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E04,E06,E11,E12,L01,L02,EC12,204,205,220,241,RS1",
+      "units": "E04,E06,E11,E12,L01,L02,EC12,204,205,220,241,RS1",
+      "unitCount": "12",
+      "primaryTopic": "FSTR",
+      "commandUnits": "241,220,204,205",
+      "dedupeKey": "INCIDENT-4001240"
+    }
   }
 ]
