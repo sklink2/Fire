@@ -3958,5 +3958,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001204"
     }
+  },
+  {
+    "runNumber": "4001206",
+    "rawCode": "FNGL",
+    "timestamp": "2026-12-27T22:48:44.918797-05:00",
+    "address": "1437 Huntsville Drive",
+    "extra": {
+      "incidentNumber": "4001206",
+      "run_id": "4001206",
+      "address": "1437 Huntsville Drive",
+      "rawType": "FNGL",
+      "typeCode": "FNGL",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E02,E08,L05,EC8,201,220",
+      "units": "E02,E08,L05,EC8,201,220",
+      "unitCount": "6",
+      "primaryTopic": "FNGL",
+      "commandUnits": "220,201",
+      "dedupeKey": "INCIDENT-4001206"
+    }
   }
 ]
