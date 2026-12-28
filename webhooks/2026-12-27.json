@@ -3232,5 +3232,27 @@
       "commandUnits": "241",
       "dedupeKey": "INCIDENT-4001172"
     }
+  },
+  {
+    "runNumber": "4001169",
+    "rawCode": "MED",
+    "timestamp": "2026-12-27T19:09:24.992724-05:00",
+    "address": "2800 Block Winter Garden",
+    "extra": {
+      "incidentNumber": "4001169",
+      "run_id": "4001169",
+      "address": "2800 Block Winter Garden",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E16,EC13",
+      "units": "E16,EC13",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001169"
+    }
   }
 ]
