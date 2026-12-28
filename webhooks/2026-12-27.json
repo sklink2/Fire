@@ -3826,5 +3826,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001199"
     }
+  },
+  {
+    "runNumber": "4001200",
+    "rawCode": "MED",
+    "timestamp": "2026-12-27T21:48:05.412446-05:00",
+    "address": "500 Block S Broadway",
+    "extra": {
+      "incidentNumber": "4001200",
+      "run_id": "4001200",
+      "address": "500 Block S Broadway",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "RS1",
+      "units": "RS1",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001200"
+    }
   }
 ]
