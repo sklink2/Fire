@@ -3210,5 +3210,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001171"
     }
+  },
+  {
+    "runNumber": "4001172",
+    "rawCode": "FVEA",
+    "timestamp": "2026-12-27T19:09:24.902046-05:00",
+    "address": "N Limestone & Glenn Place",
+    "extra": {
+      "incidentNumber": "4001172",
+      "run_id": "4001172",
+      "address": "N Limestone & Glenn Place",
+      "rawType": "FVEA",
+      "typeCode": "FVEA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E01,EC1,241",
+      "units": "E01,EC1,241",
+      "unitCount": "3",
+      "primaryTopic": "FVEA",
+      "commandUnits": "241",
+      "dedupeKey": "INCIDENT-4001172"
+    }
   }
 ]
