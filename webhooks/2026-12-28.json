@@ -394,5 +394,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001230"
     }
+  },
+  {
+    "runNumber": "4001231",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-28T04:29:25.098767-05:00",
+    "address": "2250 Leestown Road",
+    "extra": {
+      "incidentNumber": "4001231",
+      "run_id": "4001231",
+      "address": "2250 Leestown Road",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E13,E24,L03,203",
+      "units": "E13,E24,L03,203",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "203",
+      "dedupeKey": "INCIDENT-4001231"
+    }
   }
 ]
