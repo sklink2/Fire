@@ -1868,5 +1868,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001293"
     }
+  },
+  {
+    "runNumber": "4001295",
+    "rawCode": "MED",
+    "timestamp": "2026-12-28T12:18:25.931858-05:00",
+    "address": "200 Block Masterson Station Drive",
+    "extra": {
+      "incidentNumber": "4001295",
+      "run_id": "4001295",
+      "address": "200 Block Masterson Station Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "T1,EC12",
+      "units": "T1,EC12",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001295"
+    }
   }
 ]
