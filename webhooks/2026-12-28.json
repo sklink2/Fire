@@ -3914,5 +3914,27 @@
       "commandUnits": "201",
       "dedupeKey": "INCIDENT-4001384"
     }
+  },
+  {
+    "runNumber": "4001385",
+    "rawCode": "MED",
+    "timestamp": "2026-12-28T18:48:05.747825-05:00",
+    "address": "600 Block Hidden Point Drive",
+    "extra": {
+      "incidentNumber": "4001385",
+      "run_id": "4001385",
+      "address": "600 Block Hidden Point Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E16,EC2",
+      "units": "E16,EC2",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001385"
+    }
   }
 ]
