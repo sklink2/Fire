@@ -3540,5 +3540,27 @@
       "commandUnits": "220,205",
       "dedupeKey": "INCIDENT-4001368"
     }
+  },
+  {
+    "runNumber": "4001369",
+    "rawCode": "MED",
+    "timestamp": "2026-12-28T17:26:24.881337-05:00",
+    "address": "100 Block N Eagle Creek Drive",
+    "extra": {
+      "incidentNumber": "4001369",
+      "run_id": "4001369",
+      "address": "100 Block N Eagle Creek Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC2",
+      "units": "EC2",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001369"
+    }
   }
 ]
