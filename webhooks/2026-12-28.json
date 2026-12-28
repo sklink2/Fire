@@ -2220,5 +2220,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001304"
     }
+  },
+  {
+    "runNumber": "4001309",
+    "rawCode": "FVEA",
+    "timestamp": "2026-12-28T13:02:45.962610-05:00",
+    "address": "1645 Liberty Road",
+    "extra": {
+      "incidentNumber": "4001309",
+      "run_id": "4001309",
+      "address": "1645 Liberty Road",
+      "rawType": "FVEA",
+      "typeCode": "FVEA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E02,EC2",
+      "units": "E02,EC2",
+      "unitCount": "2",
+      "primaryTopic": "FVEA",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001309"
+    }
   }
 ]
