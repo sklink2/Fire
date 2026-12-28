@@ -1934,5 +1934,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001296"
     }
+  },
+  {
+    "runNumber": "4001297",
+    "rawCode": "FELS",
+    "timestamp": "2026-12-28T12:25:24.983617-05:00",
+    "address": "310 S Limestone",
+    "extra": {
+      "incidentNumber": "4001297",
+      "run_id": "4001297",
+      "address": "310 S Limestone",
+      "rawType": "FELS",
+      "typeCode": "FELS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "L01,204,RS1",
+      "units": "L01,204,RS1",
+      "unitCount": "3",
+      "primaryTopic": "FELS",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-4001297"
+    }
   }
 ]
