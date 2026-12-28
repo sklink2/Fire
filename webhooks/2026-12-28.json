@@ -2528,5 +2528,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001323"
     }
+  },
+  {
+    "runNumber": "4001322",
+    "rawCode": "MED",
+    "timestamp": "2026-12-28T13:51:44.208613-05:00",
+    "address": "200 Block Ruccio Way",
+    "extra": {
+      "incidentNumber": "4001322",
+      "run_id": "4001322",
+      "address": "200 Block Ruccio Way",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC5,CRT1",
+      "units": "EC5,CRT1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001322"
+    }
   }
 ]
