@@ -3166,5 +3166,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001169"
     }
+  },
+  {
+    "runNumber": "4001170",
+    "rawCode": "FNGL",
+    "timestamp": "2026-12-27T19:02:25.750161-05:00",
+    "address": "602 Wichita Drive",
+    "extra": {
+      "incidentNumber": "4001170",
+      "run_id": "4001170",
+      "address": "602 Wichita Drive",
+      "rawType": "FNGL",
+      "typeCode": "FNGL",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E12,E20,L04,EC12,204,220",
+      "units": "E12,E20,L04,EC12,204,220",
+      "unitCount": "6",
+      "primaryTopic": "FNGL",
+      "commandUnits": "220,204",
+      "dedupeKey": "INCIDENT-4001170"
+    }
   }
 ]
