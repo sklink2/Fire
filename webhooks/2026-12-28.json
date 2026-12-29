@@ -4420,5 +4420,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001406"
     }
+  },
+  {
+    "runNumber": "4001407",
+    "rawCode": "FMIS",
+    "timestamp": "2026-12-28T21:50:06.472415-05:00",
+    "address": "604 Windflower Way",
+    "extra": {
+      "incidentNumber": "4001407",
+      "run_id": "4001407",
+      "address": "604 Windflower Way",
+      "rawType": "FMIS",
+      "typeCode": "FMIS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E24,203",
+      "units": "E24,203",
+      "unitCount": "2",
+      "primaryTopic": "FMIS",
+      "commandUnits": "203",
+      "dedupeKey": "INCIDENT-4001407"
+    }
   }
 ]
