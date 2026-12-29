@@ -4750,5 +4750,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001420"
     }
+  },
+  {
+    "runNumber": "4001421",
+    "rawCode": "FSMO",
+    "timestamp": "2026-12-28T23:35:06.502908-05:00",
+    "address": "3312 Keithshire Way",
+    "extra": {
+      "incidentNumber": "4001421",
+      "run_id": "4001421",
+      "address": "3312 Keithshire Way",
+      "rawType": "FSMO",
+      "typeCode": "FSMO",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E15,E20,L04,204",
+      "units": "E15,E20,L04,204",
+      "unitCount": "4",
+      "primaryTopic": "FSMO",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-4001421"
+    }
   }
 ]
