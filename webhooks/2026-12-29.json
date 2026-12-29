@@ -834,5 +834,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001461"
     }
+  },
+  {
+    "runNumber": "4001462",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-29T06:23:26.153924-05:00",
+    "address": "3130 Custer Drive",
+    "extra": {
+      "incidentNumber": "4001462",
+      "run_id": "4001462",
+      "address": "3130 Custer Drive",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E16,E21,L06,202",
+      "units": "E16,E21,L06,202",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "202",
+      "dedupeKey": "INCIDENT-4001462"
+    }
   }
 ]
