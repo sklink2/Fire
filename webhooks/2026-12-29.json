@@ -922,5 +922,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001465"
     }
+  },
+  {
+    "runNumber": "4001466",
+    "rawCode": "MED",
+    "timestamp": "2026-12-29T07:07:45.489774-05:00",
+    "address": "1500 Block Trent Boulevard",
+    "extra": {
+      "incidentNumber": "4001466",
+      "run_id": "4001466",
+      "address": "1500 Block Trent Boulevard",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E16,EC13",
+      "units": "E16,EC13",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001466"
+    }
   }
 ]
