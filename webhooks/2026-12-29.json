@@ -3408,5 +3408,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001578"
     }
+  },
+  {
+    "runNumber": "4001579",
+    "rawCode": "MED",
+    "timestamp": "2026-12-29T18:38:25.811493-05:00",
+    "address": "1800 Block Wayland Drive",
+    "extra": {
+      "incidentNumber": "4001579",
+      "run_id": "4001579",
+      "address": "1800 Block Wayland Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E08,EC3",
+      "units": "E08,EC3",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001579"
+    }
   }
 ]
