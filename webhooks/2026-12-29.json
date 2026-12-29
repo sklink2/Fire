@@ -702,5 +702,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001455"
     }
+  },
+  {
+    "runNumber": "4001456",
+    "rawCode": "MED",
+    "timestamp": "2026-12-29T05:48:25.098839-05:00",
+    "address": "100 Block Wilton Avenue",
+    "extra": {
+      "incidentNumber": "4001456",
+      "run_id": "4001456",
+      "address": "100 Block Wilton Avenue",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E13,EC10",
+      "units": "E13,EC10",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001456"
+    }
   }
 ]
