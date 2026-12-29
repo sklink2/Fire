@@ -1538,5 +1538,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001492"
     }
+  },
+  {
+    "runNumber": "4001494",
+    "rawCode": "FVIS",
+    "timestamp": "2026-12-29T09:58:04.959284-05:00",
+    "address": "721 N Broadway",
+    "extra": {
+      "incidentNumber": "4001494",
+      "run_id": "4001494",
+      "address": "721 N Broadway",
+      "rawType": "FVIS",
+      "typeCode": "FVIS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E01,E12,L01,EC3,205",
+      "units": "E01,E12,L01,EC3,205",
+      "unitCount": "5",
+      "primaryTopic": "FVIS",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-4001494"
+    }
   }
 ]
