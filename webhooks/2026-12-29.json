@@ -2968,5 +2968,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001558"
     }
+  },
+  {
+    "runNumber": "4001560",
+    "rawCode": "FCMS",
+    "timestamp": "2026-12-29T16:34:45.186783-05:00",
+    "address": "650 Golfview Drive",
+    "extra": {
+      "incidentNumber": "4001560",
+      "run_id": "4001560",
+      "address": "650 Golfview Drive",
+      "rawType": "FCMS",
+      "typeCode": "FCMS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E11,L02,204,220",
+      "units": "E11,L02,204,220",
+      "unitCount": "4",
+      "primaryTopic": "FCMS",
+      "commandUnits": "220,204",
+      "dedupeKey": "INCIDENT-4001560"
+    }
   }
 ]
