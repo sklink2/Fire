@@ -658,5 +658,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001453"
     }
+  },
+  {
+    "runNumber": "4001454",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-29T05:22:46.030417-05:00",
+    "address": "160 Avenue Of Champions",
+    "extra": {
+      "incidentNumber": "4001454",
+      "run_id": "4001454",
+      "address": "160 Avenue Of Champions",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E05,E06,L02,205",
+      "units": "E05,E06,L02,205",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-4001454"
+    }
   }
 ]
