@@ -4618,5 +4618,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001414"
     }
+  },
+  {
+    "runNumber": "4001415",
+    "rawCode": "MED",
+    "timestamp": "2026-12-28T22:48:26.467552-05:00",
+    "address": "600 Block Windflower Way",
+    "extra": {
+      "incidentNumber": "4001415",
+      "run_id": "4001415",
+      "address": "600 Block Windflower Way",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC3,203",
+      "units": "EC3,203",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "203",
+      "dedupeKey": "INCIDENT-4001415"
+    }
   }
 ]
