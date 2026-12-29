@@ -4332,5 +4332,27 @@
       "commandUnits": "201",
       "dedupeKey": "INCIDENT-4001402"
     }
+  },
+  {
+    "runNumber": "4001403",
+    "rawCode": "MED",
+    "timestamp": "2026-12-28T21:24:24.830138-05:00",
+    "address": "3200 Block Brighton Place Drive",
+    "extra": {
+      "incidentNumber": "4001403",
+      "run_id": "4001403",
+      "address": "3200 Block Brighton Place Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E21,EC11,EC2",
+      "units": "E21,EC11,EC2",
+      "unitCount": "3",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001403"
+    }
   }
 ]
