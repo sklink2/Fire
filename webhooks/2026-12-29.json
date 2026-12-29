@@ -1934,5 +1934,27 @@
       "commandUnits": "205",
       "dedupeKey": "INCIDENT-4001512"
     }
+  },
+  {
+    "runNumber": "4001511",
+    "rawCode": "MED",
+    "timestamp": "2026-12-29T11:31:25.736120-05:00",
+    "address": "1900 Block Fair Oaks Drive",
+    "extra": {
+      "incidentNumber": "4001511",
+      "run_id": "4001511",
+      "address": "1900 Block Fair Oaks Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E14,EC10",
+      "units": "E14,EC10",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001511"
+    }
   }
 ]
