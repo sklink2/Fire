@@ -3144,5 +3144,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001565"
     }
+  },
+  {
+    "runNumber": "4001567",
+    "rawCode": "MED",
+    "timestamp": "2026-12-29T17:12:06.096382-05:00",
+    "address": "2100 Block Manor Drive",
+    "extra": {
+      "incidentNumber": "4001567",
+      "run_id": "4001567",
+      "address": "2100 Block Manor Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC11,CRT1",
+      "units": "EC11,CRT1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001567"
+    }
   }
 ]
