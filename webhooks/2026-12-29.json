@@ -2616,5 +2616,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001544"
     }
+  },
+  {
+    "runNumber": "4001543",
+    "rawCode": "MED",
+    "timestamp": "2026-12-29T15:08:25.587585-05:00",
+    "address": "2600 Block Oakmont Court",
+    "extra": {
+      "incidentNumber": "4001543",
+      "run_id": "4001543",
+      "address": "2600 Block Oakmont Court",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E12,EC9,CRT1",
+      "units": "E12,EC9,CRT1",
+      "unitCount": "3",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001543"
+    }
   }
 ]
