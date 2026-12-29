@@ -416,5 +416,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001443"
     }
+  },
+  {
+    "runNumber": "4001442",
+    "rawCode": "MED",
+    "timestamp": "2026-12-29T03:21:26.156603-05:00",
+    "address": "2700 Block Richmond Road",
+    "extra": {
+      "incidentNumber": "4001442",
+      "run_id": "4001442",
+      "address": "2700 Block Richmond Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC2",
+      "units": "EC2",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001442"
+    }
   }
 ]
