@@ -2132,5 +2132,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001520"
     }
+  },
+  {
+    "runNumber": "4001521",
+    "rawCode": "FNGL",
+    "timestamp": "2026-12-29T12:25:06.436842-05:00",
+    "address": "1033 Gainesway Drive",
+    "extra": {
+      "incidentNumber": "4001521",
+      "run_id": "4001521",
+      "address": "1033 Gainesway Drive",
+      "rawType": "FNGL",
+      "typeCode": "FNGL",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E16,E22,L07,EC7,202,220",
+      "units": "E16,E22,L07,EC7,202,220",
+      "unitCount": "6",
+      "primaryTopic": "FNGL",
+      "commandUnits": "220,202",
+      "dedupeKey": "INCIDENT-4001521"
+    }
   }
 ]
