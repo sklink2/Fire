@@ -1648,5 +1648,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001499"
     }
+  },
+  {
+    "runNumber": "4001498",
+    "rawCode": "FELS",
+    "timestamp": "2026-12-29T10:19:06.377279-05:00",
+    "address": "1718 Alexandria Drive",
+    "extra": {
+      "incidentNumber": "4001498",
+      "run_id": "4001498",
+      "address": "1718 Alexandria Drive",
+      "rawType": "FELS",
+      "typeCode": "FELS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E13,L04,204",
+      "units": "E13,L04,204",
+      "unitCount": "3",
+      "primaryTopic": "FELS",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-4001498"
+    }
   }
 ]
