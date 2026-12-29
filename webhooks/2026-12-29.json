@@ -1670,5 +1670,27 @@
       "commandUnits": "204",
       "dedupeKey": "INCIDENT-4001498"
     }
+  },
+  {
+    "runNumber": "4001500",
+    "rawCode": "FLIFT",
+    "timestamp": "2026-12-29T10:30:45.761048-05:00",
+    "address": "750 Rose Street",
+    "extra": {
+      "incidentNumber": "4001500",
+      "run_id": "4001500",
+      "address": "750 Rose Street",
+      "rawType": "FLIFT",
+      "typeCode": "FLIFT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E06",
+      "units": "E06",
+      "unitCount": "1",
+      "primaryTopic": "FLIFT",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001500"
+    }
   }
 ]
