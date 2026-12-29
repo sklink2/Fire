@@ -1956,5 +1956,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001511"
     }
+  },
+  {
+    "runNumber": "4001514",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-29T11:40:45.632007-05:00",
+    "address": "1000 Export Street",
+    "extra": {
+      "incidentNumber": "4001514",
+      "run_id": "4001514",
+      "address": "1000 Export Street",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E04,E05,E12,L01,203",
+      "units": "E04,E05,E12,L01,203",
+      "unitCount": "5",
+      "primaryTopic": "FPRT",
+      "commandUnits": "203",
+      "dedupeKey": "INCIDENT-4001514"
+    }
   }
 ]
