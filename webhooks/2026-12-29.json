@@ -2286,5 +2286,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001526"
     }
+  },
+  {
+    "runNumber": "4001528",
+    "rawCode": "MED",
+    "timestamp": "2026-12-29T13:00:05.129419-05:00",
+    "address": "1100 Block Winchester Road",
+    "extra": {
+      "incidentNumber": "4001528",
+      "run_id": "4001528",
+      "address": "1100 Block Winchester Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E02,EC1",
+      "units": "E02,EC1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001528"
+    }
   }
 ]
