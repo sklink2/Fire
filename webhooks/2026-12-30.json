@@ -1076,5 +1076,27 @@
       "commandUnits": "241,220,203,204",
       "dedupeKey": "INCIDENT-4001662"
     }
+  },
+  {
+    "runNumber": "4001665",
+    "rawCode": "MED",
+    "timestamp": "2026-12-30T10:46:47.483833-05:00",
+    "address": "2700 Block Magnolia Springs Drive",
+    "extra": {
+      "incidentNumber": "4001665",
+      "run_id": "4001665",
+      "address": "2700 Block Magnolia Springs Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "T1,EC8",
+      "units": "T1,EC8",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001665"
+    }
   }
 ]
