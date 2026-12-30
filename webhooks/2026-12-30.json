@@ -2572,5 +2572,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001732"
     }
+  },
+  {
+    "runNumber": "4001733",
+    "rawCode": "FVIS",
+    "timestamp": "2026-12-30T16:39:06.824606-05:00",
+    "address": "1920 Stanton Way",
+    "extra": {
+      "incidentNumber": "4001733",
+      "run_id": "4001733",
+      "address": "1920 Stanton Way",
+      "rawType": "FVIS",
+      "typeCode": "FVIS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E08,E10,L03,EC1,203,RS1",
+      "units": "E08,E10,L03,EC1,203,RS1",
+      "unitCount": "6",
+      "primaryTopic": "FVIS",
+      "commandUnits": "203",
+      "dedupeKey": "INCIDENT-4001733"
+    }
   }
 ]
