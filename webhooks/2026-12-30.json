@@ -1208,5 +1208,27 @@
       "commandUnits": "205",
       "dedupeKey": "INCIDENT-4001669"
     }
+  },
+  {
+    "runNumber": "4001671",
+    "rawCode": "MED",
+    "timestamp": "2026-12-30T11:07:47.315201-05:00",
+    "address": "4400 Block Shagbark Court",
+    "extra": {
+      "incidentNumber": "4001671",
+      "run_id": "4001671",
+      "address": "4400 Block Shagbark Court",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "L07,EC11",
+      "units": "L07,EC11",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001671"
+    }
   }
 ]
