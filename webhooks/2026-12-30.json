@@ -1494,5 +1494,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001683"
     }
+  },
+  {
+    "runNumber": "4001684",
+    "rawCode": "FFIA",
+    "timestamp": "2026-12-30T12:50:26.584602-05:00",
+    "address": "3805 Rapid Run Drive",
+    "extra": {
+      "incidentNumber": "4001684",
+      "run_id": "4001684",
+      "address": "3805 Rapid Run Drive",
+      "rawType": "FFIA",
+      "typeCode": "FFIA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E16,E22,L07,202",
+      "units": "E16,E22,L07,202",
+      "unitCount": "4",
+      "primaryTopic": "FFIA",
+      "commandUnits": "202",
+      "dedupeKey": "INCIDENT-4001684"
+    }
   }
 ]
