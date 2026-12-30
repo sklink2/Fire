@@ -1054,5 +1054,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001663"
     }
+  },
+  {
+    "runNumber": "4001662",
+    "rawCode": "FSTR",
+    "timestamp": "2026-12-30T10:37:28.074076-05:00",
+    "address": "1625 Alexandria Drive",
+    "extra": {
+      "incidentNumber": "4001662",
+      "run_id": "4001662",
+      "address": "1625 Alexandria Drive",
+      "rawType": "FSTR",
+      "typeCode": "FSTR",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E12,E13,E14,E20,L03,L04,EC5,203,204,220,241,RS1",
+      "units": "E12,E13,E14,E20,L03,L04,EC5,203,204,220,241,RS1",
+      "unitCount": "12",
+      "primaryTopic": "FSTR",
+      "commandUnits": "241,220,203,204",
+      "dedupeKey": "INCIDENT-4001662"
+    }
   }
 ]
