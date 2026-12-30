@@ -724,5 +724,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001649"
     }
+  },
+  {
+    "runNumber": "4001648",
+    "rawCode": "FSMO",
+    "timestamp": "2026-12-30T08:17:26.994724-05:00",
+    "address": "625 Estrella Drive",
+    "extra": {
+      "incidentNumber": "4001648",
+      "run_id": "4001648",
+      "address": "625 Estrella Drive",
+      "rawType": "FSMO",
+      "typeCode": "FSMO",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E10,E24,L03,203",
+      "units": "E10,E24,L03,203",
+      "unitCount": "4",
+      "primaryTopic": "FSMO",
+      "commandUnits": "203",
+      "dedupeKey": "INCIDENT-4001648"
+    }
   }
 ]
