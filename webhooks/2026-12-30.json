@@ -2132,5 +2132,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001713"
     }
+  },
+  {
+    "runNumber": "4001712",
+    "rawCode": "MED",
+    "timestamp": "2026-12-30T14:58:46.526009-05:00",
+    "address": "100 Block Codell Drive",
+    "extra": {
+      "incidentNumber": "4001712",
+      "run_id": "4001712",
+      "address": "100 Block Codell Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC2,CRT1",
+      "units": "EC2,CRT1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001712"
+    }
   }
 ]
