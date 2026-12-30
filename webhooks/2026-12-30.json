@@ -2770,5 +2770,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001742"
     }
+  },
+  {
+    "runNumber": "4001741",
+    "rawCode": "FCMS",
+    "timestamp": "2026-12-30T17:21:07.606374-05:00",
+    "address": "249 E Reynolds Road",
+    "extra": {
+      "incidentNumber": "4001741",
+      "run_id": "4001741",
+      "address": "249 E Reynolds Road",
+      "rawType": "FCMS",
+      "typeCode": "FCMS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E15,L04,EC12,204,220,241",
+      "units": "E15,L04,EC12,204,220,241",
+      "unitCount": "6",
+      "primaryTopic": "FCMS",
+      "commandUnits": "241,220,204",
+      "dedupeKey": "INCIDENT-4001741"
+    }
   }
 ]
