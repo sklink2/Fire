@@ -2792,5 +2792,27 @@
       "commandUnits": "241,220,204",
       "dedupeKey": "INCIDENT-4001741"
     }
+  },
+  {
+    "runNumber": "4001743",
+    "rawCode": "FNGL",
+    "timestamp": "2026-12-30T17:23:27.008992-05:00",
+    "address": "2992 Sandersville Road",
+    "extra": {
+      "incidentNumber": "4001743",
+      "run_id": "4001743",
+      "address": "2992 Sandersville Road",
+      "rawType": "FNGL",
+      "typeCode": "FNGL",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E10,E24,L03,EC5,203",
+      "units": "E10,E24,L03,EC5,203",
+      "unitCount": "5",
+      "primaryTopic": "FNGL",
+      "commandUnits": "203",
+      "dedupeKey": "INCIDENT-4001743"
+    }
   }
 ]
