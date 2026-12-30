@@ -2528,5 +2528,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001731"
     }
+  },
+  {
+    "runNumber": "4001730",
+    "rawCode": "FSIA",
+    "timestamp": "2026-12-30T16:29:47.560040-05:00",
+    "address": "756 Terrace View Drive",
+    "extra": {
+      "incidentNumber": "4001730",
+      "run_id": "4001730",
+      "address": "756 Terrace View Drive",
+      "rawType": "FSIA",
+      "typeCode": "FSIA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E13,E14,203",
+      "units": "E13,E14,203",
+      "unitCount": "3",
+      "primaryTopic": "FSIA",
+      "commandUnits": "203",
+      "dedupeKey": "INCIDENT-4001730"
+    }
   }
 ]
