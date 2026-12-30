@@ -1186,5 +1186,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001670"
     }
+  },
+  {
+    "runNumber": "4001669",
+    "rawCode": "FVIS",
+    "timestamp": "2026-12-30T11:05:27.324392-05:00",
+    "address": "550 Euclid Avenue",
+    "extra": {
+      "incidentNumber": "4001669",
+      "run_id": "4001669",
+      "address": "550 Euclid Avenue",
+      "rawType": "FVIS",
+      "typeCode": "FVIS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E05,E09,L02,EC8,205",
+      "units": "E05,E09,L02,EC8,205",
+      "unitCount": "5",
+      "primaryTopic": "FVIS",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-4001669"
+    }
   }
 ]
