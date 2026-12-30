@@ -3188,5 +3188,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001762"
     }
+  },
+  {
+    "runNumber": "4001761",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-30T18:49:47.692905-05:00",
+    "address": "300 W Vine Street",
+    "extra": {
+      "incidentNumber": "4001761",
+      "run_id": "4001761",
+      "address": "300 W Vine Street",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E06,E11,E13,L02,205",
+      "units": "E06,E11,E13,L02,205",
+      "unitCount": "5",
+      "primaryTopic": "FPRT",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-4001761"
+    }
   }
 ]
