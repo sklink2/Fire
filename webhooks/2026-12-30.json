@@ -3100,5 +3100,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001755"
     }
+  },
+  {
+    "runNumber": "4001754",
+    "rawCode": "FSMO",
+    "timestamp": "2026-12-30T18:35:46.806773-05:00",
+    "address": "185 Market Street",
+    "extra": {
+      "incidentNumber": "4001754",
+      "run_id": "4001754",
+      "address": "185 Market Street",
+      "rawType": "FSMO",
+      "typeCode": "FSMO",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E01,E04,L01,205",
+      "units": "E01,E04,L01,205",
+      "unitCount": "4",
+      "primaryTopic": "FSMO",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-4001754"
+    }
   }
 ]
