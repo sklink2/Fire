@@ -1868,5 +1868,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001700"
     }
+  },
+  {
+    "runNumber": "4001702",
+    "rawCode": "MED",
+    "timestamp": "2026-12-30T13:51:06.807154-05:00",
+    "address": "500 Block Lone Oak Drive",
+    "extra": {
+      "incidentNumber": "4001702",
+      "run_id": "4001702",
+      "address": "500 Block Lone Oak Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E12,EC5",
+      "units": "E12,EC5",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001702"
+    }
   }
 ]
