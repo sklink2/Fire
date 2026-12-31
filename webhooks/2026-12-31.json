@@ -2594,5 +2594,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001923"
     }
+  },
+  {
+    "runNumber": "4001925",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-31T16:13:07.709931-05:00",
+    "address": "1801 Goodpaster Way",
+    "extra": {
+      "incidentNumber": "4001925",
+      "run_id": "4001925",
+      "address": "1801 Goodpaster Way",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E02,E08,L05,201",
+      "units": "E02,E08,L05,201",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "201",
+      "dedupeKey": "INCIDENT-4001925"
+    }
   }
 ]
