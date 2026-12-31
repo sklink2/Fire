@@ -438,5 +438,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001825"
     }
+  },
+  {
+    "runNumber": "4001826",
+    "rawCode": "MED",
+    "timestamp": "2026-12-31T03:32:27.290829-05:00",
+    "address": "100 Block Eddie Street",
+    "extra": {
+      "incidentNumber": "4001826",
+      "run_id": "4001826",
+      "address": "100 Block Eddie Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E01,EC1",
+      "units": "E01,EC1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001826"
+    }
   }
 ]
