@@ -284,5 +284,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001819"
     }
+  },
+  {
+    "runNumber": "4001818",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-31T02:24:46.736974-05:00",
+    "address": "2201 Jaggie Fox Way",
+    "extra": {
+      "incidentNumber": "4001818",
+      "run_id": "4001818",
+      "address": "2201 Jaggie Fox Way",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E10,E24,L03,203",
+      "units": "E10,E24,L03,203",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "203",
+      "dedupeKey": "INCIDENT-4001818"
+    }
   }
 ]
