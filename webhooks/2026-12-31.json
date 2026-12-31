@@ -1956,5 +1956,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001894"
     }
+  },
+  {
+    "runNumber": "4001895",
+    "rawCode": "FPRT",
+    "timestamp": "2026-12-31T13:55:27.187132-05:00",
+    "address": "625 S Limestone",
+    "extra": {
+      "incidentNumber": "4001895",
+      "run_id": "4001895",
+      "address": "625 S Limestone",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E06,E11,L02,205",
+      "units": "E06,E11,L02,205",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-4001895"
+    }
   }
 ]
