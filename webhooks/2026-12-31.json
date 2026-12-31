@@ -3232,5 +3232,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001952"
     }
+  },
+  {
+    "runNumber": "4001953",
+    "rawCode": "FNGL",
+    "timestamp": "2026-12-31T18:19:08.601200-05:00",
+    "address": "2656 Abigail Way",
+    "extra": {
+      "incidentNumber": "4001953",
+      "run_id": "4001953",
+      "address": "2656 Abigail Way",
+      "rawType": "FNGL",
+      "typeCode": "FNGL",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E10,E24,L03,EC6,203,220",
+      "units": "E10,E24,L03,EC6,203,220",
+      "unitCount": "6",
+      "primaryTopic": "FNGL",
+      "commandUnits": "220,203",
+      "dedupeKey": "INCIDENT-4001953"
+    }
   }
 ]
