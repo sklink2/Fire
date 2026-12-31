@@ -3034,5 +3034,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001943"
     }
+  },
+  {
+    "runNumber": "4001945",
+    "rawCode": "FINV",
+    "timestamp": "2026-12-31T17:27:48.120028-05:00",
+    "address": "1964 Cathy Lane",
+    "extra": {
+      "incidentNumber": "4001945",
+      "run_id": "4001945",
+      "address": "1964 Cathy Lane",
+      "rawType": "FINV",
+      "typeCode": "FINV",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E10",
+      "units": "E10",
+      "unitCount": "1",
+      "primaryTopic": "FINV",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001945"
+    }
   }
 ]
