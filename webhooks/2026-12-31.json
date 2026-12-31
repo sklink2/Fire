@@ -1560,5 +1560,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001876"
     }
+  },
+  {
+    "runNumber": "4001877",
+    "rawCode": "FELS",
+    "timestamp": "2026-12-31T11:49:27.663425-05:00",
+    "address": "3060 Fieldstone Way",
+    "extra": {
+      "incidentNumber": "4001877",
+      "run_id": "4001877",
+      "address": "3060 Fieldstone Way",
+      "rawType": "FELS",
+      "typeCode": "FELS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E12,L04,204",
+      "units": "E12,L04,204",
+      "unitCount": "3",
+      "primaryTopic": "FELS",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-4001877"
+    }
   }
 ]
