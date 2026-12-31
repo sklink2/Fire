@@ -988,5 +988,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001850"
     }
+  },
+  {
+    "runNumber": "4001851",
+    "rawCode": "MED",
+    "timestamp": "2026-12-31T08:59:07.259597-05:00",
+    "address": "1000 Block Briarwood Drive",
+    "extra": {
+      "incidentNumber": "4001851",
+      "run_id": "4001851",
+      "address": "1000 Block Briarwood Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "L03,EC3",
+      "units": "L03,EC3",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001851"
+    }
   }
 ]
