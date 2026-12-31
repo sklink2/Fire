@@ -2506,5 +2506,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001918"
     }
+  },
+  {
+    "runNumber": "4001920",
+    "rawCode": "MED",
+    "timestamp": "2026-12-31T15:59:08.498479-05:00",
+    "address": "2900 Block Peaks Mill Drive",
+    "extra": {
+      "incidentNumber": "4001920",
+      "run_id": "4001920",
+      "address": "2900 Block Peaks Mill Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E24,EC6,CRT1",
+      "units": "E24,EC6,CRT1",
+      "unitCount": "3",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001920"
+    }
   }
 ]
