@@ -306,5 +306,27 @@
       "commandUnits": "203",
       "dedupeKey": "INCIDENT-4001818"
     }
+  },
+  {
+    "runNumber": "4001820",
+    "rawCode": "FELF",
+    "timestamp": "2026-12-31T02:29:27.327286-05:00",
+    "address": "2601 Sandersville Road",
+    "extra": {
+      "incidentNumber": "4001820",
+      "run_id": "4001820",
+      "address": "2601 Sandersville Road",
+      "rawType": "FELF",
+      "typeCode": "FELF",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E08,E13,L01,205",
+      "units": "E08,E13,L01,205",
+      "unitCount": "4",
+      "primaryTopic": "FELF",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-4001820"
+    }
   }
 ]
