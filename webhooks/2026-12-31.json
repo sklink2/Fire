@@ -2264,5 +2264,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001908"
     }
+  },
+  {
+    "runNumber": "4001909",
+    "rawCode": "FSMO",
+    "timestamp": "2026-12-31T15:03:07.861789-05:00",
+    "address": "524 Angliana Avenue",
+    "extra": {
+      "incidentNumber": "4001909",
+      "run_id": "4001909",
+      "address": "524 Angliana Avenue",
+      "rawType": "FSMO",
+      "typeCode": "FSMO",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E06,E11,L01,204",
+      "units": "E06,E11,L01,204",
+      "unitCount": "4",
+      "primaryTopic": "FSMO",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-4001909"
+    }
   }
 ]
