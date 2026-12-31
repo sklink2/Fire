@@ -1582,5 +1582,27 @@
       "commandUnits": "204",
       "dedupeKey": "INCIDENT-4001877"
     }
+  },
+  {
+    "runNumber": "4001879",
+    "rawCode": "MED",
+    "timestamp": "2026-12-31T11:54:07.302367-05:00",
+    "address": "1400 Block Leestown Road",
+    "extra": {
+      "incidentNumber": "4001879",
+      "run_id": "4001879",
+      "address": "1400 Block Leestown Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC7,200",
+      "units": "EC7,200",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "200",
+      "dedupeKey": "INCIDENT-4001879"
+    }
   }
 ]
