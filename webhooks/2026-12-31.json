@@ -2484,5 +2484,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001919"
     }
+  },
+  {
+    "runNumber": "4001918",
+    "rawCode": "MED",
+    "timestamp": "2026-12-31T15:56:48.148530-05:00",
+    "address": "3600 Block Gladman Way",
+    "extra": {
+      "incidentNumber": "4001918",
+      "run_id": "4001918",
+      "address": "3600 Block Gladman Way",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC12,CRT1",
+      "units": "EC12,CRT1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001918"
+    }
   }
 ]
