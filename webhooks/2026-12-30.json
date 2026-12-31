@@ -3870,5 +3870,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001790"
     }
+  },
+  {
+    "runNumber": "4001792",
+    "rawCode": "FSMO",
+    "timestamp": "2026-12-30T22:05:46.979131-05:00",
+    "address": "4448 Walnut Creek Drive",
+    "extra": {
+      "incidentNumber": "4001792",
+      "run_id": "4001792",
+      "address": "4448 Walnut Creek Drive",
+      "rawType": "FSMO",
+      "typeCode": "FSMO",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E09,E21,L06,202",
+      "units": "E09,E21,L06,202",
+      "unitCount": "4",
+      "primaryTopic": "FSMO",
+      "commandUnits": "202",
+      "dedupeKey": "INCIDENT-4001792"
+    }
   }
 ]
