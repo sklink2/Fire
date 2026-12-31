@@ -2286,5 +2286,27 @@
       "commandUnits": "204",
       "dedupeKey": "INCIDENT-4001909"
     }
+  },
+  {
+    "runNumber": "4001910",
+    "rawCode": "MED",
+    "timestamp": "2026-12-31T15:07:47.978013-05:00",
+    "address": "1000 Block Industry Road",
+    "extra": {
+      "incidentNumber": "4001910",
+      "run_id": "4001910",
+      "address": "1000 Block Industry Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC8",
+      "units": "EC8",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001910"
+    }
   }
 ]
