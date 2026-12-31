@@ -2044,5 +2044,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001896"
     }
+  },
+  {
+    "runNumber": "4001899",
+    "rawCode": "MED",
+    "timestamp": "2026-12-31T14:02:27.262727-05:00",
+    "address": "100 Block Old Park Avenue",
+    "extra": {
+      "incidentNumber": "4001899",
+      "run_id": "4001899",
+      "address": "100 Block Old Park Avenue",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E05,EC2",
+      "units": "E05,EC2",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001899"
+    }
   }
 ]
