@@ -130,5 +130,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001811"
     }
+  },
+  {
+    "runNumber": "4001812",
+    "rawCode": "FELS",
+    "timestamp": "2026-12-31T01:35:46.400121-05:00",
+    "address": "137 Rose Street",
+    "extra": {
+      "incidentNumber": "4001812",
+      "run_id": "4001812",
+      "address": "137 Rose Street",
+      "rawType": "FELS",
+      "typeCode": "FELS",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "L01,EC10,205,RS1",
+      "units": "L01,EC10,205,RS1",
+      "unitCount": "4",
+      "primaryTopic": "FELS",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-4001812"
+    }
   }
 ]
