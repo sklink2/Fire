@@ -416,5 +416,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001824"
     }
+  },
+  {
+    "runNumber": "4001825",
+    "rawCode": "MED",
+    "timestamp": "2026-12-31T03:20:46.927970-05:00",
+    "address": "100 Block Sand Lake Drive",
+    "extra": {
+      "incidentNumber": "4001825",
+      "run_id": "4001825",
+      "address": "100 Block Sand Lake Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC2",
+      "units": "EC2",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001825"
+    }
   }
 ]
