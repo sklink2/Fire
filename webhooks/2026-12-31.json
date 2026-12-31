@@ -812,5 +812,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001842"
     }
+  },
+  {
+    "runNumber": "4001843",
+    "rawCode": "FVAJ",
+    "timestamp": "2026-12-31T07:37:27.516441-05:00",
+    "address": "Winchester Road & Man O War Boulevard",
+    "extra": {
+      "incidentNumber": "4001843",
+      "run_id": "4001843",
+      "address": "Winchester Road & Man O War Boulevard",
+      "rawType": "FVAJ",
+      "typeCode": "FVAJ",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E17,L06,EC11,201,241,RS1",
+      "units": "E17,L06,EC11,201,241,RS1",
+      "unitCount": "6",
+      "primaryTopic": "FVAJ",
+      "commandUnits": "241,201",
+      "dedupeKey": "INCIDENT-4001843"
+    }
   }
 ]
