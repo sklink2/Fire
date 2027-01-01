@@ -2550,5 +2550,27 @@
       "commandUnits": "201",
       "dedupeKey": "INCIDENT-118"
     }
+  },
+  {
+    "runNumber": "117",
+    "rawCode": "MED",
+    "timestamp": "2027-01-01T13:24:52.017440-05:00",
+    "address": "3000 Block Rio Dosa Drive",
+    "extra": {
+      "incidentNumber": "117",
+      "run_id": "117",
+      "address": "3000 Block Rio Dosa Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC11",
+      "units": "EC11",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-117"
+    }
   }
 ]
