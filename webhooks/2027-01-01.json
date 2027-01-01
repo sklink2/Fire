@@ -2638,5 +2638,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-120"
     }
+  },
+  {
+    "runNumber": "115",
+    "rawCode": "MED",
+    "timestamp": "2027-01-01T13:36:30.799731-05:00",
+    "address": "1700 Block Jennifer Road",
+    "extra": {
+      "incidentNumber": "115",
+      "run_id": "115",
+      "address": "1700 Block Jennifer Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "L05,EC1",
+      "units": "L05,EC1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-115"
+    }
   }
 ]
