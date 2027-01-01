@@ -4156,5 +4156,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001994"
     }
+  },
+  {
+    "runNumber": "4001995",
+    "rawCode": "MED",
+    "timestamp": "2026-12-31T22:24:10.591783-05:00",
+    "address": "1100 Block Winbak Way",
+    "extra": {
+      "incidentNumber": "4001995",
+      "run_id": "4001995",
+      "address": "1100 Block Winbak Way",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E11,EC12,203,241",
+      "units": "E11,EC12,203,241",
+      "unitCount": "4",
+      "primaryTopic": "LARGE_RESPONSE",
+      "commandUnits": "241,203",
+      "dedupeKey": "INCIDENT-4001995"
+    }
   }
 ]
