@@ -2154,5 +2154,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-99"
     }
+  },
+  {
+    "runNumber": "101",
+    "rawCode": "MED",
+    "timestamp": "2027-01-01T11:51:31.126792-05:00",
+    "address": "700 Block W Main Street",
+    "extra": {
+      "incidentNumber": "101",
+      "run_id": "101",
+      "address": "700 Block W Main Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC1",
+      "units": "EC1",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-101"
+    }
   }
 ]
