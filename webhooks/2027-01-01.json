@@ -2880,5 +2880,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-130"
     }
+  },
+  {
+    "runNumber": "132",
+    "rawCode": "FGAO",
+    "timestamp": "2027-01-01T14:58:11.697547-05:00",
+    "address": "Folkstone Drive & Baybrook Road",
+    "extra": {
+      "incidentNumber": "132",
+      "run_id": "132",
+      "address": "Folkstone Drive & Baybrook Road",
+      "rawType": "FGAO",
+      "typeCode": "FGAO",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E09,E16",
+      "units": "E09,E16",
+      "unitCount": "2",
+      "primaryTopic": "FGAO",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-132"
+    }
   }
 ]
