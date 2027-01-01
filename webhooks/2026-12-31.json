@@ -4354,5 +4354,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4002004"
     }
+  },
+  {
+    "runNumber": "4002003",
+    "rawCode": "MED",
+    "timestamp": "2026-12-31T23:01:30.822412-05:00",
+    "address": "800 Block Manchester Street",
+    "extra": {
+      "incidentNumber": "4002003",
+      "run_id": "4002003",
+      "address": "800 Block Manchester Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC10,RS1",
+      "units": "EC10,RS1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4002003"
+    }
   }
 ]
