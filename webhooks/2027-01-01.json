@@ -834,5 +834,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-39"
     }
+  },
+  {
+    "runNumber": "40",
+    "rawCode": "MED",
+    "timestamp": "2027-01-01T03:25:10.023158-05:00",
+    "address": "100 Block W Main Street",
+    "extra": {
+      "incidentNumber": "40",
+      "run_id": "40",
+      "address": "100 Block W Main Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E01,EC1",
+      "units": "E01,EC1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-40"
+    }
   }
 ]
