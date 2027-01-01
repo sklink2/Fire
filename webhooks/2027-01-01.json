@@ -372,5 +372,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-18"
     }
+  },
+  {
+    "runNumber": "20",
+    "rawCode": "FVEA",
+    "timestamp": "2027-01-01T01:09:50.706111-05:00",
+    "address": "Saunier Street & W Second Street",
+    "extra": {
+      "incidentNumber": "20",
+      "run_id": "20",
+      "address": "Saunier Street & W Second Street",
+      "rawType": "FVEA",
+      "typeCode": "FVEA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E01,EC1",
+      "units": "E01,EC1",
+      "unitCount": "2",
+      "primaryTopic": "FVEA",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-20"
+    }
   }
 ]
