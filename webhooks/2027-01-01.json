@@ -2726,5 +2726,27 @@
       "commandUnits": "201",
       "dedupeKey": "INCIDENT-125"
     }
+  },
+  {
+    "runNumber": "124",
+    "rawCode": "MED",
+    "timestamp": "2027-01-01T14:11:31.571367-05:00",
+    "address": "3100 Block Rio Dosa Drive",
+    "extra": {
+      "incidentNumber": "124",
+      "run_id": "124",
+      "address": "3100 Block Rio Dosa Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC2",
+      "units": "EC2",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-124"
+    }
   }
 ]
