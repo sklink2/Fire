@@ -438,5 +438,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-22"
     }
+  },
+  {
+    "runNumber": "21",
+    "rawCode": "MED",
+    "timestamp": "2027-01-01T01:14:30.577891-05:00",
+    "address": "3000 Block Shady Knoll Rst",
+    "extra": {
+      "incidentNumber": "21",
+      "run_id": "21",
+      "address": "3000 Block Shady Knoll Rst",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC6",
+      "units": "EC6",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-21"
+    }
   }
 ]
