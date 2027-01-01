@@ -1626,5 +1626,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-75"
     }
+  },
+  {
+    "runNumber": "77",
+    "rawCode": "MED",
+    "timestamp": "2027-01-01T09:33:49.600859-05:00",
+    "address": "2800 Block Alumni Drive",
+    "extra": {
+      "incidentNumber": "77",
+      "run_id": "77",
+      "address": "2800 Block Alumni Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E16,EC4",
+      "units": "E16,EC4",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-77"
+    }
   }
 ]
