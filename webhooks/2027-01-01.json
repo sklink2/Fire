@@ -2220,5 +2220,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-102"
     }
+  },
+  {
+    "runNumber": "104",
+    "rawCode": "MED",
+    "timestamp": "2027-01-01T12:12:30.735070-05:00",
+    "address": "1200 Block Winburn Drive",
+    "extra": {
+      "incidentNumber": "104",
+      "run_id": "104",
+      "address": "1200 Block Winburn Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E08,EC6",
+      "units": "E08,EC6",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-104"
+    }
   }
 ]
