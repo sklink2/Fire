@@ -3870,5 +3870,27 @@
       "commandUnits": "241,204",
       "dedupeKey": "INCIDENT-4001981"
     }
+  },
+  {
+    "runNumber": "4001982",
+    "rawCode": "FCAR",
+    "timestamp": "2026-12-31T21:28:10.729449-05:00",
+    "address": "218 E Vista Street",
+    "extra": {
+      "incidentNumber": "4001982",
+      "run_id": "4001982",
+      "address": "218 E Vista Street",
+      "rawType": "FCAR",
+      "typeCode": "FCAR",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "L02",
+      "units": "L02",
+      "unitCount": "1",
+      "primaryTopic": "FCAR",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4001982"
+    }
   }
 ]
