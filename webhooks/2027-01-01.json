@@ -2660,5 +2660,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-115"
     }
+  },
+  {
+    "runNumber": "122",
+    "rawCode": "MED",
+    "timestamp": "2027-01-01T13:55:11.325243-05:00",
+    "address": "600 Block Gingermill Lane",
+    "extra": {
+      "incidentNumber": "122",
+      "run_id": "122",
+      "address": "600 Block Gingermill Lane",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E21,EC2",
+      "units": "E21,EC2",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-122"
+    }
   }
 ]
