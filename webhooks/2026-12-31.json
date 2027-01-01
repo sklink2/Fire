@@ -4442,5 +4442,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4002007"
     }
+  },
+  {
+    "runNumber": "4002008",
+    "rawCode": "FSIA",
+    "timestamp": "2026-12-31T23:24:49.381770-05:00",
+    "address": "Saron Drive & Fairhaven Drive",
+    "extra": {
+      "incidentNumber": "4002008",
+      "run_id": "4002008",
+      "address": "Saron Drive & Fairhaven Drive",
+      "rawType": "FSIA",
+      "typeCode": "FSIA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E16,E22,202",
+      "units": "E16,E22,202",
+      "unitCount": "3",
+      "primaryTopic": "FSIA",
+      "commandUnits": "202",
+      "dedupeKey": "INCIDENT-4002008"
+    }
   }
 ]
