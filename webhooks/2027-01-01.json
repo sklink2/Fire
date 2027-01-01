@@ -2374,5 +2374,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-110"
     }
+  },
+  {
+    "runNumber": "109",
+    "rawCode": "MED",
+    "timestamp": "2027-01-01T13:03:51.169139-05:00",
+    "address": "200 Block Somersly Place",
+    "extra": {
+      "incidentNumber": "109",
+      "run_id": "109",
+      "address": "200 Block Somersly Place",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E09,EC2",
+      "units": "E09,EC2",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-109"
+    }
   }
 ]
