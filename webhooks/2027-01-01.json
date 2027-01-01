@@ -2462,5 +2462,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-114"
     }
+  },
+  {
+    "runNumber": "113",
+    "rawCode": "MED",
+    "timestamp": "2027-01-01T13:17:51.035267-05:00",
+    "address": "4200 Block Watertrace Drive",
+    "extra": {
+      "incidentNumber": "113",
+      "run_id": "113",
+      "address": "4200 Block Watertrace Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E22,EC10",
+      "units": "E22,EC10",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-113"
+    }
   }
 ]
