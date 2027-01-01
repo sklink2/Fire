@@ -4398,5 +4398,27 @@
       "commandUnits": "204",
       "dedupeKey": "INCIDENT-4002005"
     }
+  },
+  {
+    "runNumber": "4002006",
+    "rawCode": "MED",
+    "timestamp": "2026-12-31T23:13:09.454642-05:00",
+    "address": "3800 Block Thadeus Court",
+    "extra": {
+      "incidentNumber": "4002006",
+      "run_id": "4002006",
+      "address": "3800 Block Thadeus Court",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC11",
+      "units": "EC11",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4002006"
+    }
   }
 ]
