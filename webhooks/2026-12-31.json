@@ -4508,5 +4508,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4002011"
     }
+  },
+  {
+    "runNumber": "4002010",
+    "rawCode": "MED",
+    "timestamp": "2026-12-31T23:45:50.264517-05:00",
+    "address": "1200 Block Centre Parkway",
+    "extra": {
+      "incidentNumber": "4002010",
+      "run_id": "4002010",
+      "address": "1200 Block Centre Parkway",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E16,EC13",
+      "units": "E16,EC13",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4002010"
+    }
   }
 ]
