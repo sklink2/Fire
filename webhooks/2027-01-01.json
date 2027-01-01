@@ -526,5 +526,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-25"
     }
+  },
+  {
+    "runNumber": "26",
+    "rawCode": "MED",
+    "timestamp": "2027-01-01T01:47:09.870165-05:00",
+    "address": "400 Block Bainbridge Court",
+    "extra": {
+      "incidentNumber": "26",
+      "run_id": "26",
+      "address": "400 Block Bainbridge Court",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC2",
+      "units": "EC2",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-26"
+    }
   }
 ]
