@@ -2396,5 +2396,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-109"
     }
+  },
+  {
+    "runNumber": "111",
+    "rawCode": "MED",
+    "timestamp": "2027-01-01T13:08:30.744725-05:00",
+    "address": "700 Block E Seventh Street",
+    "extra": {
+      "incidentNumber": "111",
+      "run_id": "111",
+      "address": "700 Block E Seventh Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E02,EC8",
+      "units": "E02,EC8",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-111"
+    }
   }
 ]
