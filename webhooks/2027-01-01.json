@@ -240,5 +240,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-11"
     }
+  },
+  {
+    "runNumber": "12",
+    "rawCode": "MED",
+    "timestamp": "2027-01-01T00:46:29.456364-05:00",
+    "address": "Nicholasville Road & W Reynolds",
+    "extra": {
+      "incidentNumber": "12",
+      "run_id": "12",
+      "address": "Nicholasville Road & W Reynolds",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC6",
+      "units": "EC6",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-12"
+    }
   }
 ]
