@@ -130,5 +130,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-6"
     }
+  },
+  {
+    "runNumber": "8",
+    "rawCode": "MED",
+    "timestamp": "2027-01-01T00:32:29.958573-05:00",
+    "address": "1500 Block Eastland Parkway",
+    "extra": {
+      "incidentNumber": "8",
+      "run_id": "8",
+      "address": "1500 Block Eastland Parkway",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC3",
+      "units": "EC3",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-8"
+    }
   }
 ]
