@@ -174,5 +174,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-7"
     }
+  },
+  {
+    "runNumber": "10",
+    "rawCode": "FVEA",
+    "timestamp": "2027-01-01T00:34:50.764127-05:00",
+    "address": "Clays Mill Road & Copper Run Blv",
+    "extra": {
+      "incidentNumber": "10",
+      "run_id": "10",
+      "address": "Clays Mill Road & Copper Run Blv",
+      "rawType": "FVEA",
+      "typeCode": "FVEA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E20,EC1",
+      "units": "E20,EC1",
+      "unitCount": "2",
+      "primaryTopic": "FVEA",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-10"
+    }
   }
 ]
