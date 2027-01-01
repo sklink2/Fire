@@ -3276,5 +3276,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-149"
     }
+  },
+  {
+    "runNumber": "150",
+    "rawCode": "MED",
+    "timestamp": "2027-01-01T17:18:10.743172-05:00",
+    "address": "400 Block W Fourth Street",
+    "extra": {
+      "incidentNumber": "150",
+      "run_id": "150",
+      "address": "400 Block W Fourth Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E04,EC10",
+      "units": "E04,EC10",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-150"
+    }
   }
 ]
