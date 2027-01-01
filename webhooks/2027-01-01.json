@@ -702,5 +702,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-32"
     }
+  },
+  {
+    "runNumber": "34",
+    "rawCode": "MED",
+    "timestamp": "2027-01-01T02:31:29.715892-05:00",
+    "address": "200 Block Lexington Green Circle",
+    "extra": {
+      "incidentNumber": "34",
+      "run_id": "34",
+      "address": "200 Block Lexington Green Circle",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC9",
+      "units": "EC9",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-34"
+    }
   }
 ]
