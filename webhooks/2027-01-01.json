@@ -196,5 +196,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-10"
     }
+  },
+  {
+    "runNumber": "9",
+    "rawCode": "MED",
+    "timestamp": "2027-01-01T00:34:50.899525-05:00",
+    "address": "1700 Block Versailles Road",
+    "extra": {
+      "incidentNumber": "9",
+      "run_id": "9",
+      "address": "1700 Block Versailles Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E14,EC7",
+      "units": "E14,EC7",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-9"
+    }
   }
 ]
