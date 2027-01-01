@@ -284,5 +284,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-14"
     }
+  },
+  {
+    "runNumber": "15",
+    "rawCode": "FPRT",
+    "timestamp": "2027-01-01T00:55:49.567362-05:00",
+    "address": "167 W Main Street",
+    "extra": {
+      "incidentNumber": "15",
+      "run_id": "15",
+      "address": "167 W Main Street",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E01,E04,E05,L01,205",
+      "units": "E01,E04,E05,L01,205",
+      "unitCount": "5",
+      "primaryTopic": "FPRT",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-15"
+    }
   }
 ]
