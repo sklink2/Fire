@@ -3848,5 +3848,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4001980"
     }
+  },
+  {
+    "runNumber": "4001981",
+    "rawCode": "FVAJ",
+    "timestamp": "2026-12-31T21:21:10.680833-05:00",
+    "address": "S Broadway & Virginia Avenue",
+    "extra": {
+      "incidentNumber": "4001981",
+      "run_id": "4001981",
+      "address": "S Broadway & Virginia Avenue",
+      "rawType": "FVAJ",
+      "typeCode": "FVAJ",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E11,L02,EC7,204,241,RS1",
+      "units": "E11,L02,EC7,204,241,RS1",
+      "unitCount": "6",
+      "primaryTopic": "FVAJ",
+      "commandUnits": "241,204",
+      "dedupeKey": "INCIDENT-4001981"
+    }
   }
 ]
