@@ -548,5 +548,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-26"
     }
+  },
+  {
+    "runNumber": "27",
+    "rawCode": "MED",
+    "timestamp": "2027-01-01T01:56:30.236203-05:00",
+    "address": "200 Block E Short Street",
+    "extra": {
+      "incidentNumber": "27",
+      "run_id": "27",
+      "address": "200 Block E Short Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E01,EC1",
+      "units": "E01,EC1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-27"
+    }
   }
 ]
