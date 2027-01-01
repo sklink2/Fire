@@ -790,5 +790,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-37"
     }
+  },
+  {
+    "runNumber": "38",
+    "rawCode": "MED",
+    "timestamp": "2027-01-01T03:06:30.554905-05:00",
+    "address": "W Maxwell Street & Poplar Street",
+    "extra": {
+      "incidentNumber": "38",
+      "run_id": "38",
+      "address": "W Maxwell Street & Poplar Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "EC10,RS1",
+      "units": "EC10,RS1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-38"
+    }
   }
 ]
