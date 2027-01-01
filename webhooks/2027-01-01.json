@@ -1340,5 +1340,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-62"
     }
+  },
+  {
+    "runNumber": "63",
+    "rawCode": "FPRT",
+    "timestamp": "2027-01-01T07:18:30.070515-05:00",
+    "address": "220 E Vine Street",
+    "extra": {
+      "incidentNumber": "63",
+      "run_id": "63",
+      "address": "220 E Vine Street",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E01,E04,E06,L01,205",
+      "units": "E01,E04,E06,L01,205",
+      "unitCount": "5",
+      "primaryTopic": "FPRT",
+      "commandUnits": "205",
+      "dedupeKey": "INCIDENT-63"
+    }
   }
 ]
