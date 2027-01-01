@@ -900,5 +900,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-42"
     }
+  },
+  {
+    "runNumber": "43",
+    "rawCode": "FLIFT",
+    "timestamp": "2027-01-01T03:57:49.905539-05:00",
+    "address": "2750 Meadowsweet Lane",
+    "extra": {
+      "incidentNumber": "43",
+      "run_id": "43",
+      "address": "2750 Meadowsweet Lane",
+      "rawType": "FLIFT",
+      "typeCode": "FLIFT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E24",
+      "units": "E24",
+      "unitCount": "1",
+      "primaryTopic": "FLIFT",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-43"
+    }
   }
 ]
