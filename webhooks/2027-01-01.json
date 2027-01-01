@@ -2242,5 +2242,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-104"
     }
+  },
+  {
+    "runNumber": "103",
+    "rawCode": "FINV",
+    "timestamp": "2027-01-01T12:12:30.841211-05:00",
+    "address": "2361 Patchen Wilkes Drive",
+    "extra": {
+      "incidentNumber": "103",
+      "run_id": "103",
+      "address": "2361 Patchen Wilkes Drive",
+      "rawType": "FINV",
+      "typeCode": "FINV",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E02",
+      "units": "E02",
+      "unitCount": "1",
+      "primaryTopic": "FINV",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-103"
+    }
   }
 ]
