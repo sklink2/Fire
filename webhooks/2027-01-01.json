@@ -328,5 +328,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-16"
     }
+  },
+  {
+    "runNumber": "17",
+    "rawCode": "MED",
+    "timestamp": "2027-01-01T01:00:29.611104-05:00",
+    "address": "1900 Block Newtown Pike",
+    "extra": {
+      "incidentNumber": "17",
+      "run_id": "17",
+      "address": "1900 Block Newtown Pike",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E10",
+      "units": "E10",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-17"
+    }
   }
 ]
