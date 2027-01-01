@@ -1890,5 +1890,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-86"
     }
+  },
+  {
+    "runNumber": "89",
+    "rawCode": "MED",
+    "timestamp": "2027-01-01T10:36:50.018528-05:00",
+    "address": "2600 Block Wilhite Drive",
+    "extra": {
+      "incidentNumber": "89",
+      "run_id": "89",
+      "address": "2600 Block Wilhite Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC4",
+      "units": "EC4",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-89"
+    }
   }
 ]
