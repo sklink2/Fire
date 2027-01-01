@@ -218,5 +218,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-9"
     }
+  },
+  {
+    "runNumber": "11",
+    "rawCode": "FMEA",
+    "timestamp": "2027-01-01T00:44:10.070004-05:00",
+    "address": "367 W Short Street",
+    "extra": {
+      "incidentNumber": "11",
+      "run_id": "11",
+      "address": "367 W Short Street",
+      "rawType": "FMEA",
+      "typeCode": "FMEA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E04",
+      "units": "E04",
+      "unitCount": "1",
+      "primaryTopic": "FMEA",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-11"
+    }
   }
 ]
