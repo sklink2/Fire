@@ -4420,5 +4420,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-4002006"
     }
+  },
+  {
+    "runNumber": "4002007",
+    "rawCode": "MED",
+    "timestamp": "2026-12-31T23:20:09.714391-05:00",
+    "address": "1800 Block Gayle Drive",
+    "extra": {
+      "incidentNumber": "4002007",
+      "run_id": "4002007",
+      "address": "1800 Block Gayle Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P3",
+      "apparatus": "E02,EC8",
+      "units": "E02,EC8",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-4002007"
+    }
   }
 ]
