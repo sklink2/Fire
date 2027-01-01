@@ -2506,5 +2506,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-116"
     }
+  },
+  {
+    "runNumber": "115",
+    "rawCode": "FMEA",
+    "timestamp": "2027-01-01T13:22:32.120003-05:00",
+    "address": "1700 Jennifer Road",
+    "extra": {
+      "incidentNumber": "115",
+      "run_id": "115",
+      "address": "1700 Jennifer Road",
+      "rawType": "FMEA",
+      "typeCode": "FMEA",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "L05",
+      "units": "L05",
+      "unitCount": "1",
+      "primaryTopic": "FMEA",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-115"
+    }
   }
 ]
