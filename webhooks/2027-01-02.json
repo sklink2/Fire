@@ -526,5 +526,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-225"
     }
+  },
+  {
+    "runNumber": "226",
+    "rawCode": "MED",
+    "timestamp": "2027-01-02T06:43:11.934268-05:00",
+    "address": "1800 Block Mercer Road",
+    "extra": {
+      "incidentNumber": "226",
+      "run_id": "226",
+      "address": "1800 Block Mercer Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "L03,EC5",
+      "units": "L03,EC5",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-226"
+    }
   }
 ]
