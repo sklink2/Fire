@@ -790,5 +790,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-237"
     }
+  },
+  {
+    "runNumber": "238",
+    "rawCode": "MED",
+    "timestamp": "2027-01-02T08:58:31.866741-05:00",
+    "address": "2000 Block Versailles Road",
+    "extra": {
+      "incidentNumber": "238",
+      "run_id": "238",
+      "address": "2000 Block Versailles Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC5",
+      "units": "EC5",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-238"
+    }
   }
 ]
