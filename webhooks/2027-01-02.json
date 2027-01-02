@@ -1934,5 +1934,27 @@
       "commandUnits": "205",
       "dedupeKey": "INCIDENT-289"
     }
+  },
+  {
+    "runNumber": "290",
+    "rawCode": "MED",
+    "timestamp": "2027-01-02T14:15:52.832144-05:00",
+    "address": "1200 Block Nice Drive",
+    "extra": {
+      "incidentNumber": "290",
+      "run_id": "290",
+      "address": "1200 Block Nice Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E14,EC5",
+      "units": "E14,EC5",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-290"
+    }
   }
 ]
