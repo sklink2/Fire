@@ -42,5 +42,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-203"
     }
+  },
+  {
+    "runNumber": "204",
+    "rawCode": "FVAJ",
+    "timestamp": "2027-01-02T00:36:52.553358-05:00",
+    "address": "Man O War Boulevard & Richmond Road",
+    "extra": {
+      "incidentNumber": "204",
+      "run_id": "204",
+      "address": "Man O War Boulevard & Richmond Road",
+      "rawType": "FVAJ",
+      "typeCode": "FVAJ",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E09,L06,EC2,202,241,RS1",
+      "units": "E09,L06,EC2,202,241,RS1",
+      "unitCount": "6",
+      "primaryTopic": "FVAJ",
+      "commandUnits": "241,202",
+      "dedupeKey": "INCIDENT-204"
+    }
   }
 ]
