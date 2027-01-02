@@ -1494,5 +1494,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-268"
     }
+  },
+  {
+    "runNumber": "270",
+    "rawCode": "FNGL",
+    "timestamp": "2027-01-02T12:26:11.997283-05:00",
+    "address": "161 Lexington Green Circle",
+    "extra": {
+      "incidentNumber": "270",
+      "run_id": "270",
+      "address": "161 Lexington Green Circle",
+      "rawType": "FNGL",
+      "typeCode": "FNGL",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E15,E20,L04,EC9,204,220",
+      "units": "E15,E20,L04,EC9,204,220",
+      "unitCount": "6",
+      "primaryTopic": "FNGL",
+      "commandUnits": "220,204",
+      "dedupeKey": "INCIDENT-270"
+    }
   }
 ]
