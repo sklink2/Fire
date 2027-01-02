@@ -3980,5 +3980,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-181"
     }
+  },
+  {
+    "runNumber": "182",
+    "rawCode": "MED",
+    "timestamp": "2027-01-01T21:11:30.734499-05:00",
+    "address": "700 Block Breckenridge Street",
+    "extra": {
+      "incidentNumber": "182",
+      "run_id": "182",
+      "address": "700 Block Breckenridge Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E01,EC1",
+      "units": "E01,EC1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-182"
+    }
   }
 ]
