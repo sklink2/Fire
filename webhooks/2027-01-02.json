@@ -1538,5 +1538,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-271"
     }
+  },
+  {
+    "runNumber": "272",
+    "rawCode": "FVAJ",
+    "timestamp": "2027-01-02T12:30:51.999315-05:00",
+    "address": "75 Nb / 112.0 Mm",
+    "extra": {
+      "incidentNumber": "272",
+      "run_id": "272",
+      "address": "75 Nb / 112.0 Mm",
+      "rawType": "FVAJ",
+      "typeCode": "FVAJ",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E02,L05,EC13,201,241,RS1",
+      "units": "E02,L05,EC13,201,241,RS1",
+      "unitCount": "6",
+      "primaryTopic": "FVAJ",
+      "commandUnits": "241,201",
+      "dedupeKey": "INCIDENT-272"
+    }
   }
 ]
