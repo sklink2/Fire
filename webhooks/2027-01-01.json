@@ -3540,5 +3540,27 @@
       "commandUnits": "202",
       "dedupeKey": "INCIDENT-161"
     }
+  },
+  {
+    "runNumber": "162",
+    "rawCode": "MED",
+    "timestamp": "2027-01-01T19:05:30.893839-05:00",
+    "address": "400 Block Kimberly Place",
+    "extra": {
+      "incidentNumber": "162",
+      "run_id": "162",
+      "address": "400 Block Kimberly Place",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "EC9",
+      "units": "EC9",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-162"
+    }
   }
 ]
