@@ -64,5 +64,27 @@
       "commandUnits": "241,202",
       "dedupeKey": "INCIDENT-204"
     }
+  },
+  {
+    "runNumber": "205",
+    "rawCode": "MED",
+    "timestamp": "2027-01-02T00:41:31.527838-05:00",
+    "address": "100 Block Rose Street",
+    "extra": {
+      "incidentNumber": "205",
+      "run_id": "205",
+      "address": "100 Block Rose Street",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E01,EC1",
+      "units": "E01,EC1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-205"
+    }
   }
 ]
