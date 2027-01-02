@@ -460,5 +460,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-222"
     }
+  },
+  {
+    "runNumber": "223",
+    "rawCode": "FLIFT",
+    "timestamp": "2027-01-02T05:56:32.313120-05:00",
+    "address": "648 Sherard Circle",
+    "extra": {
+      "incidentNumber": "223",
+      "run_id": "223",
+      "address": "648 Sherard Circle",
+      "rawType": "FLIFT",
+      "typeCode": "FLIFT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E22",
+      "units": "E22",
+      "unitCount": "1",
+      "primaryTopic": "FLIFT",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-223"
+    }
   }
 ]
