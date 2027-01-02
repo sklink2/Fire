@@ -658,5 +658,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-231"
     }
+  },
+  {
+    "runNumber": "232",
+    "rawCode": "MED",
+    "timestamp": "2027-01-02T07:53:11.896559-05:00",
+    "address": "800 Block S Broadway",
+    "extra": {
+      "incidentNumber": "232",
+      "run_id": "232",
+      "address": "800 Block S Broadway",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC12",
+      "units": "EC12",
+      "unitCount": "1",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-232"
+    }
   }
 ]
