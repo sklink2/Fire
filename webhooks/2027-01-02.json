@@ -900,5 +900,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-243"
     }
+  },
+  {
+    "runNumber": "242",
+    "rawCode": "MED",
+    "timestamp": "2027-01-02T09:21:51.612113-05:00",
+    "address": "3100 Block Spurr Road",
+    "extra": {
+      "incidentNumber": "242",
+      "run_id": "242",
+      "address": "3100 Block Spurr Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC1,EC3",
+      "units": "EC1,EC3",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-242"
+    }
   }
 ]
