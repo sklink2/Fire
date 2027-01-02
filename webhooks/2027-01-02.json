@@ -504,5 +504,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-224"
     }
+  },
+  {
+    "runNumber": "225",
+    "rawCode": "MED",
+    "timestamp": "2027-01-02T06:26:51.973975-05:00",
+    "address": "400 Block Erie Road",
+    "extra": {
+      "incidentNumber": "225",
+      "run_id": "225",
+      "address": "400 Block Erie Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E10,EC3",
+      "units": "E10,EC3",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-225"
+    }
   }
 ]
