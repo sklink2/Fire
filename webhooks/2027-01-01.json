@@ -3518,5 +3518,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-160"
     }
+  },
+  {
+    "runNumber": "161",
+    "rawCode": "FPRT",
+    "timestamp": "2027-01-01T19:03:11.496655-05:00",
+    "address": "3300 Montavesta Road",
+    "extra": {
+      "incidentNumber": "161",
+      "run_id": "161",
+      "address": "3300 Montavesta Road",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E07,E15,L07,202",
+      "units": "E07,E15,L07,202",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "202",
+      "dedupeKey": "INCIDENT-161"
+    }
   }
 ]
