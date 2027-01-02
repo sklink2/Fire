@@ -614,5 +614,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-229"
     }
+  },
+  {
+    "runNumber": "230",
+    "rawCode": "MED",
+    "timestamp": "2027-01-02T07:41:33.292504-05:00",
+    "address": "2200 Block Camberling Drive",
+    "extra": {
+      "incidentNumber": "230",
+      "run_id": "230",
+      "address": "2200 Block Camberling Drive",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E16,EC13",
+      "units": "E16,EC13",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-230"
+    }
   }
 ]
