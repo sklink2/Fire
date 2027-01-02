@@ -3738,5 +3738,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-170"
     }
+  },
+  {
+    "runNumber": "171",
+    "rawCode": "MED",
+    "timestamp": "2027-01-01T20:17:50.771166-05:00",
+    "address": "75 Sb / 106.0 Mm",
+    "extra": {
+      "incidentNumber": "171",
+      "run_id": "171",
+      "address": "75 Sb / 106.0 Mm",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P1",
+      "apparatus": "E17,E21,EC8",
+      "units": "E17,E21,EC8",
+      "unitCount": "3",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-171"
+    }
   }
 ]
