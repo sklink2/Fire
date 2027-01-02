@@ -1098,5 +1098,27 @@
       "commandUnits": "204",
       "dedupeKey": "INCIDENT-251"
     }
+  },
+  {
+    "runNumber": "252",
+    "rawCode": "MED",
+    "timestamp": "2027-01-02T10:27:11.673719-05:00",
+    "address": "1600 Block Liberty Road",
+    "extra": {
+      "incidentNumber": "252",
+      "run_id": "252",
+      "address": "1600 Block Liberty Road",
+      "rawType": "MED",
+      "typeCode": "MED",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "EC8,CRT1",
+      "units": "EC8,CRT1",
+      "unitCount": "2",
+      "primaryTopic": "MED",
+      "commandUnits": "",
+      "dedupeKey": "INCIDENT-252"
+    }
   }
 ]
