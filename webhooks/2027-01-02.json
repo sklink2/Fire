@@ -1076,5 +1076,27 @@
       "commandUnits": "",
       "dedupeKey": "INCIDENT-250"
     }
+  },
+  {
+    "runNumber": "251",
+    "rawCode": "FPRT",
+    "timestamp": "2027-01-02T10:20:12.771404-05:00",
+    "address": "2080 Parkers Mill Road",
+    "extra": {
+      "incidentNumber": "251",
+      "run_id": "251",
+      "address": "2080 Parkers Mill Road",
+      "rawType": "FPRT",
+      "typeCode": "FPRT",
+      "alert": "10",
+      "alertType": "combinedIncident",
+      "activePlatoon": "P2",
+      "apparatus": "E11,E14,L03,204",
+      "units": "E11,E14,L03,204",
+      "unitCount": "4",
+      "primaryTopic": "FPRT",
+      "commandUnits": "204",
+      "dedupeKey": "INCIDENT-251"
+    }
   }
 ]
